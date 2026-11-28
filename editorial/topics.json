@@ -592,5 +592,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-payment/",
     "published_date": "2026-11-28"
+  },
+  {
+    "id": "SW64",
+    "track": "keyword",
+    "title": "수원 휴대폰 교통카드 이전, 잔액·경기패스부터 챙기기",
+    "slug": "suwon-phone-transit-card",
+    "requirement": "폰 교체 시 저장 방식별(유심 선불·삼성월렛 앱 내 저장·이즐 HCE·아이폰 지갑·후불) 교통카드 잔액 처리 표, 삼성월렛 기기변경 신청과 3일 제한, 모바일이즐 잔액 보관·카드번호 재발급, The 경기패스(K-패스) 카드번호 재등록과 모두의 카드, 수원시 안내 경기도 어린이·청소년 교통비 포털 카드 2장 등록, 재등록 지연 환급 공식, 상황별 정리, 수원 두 경로. 수원페이 앱 이전은 SW05 글, 일반 데이터 이전·초기화는 본 블로그 링크",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-transit-card/",
+    "published_date": "2026-11-29"
   }
 ]
