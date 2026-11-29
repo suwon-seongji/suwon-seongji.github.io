@@ -205,12 +205,12 @@
   {
     "id": "SW46",
     "track": "keyword",
-    "title": "수원 효도폰 고르고 개통하기",
+    "title": "수원 효도폰 개통, 바꾼 뒤 배울 곳까지 한 번에",
     "slug": "suwon-senior-phone",
-    "requirement": "부모님 폰 구매·개통 동행, 수원시 어르신 스마트폰 교육 연결. 본 블로그 효도폰 글과 겹치지 않게 수원 실무 위주",
-    "status": "research",
-    "published_url": null,
-    "published_date": null
+    "requirement": "부모님 명의 신규·번호이동 본인확인(7월 강화, 기기변경 예외)과 11월 가입제한서비스 기본 적용, SKT·KT 3G 신규가입·기기변경 중단과 SKT 65세 이상 3G 전환 요금제, 통신사 65세 자동 혜택과 수원 기초연금 신청 창구, 수원시 노인복지관 6곳 연락처·인계동/영화동 주민자치회 교육·경기도 AI디지털배움터 표, 자녀 방문 횟수 공식, 상황별 정리, 수원 두 경로. 기종 선택·초기 설정·감면 금액은 본 블로그 효도폰 글 링크",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-senior-phone/",
+    "published_date": "2026-11-30"
   },
   {
     "id": "SW47",

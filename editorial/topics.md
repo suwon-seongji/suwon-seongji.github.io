@@ -53,8 +53,8 @@
   - 자급제 구매 후 유심/eSIM 개통 절차, 수원에서 유심 구하는 경로
 - [x] SW45 수원 알뜰폰 개통 바로 하기 (suwon-mvno-activate) — 2026-11-10 발행: https://suwon-seongji.github.io/guide/suwon-mvno-activate/
   - 알뜰폰 셀프개통·eSIM 절차 공식 안내, 수원 오프라인 접수 가능 경로 확인. 본 블로그 알뜰폰 장단점 글과 중복 금지
-- [ ] SW46 수원 효도폰 고르고 개통하기 (suwon-senior-phone) — 공식 자료 조사 필요
-  - 부모님 폰 구매·개통 동행, 수원시 어르신 스마트폰 교육 연결. 본 블로그 효도폰 글과 겹치지 않게 수원 실무 위주
+- [x] SW46 수원 효도폰 개통, 바꾼 뒤 배울 곳까지 한 번에 (suwon-senior-phone) — 2026-11-30 발행: https://suwon-seongji.github.io/guide/suwon-senior-phone/
+  - 부모님 명의 본인확인·가입제한 기본 적용, SKT·KT 3G 중단과 65세 3G 전환 요금제, 65세 자동 혜택·수원 기초연금 창구, 수원 노인복지관 6곳·동 주민자치회 교육·경기도 AI디지털배움터 표, 자녀 방문 횟수 공식, 상황별 정리, 수원 두 경로
 - [ ] SW47 수원 키즈폰 고르기 전 확인 (suwon-kids-phone) — 공식 자료 조사 필요
   - 키즈폰 vs 일반폰, 청소년 요금제 공식 정보, 수원 학부모 실무
 - [x] SW48 수원 휴대폰 수리 맡기는 곳 확인 (suwon-phone-repair) — 2026-11-08 발행: https://suwon-seongji.github.io/guide/suwon-phone-repair/
