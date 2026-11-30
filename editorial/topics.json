@@ -215,12 +215,12 @@
   {
     "id": "SW47",
     "track": "keyword",
-    "title": "수원 키즈폰 고르기 전 확인",
+    "title": "수원 키즈폰 개통, 스쿨존 앱부터 확인",
     "slug": "suwon-kids-phone",
-    "requirement": "키즈폰 vs 일반폰, 청소년 요금제 공식 정보, 수원 학부모 실무",
-    "status": "research",
-    "published_url": null,
-    "published_date": null
+    "requirement": "학교 폰 수거·소지 방식 확인, 수원시 스쿨존 보행 중 스마트폰 제한 장치(12개 초등학교, 2026-11-25 행정사무감사 지적)와 전용 앱 설치 조건, 첫 폰 월 부담 공식, 미성년자 개통 서류는 수험생 글·준비물 글 링크, 수원시 청소년상담복지센터, 상황별 정리, 수원 두 경로. 키즈폰 기능·통신 3사 비교·보호 설정은 본 블로그 링크",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-kids-phone/",
+    "published_date": "2026-12-01"
   },
   {
     "id": "SW48",
