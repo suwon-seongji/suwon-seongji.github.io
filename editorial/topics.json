@@ -42,12 +42,12 @@
   {
     "id": "SW34",
     "track": "seongji",
-    "title": "수원 휴대폰 성지 계약서 받고 볼 곳",
+    "title": "수원 휴대폰 성지 계약서 확인, 집에 와서 앱과 맞추기",
     "slug": "suwon-seongji-contract-review",
-    "requirement": "개통 후 받은 가입신청서·할부 내역에서 확인할 항목과 이상 시 공식 상담 창구. 본 블로그 피해 유형 글과 중복 금지",
-    "status": "research",
-    "published_url": null,
-    "published_date": null
+    "requirement": "개통 다음 날 계약서·통신사 앱 가입 정보·PASS/엠세이퍼 가입사실현황 3곳 대조 표, 시행령 제37조의15 계약서 명시 6개 항목, 제37조의3 사본 1개월 송부, 통신 3사 앱 확인 위치, 신규 가입자 가입제한 기본 제공, 차이 공식과 문의 순서, 상황별 정리, 수원 두 경로",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-contract-review/",
+    "published_date": "2026-12-02"
   },
   {
     "id": "SW35",

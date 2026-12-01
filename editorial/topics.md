@@ -13,8 +13,8 @@
   - 수원 구별 이동 부담·방문 시간과 택배 수령을 비교. 본 블로그 구매처 비교 글과 다른 축(수원 생활권 이동 비용·시간)으로
 - [x] SW33 수원 휴대폰 성지 방문 준비물 챙기기 (suwon-seongji-visit-items) — 2026-11-11 발행: https://suwon-seongji.github.io/guide/suwon-seongji-visit-items/
   - 신분증·기존 폰 백업·결제수단·가족 명의 등 방문 개통 준비물. 통신사 공식 안내로 확인
-- [ ] SW34 수원 휴대폰 성지 계약서 받고 볼 곳 (suwon-seongji-contract-review) — 공식 자료 조사 필요
-  - 개통 후 받은 가입신청서·할부 내역에서 확인할 항목과 이상 시 공식 상담 창구. 본 블로그 피해 유형 글과 중복 금지
+- [x] SW34 수원 휴대폰 성지 계약서 확인, 집에 와서 앱과 맞추기 (suwon-seongji-contract-review) — 2026-12-02 발행: https://suwon-seongji.github.io/guide/suwon-seongji-contract-review/
+  - 개통 다음 날 계약서·통신사 앱·PASS/엠세이퍼 3곳 대조 표, 시행령 제37조의15 명시 6개 항목·제37조의3 사본 1개월 송부, 통신 3사 앱 확인 위치, 신규 가입자 가입제한 기본 제공, 차이 공식과 문의 순서, 상황별 정리, 수원 두 경로
 - [ ] SW35 수원 휴대폰 성지 번호이동 상담 받을 때 (suwon-seongji-porting-visit) — 공식 자료 조사 필요
   - 번호이동 방문 상담 시 확인할 절차·시간대·해지 위약금 확인 경로. 공식 자료 기준
 - [x] SW36 수원 휴대폰 성지 주말 방문 전 확인 (suwon-seongji-weekend-visit) — 2026-11-07 발행: https://suwon-seongji.github.io/guide/suwon-seongji-weekend-visit/
