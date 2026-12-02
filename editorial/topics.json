@@ -602,5 +602,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-transit-card/",
     "published_date": "2026-11-29"
+  },
+  {
+    "id": "SW65",
+    "track": "keyword",
+    "title": "수원 외국인 휴대폰 개통, 등록증 받고 한 회선부터",
+    "slug": "suwon-foreigner-phone",
+    "requirement": "신분증별(여권·외국인등록증·거소신고증·대리인) 개통 방식 표, 2026-08 외국인 1인 1회선·12월 외국인등록증 진위확인·12-03 시행령, 외국인 안면인증 적용 미확인 명시, 외국인등록(90일·하이코리아 예약)과 선불→후불 순서, 잔여 체류기간과 할부 개월 공식(SKT 2022 표는 참고), 수원시 외국인복지센터·다문화가족지원센터·글로벌청소년 드림센터·다누리 통역 창구, 명의 대여 금지와 원스트라이크아웃, 상황별 정리, 수원 두 경로(외국인 명의 가능 여부는 카페 문의). 알뜰폰 일반론은 본 블로그 링크",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-foreigner-phone/",
+    "published_date": "2026-12-03"
   }
 ]
