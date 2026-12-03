@@ -1,797 +1,828 @@
 [
-  {
-    "date": "2026-11-05",
-    "weekday": "목",
-    "track": "keyword",
-    "topic_id": "SW42",
-    "title": "수원 갤럭시 S26 가격 오른 뒤 싸게 사는 법",
-    "url": "https://suwon-seongji.github.io/guide/suwon-galaxy-buy/",
-    "primary_keyword": "수원 갤럭시 S26",
-    "secondary_keyword": "수원 갤럭시 S26 가격",
-    "reason": "목요일 키워드 트랙. 당일 검색에서 2026-10-01 갤럭시 S26 시리즈 출고가 인상(복수 보도)이 최근 가장 큰 구매 변수로 확인돼 기존 후보 SW42에 시의성 각도로 적용. 새 후보 추가 불필요.",
-    "heads_read": {
-      "htglove/htglove.github.io": "17c8e4882385d9cd2c1b46ca4002f5cf2de53ccc",
-      "suwon-seongji/suwon-seongji.github.io": "4ed38782e96db0d09a464c2051e9388a4610b422"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 5,
-      "suwon-seongji/suwon-seongji.github.io": 0
-    },
-    "evidence": [
-      "이투데이·데일리한국·아이뉴스24 2026-10-01 출고가 인상 보도",
-      "더팩트 2026-08-27 S26 FE 출고가",
-      "삼성닷컴 수원 삼성스토어 4곳 매장 정보(2026-11-05 확인)"
-    ],
-    "duplicate_review": "본 블로그 5개 글과 비교: 출고가 인상·FE 간격·수원 삼성스토어 실물 확인은 기존 글에 없음. 지원금 vs 선택약정·현금가/할부원금 일반 설명은 본 블로그 링크로 처리. validate.py 통과."
+ {
+  "date": "2026-11-05",
+  "weekday": "목",
+  "track": "keyword",
+  "topic_id": "SW42",
+  "title": "수원 갤럭시 S26 가격 오른 뒤 싸게 사는 법",
+  "url": "https://suwon-seongji.github.io/guide/suwon-galaxy-buy/",
+  "primary_keyword": "수원 갤럭시 S26",
+  "secondary_keyword": "수원 갤럭시 S26 가격",
+  "reason": "목요일 키워드 트랙. 당일 검색에서 2026-10-01 갤럭시 S26 시리즈 출고가 인상(복수 보도)이 최근 가장 큰 구매 변수로 확인돼 기존 후보 SW42에 시의성 각도로 적용. 새 후보 추가 불필요.",
+  "heads_read": {
+   "htglove/htglove.github.io": "17c8e4882385d9cd2c1b46ca4002f5cf2de53ccc",
+   "suwon-seongji/suwon-seongji.github.io": "4ed38782e96db0d09a464c2051e9388a4610b422"
   },
-  {
-    "date": "2026-11-06",
-    "weekday": "금",
-    "track": "keyword",
-    "topic_id": "SW43",
-    "title": "수원 폴더블폰 비교 전 화면부터 보세요",
-    "url": "https://suwon-seongji.github.io/guide/suwon-foldable-buy/",
-    "primary_keyword": "수원 폴더블폰",
-    "secondary_keyword": "수원 폴더블폰 비교",
-    "reason": "금요일 키워드 트랙. 당일 검색에서 아이폰 듀오(10-23 출시) 내부 화면 결함 인정·무상 교체(10-26~28 보도)와 폴드8 판매 증가·공통지원금 상향(11-03 보도)이 최근 가장 큰 폴더블 구매 변수로 확인돼 기존 후보 SW43에 시의성 각도로 적용. 새 후보 추가 불필요.",
-    "heads_read": {
-      "htglove/htglove.github.io": "7b5735ad7f7d5208c297caf630293bc2f810c93e",
-      "suwon-seongji/suwon-seongji.github.io": "4e94d6a4b8c6c4e6d1a9a50b782f618cd1c5cfe6"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 6,
-      "suwon-seongji/suwon-seongji.github.io": 1
-    },
-    "evidence": [
-      "데일리안 2026-10-16 아이폰 듀오 공통지원금",
-      "경향신문 2026-10-27·연합뉴스 2026-10-28 듀오 화면 결함·교체 절차",
-      "서울경제·머니투데이 2026-11-03",
-      "SBS Biz·YTN 2026-07-27 폴드8 시리즈 출고가",
-      "삼성전자서비스 수원센터 페이지(2026-11-06 확인)"
-    ],
-    "duplicate_review": "본 블로그 6개·수원 1개 글과 비교: 폴더블 기종 비교·듀오 화면 결함 교체 절차·받은 날 화면 점검은 기존 글에 없음. 수원 삼성스토어 표는 반복하지 않고 SW42 글로 링크, 지원금 vs 선택약정·현금가/할부원금은 본 블로그 링크로 처리. 성지 트랙 대표 글은 아직 없어 링크 생략."
+  "existing_posts": {
+   "htglove/htglove.github.io": 5,
+   "suwon-seongji/suwon-seongji.github.io": 0
   },
-  {
-    "date": "2026-11-07",
-    "weekday": "토",
-    "track": "seongji",
-    "topic_id": "SW36",
-    "title": "수원 휴대폰 성지 주말 개통 시간부터 확인",
-    "url": "https://suwon-seongji.github.io/guide/suwon-seongji-weekend-visit/",
-    "primary_keyword": "수원 휴대폰 성지 주말",
-    "secondary_keyword": "수원 휴대폰 성지 주말 개통",
-    "reason": "토요일 성지 트랙. 성지 후보 중 SW31·SW34는 본 블로그 성지 뜻·시세표·피해 예방 글과 비교 축이 겹치고, SW35는 본 블로그 예정 주제(번호이동 vs 기기변경)와 가까워 보류. 발행일이 토요일이라 주말 개통 시간(SW36)이 시의성이 크고 SKT·KT 공식 온라인샵 안내로 근거 확보 가능해 선택. 성지 트랙 첫 글로 대표 글 역할.",
-    "heads_read": {
-      "htglove/htglove.github.io": "52af2af7bfaee4294eaba47ac27c057cf00ad7a3",
-      "suwon-seongji/suwon-seongji.github.io": "cdb33fedaf37f907a77e3de629ae39bdb7374a64"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 7,
-      "suwon-seongji/suwon-seongji.github.io": 2
-    },
-    "evidence": [
-      "SK텔레콤 T 다이렉트샵 개통 가능 시간 FAQ(2026-11-07 확인)",
-      "KT 본사직영 온라인샵 셀프개통 안내(2026-11-07 확인)",
-      "동행미디어 시대 2026-01-06 일요일 전산 휴무분 월요일 처리 지연 보도",
-      "삼성전자서비스 수원센터 페이지(2026-11-07 확인)"
-    ],
-    "duplicate_review": "본 블로그 7개·수원 2개 글과 비교: 요일별 개통 가능 시간·일요일 접수 후 월요일 개통·통신사별 공휴일 기준·주말 A/S 공백은 기존 글에 없음. 현금가/할부원금·피해 예방은 본 블로그 링크, 삼성스토어 영업시간·폴더블 점검은 수원 기존 글 링크로 처리. LG유플러스 공식 안내는 열지 못해 제외."
+  "evidence": [
+   "이투데이·데일리한국·아이뉴스24 2026-10-01 출고가 인상 보도",
+   "더팩트 2026-08-27 S26 FE 출고가",
+   "삼성닷컴 수원 삼성스토어 4곳 매장 정보(2026-11-05 확인)"
+  ],
+  "duplicate_review": "본 블로그 5개 글과 비교: 출고가 인상·FE 간격·수원 삼성스토어 실물 확인은 기존 글에 없음. 지원금 vs 선택약정·현금가/할부원금 일반 설명은 본 블로그 링크로 처리. validate.py 통과."
+ },
+ {
+  "date": "2026-11-06",
+  "weekday": "금",
+  "track": "keyword",
+  "topic_id": "SW43",
+  "title": "수원 폴더블폰 비교 전 화면부터 보세요",
+  "url": "https://suwon-seongji.github.io/guide/suwon-foldable-buy/",
+  "primary_keyword": "수원 폴더블폰",
+  "secondary_keyword": "수원 폴더블폰 비교",
+  "reason": "금요일 키워드 트랙. 당일 검색에서 아이폰 듀오(10-23 출시) 내부 화면 결함 인정·무상 교체(10-26~28 보도)와 폴드8 판매 증가·공통지원금 상향(11-03 보도)이 최근 가장 큰 폴더블 구매 변수로 확인돼 기존 후보 SW43에 시의성 각도로 적용. 새 후보 추가 불필요.",
+  "heads_read": {
+   "htglove/htglove.github.io": "7b5735ad7f7d5208c297caf630293bc2f810c93e",
+   "suwon-seongji/suwon-seongji.github.io": "4e94d6a4b8c6c4e6d1a9a50b782f618cd1c5cfe6"
   },
-  {
-    "date": "2026-11-08",
-    "weekday": "일",
-    "track": "keyword",
-    "topic_id": "SW48",
-    "title": "수원 휴대폰 수리 센터 기종별로 고르기",
-    "url": "https://suwon-seongji.github.io/guide/suwon-phone-repair/",
-    "primary_keyword": "수원 휴대폰 수리",
-    "secondary_keyword": "수원 휴대폰 수리 센터",
-    "reason": "일요일 키워드 트랙. 당일 검색에서 신제품 출시·사전예약 같은 새 이슈는 찾지 못했고(아이폰18 프로 9-18 출시·듀오 10-23 출시는 기존 폴더블 글에서 다룸), 기존 후보 중 공식 자료가 충분한 SW48 선택. 일요일 발행이라 삼성 센터 휴무 대비 아이폰 공인 센터 일요일 예약제 운영이 실용 정보. 새 후보 추가 불필요.",
-    "heads_read": {
-      "htglove/htglove.github.io": "721a594cfeeef8f77038b4f9dad0e49d854916d4",
-      "suwon-seongji/suwon-seongji.github.io": "e9b0a42346b4ef6b13d959695588e183802c68cb"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 8,
-      "suwon-seongji/suwon-seongji.github.io": 3
-    },
-    "evidence": [
-      "삼성전자서비스 북수원센터 페이지(2026-11-08 확인)",
-      "삼성전자 뉴스룸 2025-10-13 바로 서비스 시범 도입(갤러리아 광교 포함)",
-      "헤럴드경제 2026-05-18 바로 서비스 확대",
-      "TUVA 수원 광교센터 위치 안내(2026-11-08 확인)",
-      "삼성전자 뉴스룸 2022-07-28 수리 모드",
-      "Apple 서비스 약관(한국어)"
-    ],
-    "duplicate_review": "본 블로그 8개·수원 3개 글과 비교: 수원 수리 창구(북수원센터·바로 서비스·TUVA 광교)·일요일 예약제·수리 모드·수리 대신 교체 판단은 기존 글에 없음. 수원센터 운영시간은 기존 성지 글 링크로 처리(오늘 삼성 센터 페이지 일부 서버 오류로 재확인 못 함, 본문에 명시). 듀오 교체 절차는 폴더블 글 링크, 현금가/할부원금은 본 블로그 링크. 아이폰 출고가·지원금은 다루지 않음."
+  "existing_posts": {
+   "htglove/htglove.github.io": 6,
+   "suwon-seongji/suwon-seongji.github.io": 1
   },
-  {
-    "date": "2026-11-09",
-    "weekday": "월",
-    "track": "keyword",
-    "topic_id": "SW41",
-    "title": "수원 아이폰 18 프로 지원금 따져 사는 법",
-    "url": "https://suwon-seongji.github.io/guide/suwon-iphone-buy/",
-    "primary_keyword": "수원 아이폰",
-    "secondary_keyword": "수원 아이폰 18 프로 지원금",
-    "reason": "월요일 키워드 트랙. 당일 검색에서 새 출시·사전예약 이슈는 없었고, 9월 출시 아이폰 18 프로·프로 맥스 지원금 격차와 9월 아이폰 17 가격 인상, 11월 초 애플의 메모리 비용 발언이 아이폰 구매 변수로 확인돼 기존 후보 SW41에 적용. 새 후보 추가 불필요.",
-    "heads_read": {
-      "htglove/htglove.github.io": "e1f9be8da416cee2a810a9a487420df39d92c93c",
-      "suwon-seongji/suwon-seongji.github.io": "2d7cb96c5df575f6b2b80b8809e47bc90140ce43"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 9,
-      "suwon-seongji/suwon-seongji.github.io": 4
-    },
-    "evidence": [
-      "아이뉴스24·뉴시스 2026-09-18 통신 3사 공통지원금",
-      "디지털데일리 2026-09-10 아이폰 18 프로 가격",
-      "뉴스토마토 2026-09-14 통신사 출고가·선택약정 계산",
-      "뉴스웨이 2026-09-30·머니투데이 2026-09-10 아이폰 17 가격 인상",
-      "서울경제 2026-11-03 애플 메모리 비용 발언",
-      "아이스토어 매장 안내·롯데백화점 타임빌라스 수원 매장 검색(2026-11-09 확인)"
-    ],
-    "duplicate_review": "본 블로그 9개·수원 4개 글과 비교: 프로·프로 맥스 지원금 격차 계산, 아이폰 17 가격 인상, 수원 애플 매장 실물 확인은 기존 글에 없음. 선택약정 공식·현금가/할부원금·가입 유형은 본 블로그 링크, 듀오는 폴더블 글, 수리 창구는 수리 글 링크로 처리. validate.py 통과. 아이폰 17 최신 지원금, 애플 직영 수원 매장은 확인 못 해 본문에 명시."
+  "evidence": [
+   "데일리안 2026-10-16 아이폰 듀오 공통지원금",
+   "경향신문 2026-10-27·연합뉴스 2026-10-28 듀오 화면 결함·교체 절차",
+   "서울경제·머니투데이 2026-11-03",
+   "SBS Biz·YTN 2026-07-27 폴드8 시리즈 출고가",
+   "삼성전자서비스 수원센터 페이지(2026-11-06 확인)"
+  ],
+  "duplicate_review": "본 블로그 6개·수원 1개 글과 비교: 폴더블 기종 비교·듀오 화면 결함 교체 절차·받은 날 화면 점검은 기존 글에 없음. 수원 삼성스토어 표는 반복하지 않고 SW42 글로 링크, 지원금 vs 선택약정·현금가/할부원금은 본 블로그 링크로 처리. 성지 트랙 대표 글은 아직 없어 링크 생략."
+ },
+ {
+  "date": "2026-11-07",
+  "weekday": "토",
+  "track": "seongji",
+  "topic_id": "SW36",
+  "title": "수원 휴대폰 성지 주말 개통 시간부터 확인",
+  "url": "https://suwon-seongji.github.io/guide/suwon-seongji-weekend-visit/",
+  "primary_keyword": "수원 휴대폰 성지 주말",
+  "secondary_keyword": "수원 휴대폰 성지 주말 개통",
+  "reason": "토요일 성지 트랙. 성지 후보 중 SW31·SW34는 본 블로그 성지 뜻·시세표·피해 예방 글과 비교 축이 겹치고, SW35는 본 블로그 예정 주제(번호이동 vs 기기변경)와 가까워 보류. 발행일이 토요일이라 주말 개통 시간(SW36)이 시의성이 크고 SKT·KT 공식 온라인샵 안내로 근거 확보 가능해 선택. 성지 트랙 첫 글로 대표 글 역할.",
+  "heads_read": {
+   "htglove/htglove.github.io": "52af2af7bfaee4294eaba47ac27c057cf00ad7a3",
+   "suwon-seongji/suwon-seongji.github.io": "cdb33fedaf37f907a77e3de629ae39bdb7374a64"
   },
-  {
-    "date": "2026-11-10",
-    "weekday": "화",
-    "track": "keyword",
-    "topic_id": "SW45",
-    "title": "수원 알뜰폰 개통 창구 고르는 법",
-    "url": "https://suwon-seongji.github.io/guide/suwon-mvno-activate/",
-    "primary_keyword": "수원 알뜰폰",
-    "secondary_keyword": "수원 알뜰폰 개통",
-    "reason": "화요일 키워드 트랙. 당일 검색에서 새 출시·사전예약은 없었고 11월 알뜰폰 프로모션(우리WON모바일)이 확인돼 기존 후보 SW45에 적용. 수능 후 수험생 이슈는 11월 19일 이후가 더 적합해 보류. 새 후보 추가 불필요.",
-    "heads_read": {
-      "htglove/htglove.github.io": "77ec46fe01bad0a21afbd31f96ea0df5e95deb82",
-      "suwon-seongji/suwon-seongji.github.io": "18c37f91af5e5bea52e8b8adc67a2e5f8e592fd8"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 10,
-      "suwon-seongji/suwon-seongji.github.io": 5
-    },
-    "evidence": [
-      "수원우체국 누리집(2026-11-10 확인)",
-      "KT엠모바일 유심 구매·개통 가이드·셀프개통·eSIM·FAQ",
-      "U+유모바일 셀프개통·eSIM 안내",
-      "글로벌이코노믹 2026-11-09 우리WON모바일 이벤트(단일 보도)",
-      "모요 운영자 답변 2026-09-16(우체국 준비물·시간 참고, 비공식)"
-    ],
-    "duplicate_review": "본 블로그 10개·수원 5개 글과 비교: 알뜰폰 개통 창구·수원우체국·유심 구매처·셀프개통 시간은 기존 글에 없음. 일요일 번호이동 제한은 주말 글로, 지원금·구매처는 본 블로그 링크로 처리. validate.py 통과(최고 문단 유사도 0.205). 미확인 표시: 수원우체국 알뜰폰 상담 시간(이미지), 동수원·서수원 취급 여부, 우체국 취급 사업자(epost 페이지 열람 불가)."
+  "existing_posts": {
+   "htglove/htglove.github.io": 7,
+   "suwon-seongji/suwon-seongji.github.io": 2
   },
-  {
-    "date": "2026-11-11",
-    "weekday": "수",
-    "track": "seongji",
-    "topic_id": "SW33",
-    "title": "수원 휴대폰 성지 방문 준비물, 신분증 하나로는 부족",
-    "url": "https://suwon-seongji.github.io/guide/suwon-seongji-visit-items/",
-    "primary_keyword": "수원 휴대폰 성지 방문 준비물",
-    "secondary_keyword": "수원 휴대폰 성지 방문",
-    "reason": "수요일 성지 트랙. 남은 seongji 후보 중 SW33은 2026-07-06 시행 개통 본인확인 강화(안면인증·모바일 신분증·당일 초본)라는 공개 자료가 충분하고 두 저장소 어디에도 다룬 적 없음. SW31·SW35는 본 블로그 시세표·번호이동 글과 축이 겹칠 위험, SW34는 피해·분쟁조정 글과 인접, SW01·SW32는 수원 교통 공식 자료 조사가 더 필요해 보류.",
-    "heads_read": {
-      "htglove/htglove.github.io": "0a26807",
-      "suwon-seongji/suwon-seongji.github.io": "63cf896"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 11,
-      "suwon-seongji/suwon-seongji.github.io": 6
-    },
-    "evidence": [
-      "뉴시스 2026-06-30 과기정통부 브리핑 보도",
-      "아이뉴스24 2026-06-30",
-      "데일리안 2026-07-07 매장 르포",
-      "SBS Biz 2026-09-03",
-      "정책브리핑(행정안전부) 2025-02-10 모바일 주민등록증",
-      "아시아경제 2025-06-30 수원 24시간 무인민원발급기",
-      "SK텔레콤 T world 이용계약증명서 FAQ"
-    ],
-    "duplicate_review": "본 블로그 11개·수원 6개 글과 제목·소제목·문단 직접 비교: 개통 본인확인 강화(안면인증·모바일 신분증·당일 초본), 수원 행정복지센터 모바일 주민등록증, 수원 24시간 무인민원발급기, 가족 명의 준비물은 기존 글에 없음. 주말 시간은 SW36 링크, 가입 유형·현금가는 본 블로그 링크로 처리. validate.py 통과(최고 문단 유사도 0.185, 올댓폰 안내 문단은 재작성).",
-    "unverified": "수원시 공식 누리집·공공데이터 무인민원발급기 목록은 이 세션에서 열람 불가(아시아경제 단일 보도 사용). 9월 이후 추가 대체 인증수단 확정 여부 미확인. 통신사 공식 가입 구비서류(미성년·대리) 페이지 미확인이라 매장 확인으로 안내."
+  "evidence": [
+   "SK텔레콤 T 다이렉트샵 개통 가능 시간 FAQ(2026-11-07 확인)",
+   "KT 본사직영 온라인샵 셀프개통 안내(2026-11-07 확인)",
+   "동행미디어 시대 2026-01-06 일요일 전산 휴무분 월요일 처리 지연 보도",
+   "삼성전자서비스 수원센터 페이지(2026-11-07 확인)"
+  ],
+  "duplicate_review": "본 블로그 7개·수원 2개 글과 비교: 요일별 개통 가능 시간·일요일 접수 후 월요일 개통·통신사별 공휴일 기준·주말 A/S 공백은 기존 글에 없음. 현금가/할부원금·피해 예방은 본 블로그 링크, 삼성스토어 영업시간·폴더블 점검은 수원 기존 글 링크로 처리. LG유플러스 공식 안내는 열지 못해 제외."
+ },
+ {
+  "date": "2026-11-08",
+  "weekday": "일",
+  "track": "keyword",
+  "topic_id": "SW48",
+  "title": "수원 휴대폰 수리 센터 기종별로 고르기",
+  "url": "https://suwon-seongji.github.io/guide/suwon-phone-repair/",
+  "primary_keyword": "수원 휴대폰 수리",
+  "secondary_keyword": "수원 휴대폰 수리 센터",
+  "reason": "일요일 키워드 트랙. 당일 검색에서 신제품 출시·사전예약 같은 새 이슈는 찾지 못했고(아이폰18 프로 9-18 출시·듀오 10-23 출시는 기존 폴더블 글에서 다룸), 기존 후보 중 공식 자료가 충분한 SW48 선택. 일요일 발행이라 삼성 센터 휴무 대비 아이폰 공인 센터 일요일 예약제 운영이 실용 정보. 새 후보 추가 불필요.",
+  "heads_read": {
+   "htglove/htglove.github.io": "721a594cfeeef8f77038b4f9dad0e49d854916d4",
+   "suwon-seongji/suwon-seongji.github.io": "e9b0a42346b4ef6b13d959695588e183802c68cb"
   },
-  {
-    "date": "2026-11-12",
-    "weekday": "목",
-    "track": "keyword",
-    "topic_id": "SW11",
-    "title": "수원 폐휴대폰 수거, 서랍 속 폰 보내는 세 갈래",
-    "url": "https://suwon-seongji.github.io/guide/suwon-phone-recycling/",
-    "primary_keyword": "수원 폐휴대폰",
-    "secondary_keyword": "수원 폐휴대폰 수거",
-    "reason": "목요일 키워드 트랙. 당일 검색에서 신제품 출시·사전예약 등 새 시의성 이슈는 없었고(요금제 유지기간 종료 알림은 2027년 1분기 검토 단계), 아이폰18·듀오·폴드8 교체 이후 남는 폐휴대폰 처리와 9월 정부 회수 캠페인·우체국 방문수거 연내 도입 계획이 시의성 있음. SW11은 수원시 공식 무상방문수거 안내(2026-07-07 수정)와 영통2동 수거함 사례로 수원 자료 확보. SW50 할부는 본 블로그 성지 뜻 글과 중복, SW10 유실물은 공식 수원역 유실물센터 자료 열람 불가, SW46·SW09는 수원 교육 현행 모집 자료 부족, SW44·SW53은 알뜰폰 글과 인접해 보류.",
-    "heads_read": {
-      "htglove/htglove.github.io": "50339f4",
-      "suwon-seongji/suwon-seongji.github.io": "622606c"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 12,
-      "suwon-seongji/suwon-seongji.github.io": 7
-    },
-    "evidence": [
-      "수원특례시 재활용분리배출(폐가전 무상방문수거) 2026-07-07 수정",
-      "환경보건신문 2026-09-01",
-      "아주경제 2026-09-01",
-      "에너지데일리 2026-09-01",
-      "SBS Biz 2026-09-01",
-      "뉴스Q·정도일보 2024-09-23 영통2동 수거함"
-    ],
-    "duplicate_review": "본 블로그 12개·수원 7개 글과 제목·소제목·문단 직접 비교: 폐휴대폰·나눔폰·소형가전 수거를 다룬 글 없음. 초기화는 3항목으로 짧게 처리. validate.py 통과(최고 문단 유사도 0.491은 운영자 지정 올댓폰 소개 문장 그대로 사용 때문, 그 외 문단은 0.25 미만).",
-    "unverified": "나눔폰 공식 누리집·수원우체국 누리집·모두비움 수거함 목록은 이 세션에서 열람 불가(보도 기준). 우체국 방문수거 실제 시작 여부 미확인. 영통2동 수거함의 휴대폰 수거 여부·현재 운영 여부 미확인으로 전화 확인 안내."
+  "existing_posts": {
+   "htglove/htglove.github.io": 8,
+   "suwon-seongji/suwon-seongji.github.io": 3
   },
-  {
-    "date": "2026-11-13",
-    "weekday": "금",
-    "track": "seongji (keyword 대체)",
-    "topic_id": "SW32",
-    "title": "수원 휴대폰 성지 공동구매 차이, 이동 시간으로 고르기",
-    "url": "https://suwon-seongji.github.io/guide/suwon-seongji-vs-groupbuy/",
-    "primary_keyword": "수원 휴대폰 성지 공동구매",
-    "secondary_keyword": "수원 휴대폰 성지 공동구매 차이",
-    "reason": "금요일 키워드 트랙. 당일 검색에서 신제품 출시·사전예약·지원금 변화 등 새 시의성 이슈는 찾지 못함(폴드8 지원금 상향·KT 골드번호는 기존 글에서 다룸). 남은 keyword 후보를 조사했으나 수원 공개 자료 부족: SW05 수원페이 기기변경 절차는 수원시·앱 공식 안내에 없음, SW10 수원역·버스 유실물 공식 자료 열람 불가, SW02 수원시 공공와이파이 공식 페이지 열람 오류·최신 자료 2018년, SW09·SW46 수원 교육은 9월 영화동 주민자치회 교육 보도만 확인, SW44·SW49·SW53·SW54·SW47·SW52는 지역명만 바꾼 일반론이 되거나 본 블로그 예정 주제(중고폰·eSIM·보험·키즈폰)와 겹침, SW50은 본 블로그 성지 뜻 글과 중복, SW55는 진행 중 사전예약 없음. 규칙대로 다른 트랙(seongji)으로 대체. SW32는 수원시 철도네트워크 공식 안내(2026-09-03 수정)로 노선·미개통 구간 근거 확보, 본 블로그 구매처 비교와 다른 축(수원 생활권 이동 시간·비용).",
-    "heads_read": {
-      "htglove/htglove.github.io": "af9e357",
-      "suwon-seongji/suwon-seongji.github.io": "aee91c6"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 13,
-      "suwon-seongji/suwon-seongji.github.io": 8
-    },
-    "evidence": [
-      "수원특례시 철도네트워크(2026-09-03 수정)",
-      "경향신문 2026-06-15(기본운임 1,550원)",
-      "경인방송 2026-04-15(The 경기패스 환급률·월 15회 조건)"
-    ],
-    "duplicate_review": "본 블로그 13개·수원 8개 글과 제목·소제목·문단 직접 비교: 수원 생활권 이동 시간·교통비로 방문과 공동구매를 비교한 글 없음. 본 블로그 구매처 비교·번호이동 글은 링크 처리, 개통 시간·준비물은 수원 기존 글 링크로 처리. validate.py 통과(최고 문단 유사도 0.2).",
-    "unverified": "올댓폰 수원 매장 위치·수·가격·배송 기간은 자료 없음으로 쓰지 않음. 경기도 시내버스 요금은 2025년 조정 이후 금액을 공식 자료로 확인하지 못해 수치 생략."
+  "evidence": [
+   "삼성전자서비스 북수원센터 페이지(2026-11-08 확인)",
+   "삼성전자 뉴스룸 2025-10-13 바로 서비스 시범 도입(갤러리아 광교 포함)",
+   "헤럴드경제 2026-05-18 바로 서비스 확대",
+   "TUVA 수원 광교센터 위치 안내(2026-11-08 확인)",
+   "삼성전자 뉴스룸 2022-07-28 수리 모드",
+   "Apple 서비스 약관(한국어)"
+  ],
+  "duplicate_review": "본 블로그 8개·수원 3개 글과 비교: 수원 수리 창구(북수원센터·바로 서비스·TUVA 광교)·일요일 예약제·수리 모드·수리 대신 교체 판단은 기존 글에 없음. 수원센터 운영시간은 기존 성지 글 링크로 처리(오늘 삼성 센터 페이지 일부 서버 오류로 재확인 못 함, 본문에 명시). 듀오 교체 절차는 폴더블 글 링크, 현금가/할부원금은 본 블로그 링크. 아이폰 출고가·지원금은 다루지 않음."
+ },
+ {
+  "date": "2026-11-09",
+  "weekday": "월",
+  "track": "keyword",
+  "topic_id": "SW41",
+  "title": "수원 아이폰 18 프로 지원금 따져 사는 법",
+  "url": "https://suwon-seongji.github.io/guide/suwon-iphone-buy/",
+  "primary_keyword": "수원 아이폰",
+  "secondary_keyword": "수원 아이폰 18 프로 지원금",
+  "reason": "월요일 키워드 트랙. 당일 검색에서 새 출시·사전예약 이슈는 없었고, 9월 출시 아이폰 18 프로·프로 맥스 지원금 격차와 9월 아이폰 17 가격 인상, 11월 초 애플의 메모리 비용 발언이 아이폰 구매 변수로 확인돼 기존 후보 SW41에 적용. 새 후보 추가 불필요.",
+  "heads_read": {
+   "htglove/htglove.github.io": "e1f9be8da416cee2a810a9a487420df39d92c93c",
+   "suwon-seongji/suwon-seongji.github.io": "2d7cb96c5df575f6b2b80b8809e47bc90140ce43"
   },
-  {
-    "date": "2026-11-15",
-    "weekday": "일",
-    "track": "keyword",
-    "topic_id": "SW10",
-    "title": "수원 휴대폰 분실물 찾는 순서, 첫 1시간에 할 일",
-    "url": "https://suwon-seongji.github.io/guide/suwon-lost-phone/",
-    "primary_keyword": "수원 휴대폰 분실",
-    "secondary_keyword": "수원 휴대폰 분실물",
-    "reason": "일요일 키워드 트랙. 당일 검색에서 국내 신제품 출시·사전예약·지원금 변화 등 새 시의성 이슈는 찾지 못함(최적요금제 고지·요금제 유지기간 종료 알림은 2027년 1분기 시행 검토로 본 블로그 피해 유형 글에서 이미 다룸). SW10은 이전 실행에서 수원역 유실물 공식 자료를 열람하지 못해 보류했으나, 이번에 국가철도공단 코레일 유실물센터 공공데이터(수정 2026-11-11)와 그 기반 목록으로 수원역 1호선·수인분당선 센터 정보를 확보했고, 2026년 1월 LOST112→경찰민원24 통합이라는 새 공식 변화가 있어 선택. SW46·SW09는 수원 어르신 스마트폰 교육 현행 모집 자료 부족(수원시미디어센터 시니어 AI 강좌만 확인, 마감), SW44·SW53은 알뜰폰 글과 인접, SW47·SW49·SW54는 본 블로그 주제(키즈폰·중고폰·보험)와 겹침, SW55는 진행 중 사전예약 없음.",
-    "heads_read": {
-      "htglove/htglove.github.io": "536b821",
-      "suwon-seongji/suwon-seongji.github.io": "f66244b"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 15,
-      "suwon-seongji/suwon-seongji.github.io": 9
-    },
-    "evidence": [
-      "삼성전자 Samsung Find 앱 안내",
-      "Apple 지원 101593(분실한 iPhone 찾기)",
-      "정책브리핑 2026-10-01(경찰민원24 통합)",
-      "공공데이터포털 국가철도공단_코레일_유실물센터(수정 2026-11-11)",
-      "모든노선 수원역 유실물센터 목록(공공데이터 기반)",
-      "SK텔레콤 T world 임대폰 안내"
-    ],
-    "duplicate_review": "본 블로그 15개·수원 9개 글과 제목·소제목·문단 직접 비교: 휴대폰 분실 대응·유실물센터·경찰민원24·임대폰을 다룬 글 없음(본 블로그 중고폰 글의 분실·도난 조회는 판매자 관점으로 다름). 올댓폰 두 경로 문단은 기존 글과 표현을 바꿔 씀. validate.py 통과(최고 문단 유사도 0.153).",
-    "unverified": "수원역 유실물센터 정보는 공공데이터 원본 파일을 직접 열지 못해 그 데이터를 옮긴 목록 기준이며 수인분당선 센터 층 표기가 엇갈려 전화 확인 안내. 신분당선(광교·광교중앙) 유실물 창구, 수원 시내버스 운수회사 분실물 처리 방식, KT·LG유플러스 임대폰 조건은 공식 자료 미확인으로 구체 수치 생략. 11-14(토) 성지 글은 발행 기록이 없음(해당 실행 미발행 추정)."
+  "existing_posts": {
+   "htglove/htglove.github.io": 9,
+   "suwon-seongji/suwon-seongji.github.io": 4
   },
-  {
-    "date": "2026-11-16",
-    "weekday": "월",
-    "track": "keyword",
-    "topic_id": "SW02",
-    "title": "수원 공공와이파이 접속, 보안 연결부터 켜는 법",
-    "url": "https://suwon-seongji.github.io/guide/suwon-public-wifi/",
-    "primary_keyword": "수원 공공와이파이",
-    "secondary_keyword": "수원 공공와이파이 접속",
-    "reason": "월요일 키워드 트랙. 당일 검색에서 새 국내 신제품 출시·사전예약·지원금 큰 변화는 찾지 못함(11-14 기준 공시지원금 변동 없음, 최적요금제 알림은 2026-10 시작 보도로 본 블로그 피해 유형·통신비 글과 인접). SW02는 수원시 누리집 공공와이파이 안내(SSID·보안 접속 입력값)와 255곳 설치·ID 통일 보도, 행안부 표준데이터, 2026년 전국 시내버스 와이파이7 교체 보도로 수원 실무 내용이 충분해 선택. SW05(수원페이)는 경기지역화폐 앱 기기변경 공식 안내를 확인하지 못해 보류, SW46·SW09는 현행 수원 교육 모집 자료 부족, SW44·SW53은 알뜰폰·본 블로그 eSIM 글과 인접, SW47·SW49·SW54는 본 블로그 주제와 겹침, SW52는 본 블로그 통신비 요금제 글과 겹침, SW55는 진행 중 사전예약 없음.",
-    "heads_read": {
-      "htglove/htglove.github.io": "1c144da361be4b24569176799a860e744facea9f",
-      "suwon-seongji/suwon-seongji.github.io": "d8fe6ccef163225343561903ff1de45ca5dd7613"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 16,
-      "suwon-seongji/suwon-seongji.github.io": 10
-    },
-    "evidence": [
-      "수원특례시 공공와이파이 안내(수정 2025-07-03)",
-      "수원시 공공와이파이 ID 통일 보도(2025-05-14)",
-      "정책브리핑 공공와이파이 이용 방법(2021-05-31)",
-      "공공데이터포털 전국무료와이파이표준데이터(수정 2025-11-27)",
-      "SBS Biz 2026-07-13, MTN 2026-05-28 시내버스 와이파이7",
-      "IT동아 2025-12-22 공공 와이파이 보안"
-    ],
-    "duplicate_review": "본 블로그 16개·수원 10개 글과 제목·소제목·문단 직접 비교: 공공와이파이 접속·위치·버스 와이파이·공공망 보안을 다룬 글 없음(본 블로그 통신비·알뜰폰 글은 '와이파이 위주' 사용자 언급뿐, eSIM·데이터 옮기기 글은 개통 중 와이파이 연결 언급뿐). 요금제 고르는 일반 순서는 본 블로그 통신비 글 링크로 처리. 올댓폰 두 경로 문단은 기존 글과 표현을 바꿔 씀(수정 전 0.441→0.13). validate.py 통과(최고 문단 유사도 0.13).",
-    "unverified": "수원시 페이지 세부현황 표가 비어 있어 장소별 목록은 표준데이터 CSV 안내로 대체(수원시 행 포함 여부는 파일을 직접 열지 못해 미확인). 수원 시내버스 와이파이7 교체 시점 공식 자료 미확인. 수원시 페이지에 문의 부서가 디지털정책과·정보통신과로 함께 표기돼 문의처 표기의 디지털정책과만 씀."
+  "evidence": [
+   "아이뉴스24·뉴시스 2026-09-18 통신 3사 공통지원금",
+   "디지털데일리 2026-09-10 아이폰 18 프로 가격",
+   "뉴스토마토 2026-09-14 통신사 출고가·선택약정 계산",
+   "뉴스웨이 2026-09-30·머니투데이 2026-09-10 아이폰 17 가격 인상",
+   "서울경제 2026-11-03 애플 메모리 비용 발언",
+   "아이스토어 매장 안내·롯데백화점 타임빌라스 수원 매장 검색(2026-11-09 확인)"
+  ],
+  "duplicate_review": "본 블로그 9개·수원 4개 글과 비교: 프로·프로 맥스 지원금 격차 계산, 아이폰 17 가격 인상, 수원 애플 매장 실물 확인은 기존 글에 없음. 선택약정 공식·현금가/할부원금·가입 유형은 본 블로그 링크, 듀오는 폴더블 글, 수리 창구는 수리 글 링크로 처리. validate.py 통과. 아이폰 17 최신 지원금, 애플 직영 수원 매장은 확인 못 해 본문에 명시."
+ },
+ {
+  "date": "2026-11-10",
+  "weekday": "화",
+  "track": "keyword",
+  "topic_id": "SW45",
+  "title": "수원 알뜰폰 개통 창구 고르는 법",
+  "url": "https://suwon-seongji.github.io/guide/suwon-mvno-activate/",
+  "primary_keyword": "수원 알뜰폰",
+  "secondary_keyword": "수원 알뜰폰 개통",
+  "reason": "화요일 키워드 트랙. 당일 검색에서 새 출시·사전예약은 없었고 11월 알뜰폰 프로모션(우리WON모바일)이 확인돼 기존 후보 SW45에 적용. 수능 후 수험생 이슈는 11월 19일 이후가 더 적합해 보류. 새 후보 추가 불필요.",
+  "heads_read": {
+   "htglove/htglove.github.io": "77ec46fe01bad0a21afbd31f96ea0df5e95deb82",
+   "suwon-seongji/suwon-seongji.github.io": "18c37f91af5e5bea52e8b8adc67a2e5f8e592fd8"
   },
-  {
-    "date": "2026-11-17",
-    "weekday": "화",
-    "track": "keyword",
-    "topic_id": "SW56",
-    "title": "수원 갤럭시 A18 가격, 42만원대 폰에서 따질 것",
-    "url": "https://suwon-seongji.github.io/guide/suwon-galaxy-a18/",
-    "primary_keyword": "수원 갤럭시 A18",
-    "secondary_keyword": "수원 갤럭시 A18 가격",
-    "reason": "화요일 키워드 트랙. 당일 검색에서 진행 중인 사전예약은 없었고, 가장 최근 국내 신제품은 2026-10-30 출시 갤럭시 A18 LTE(출고가 42만 5,700원, 전작보다 10만 6,700원 인상)여서 시의성 있는 새 후보 SW56으로 추가. 기존 후보 중 SW05(수원페이)는 경기지역화폐 앱 기기변경 공식 안내를 여전히 찾지 못해 보류, SW46·SW47·SW54는 본 블로그 예정 주제(phone-for-parents·first-phone-for-kids·phone-insurance)와 겹침, SW44·SW53은 본 블로그 where-to-buy·eSIM 글과 인접, SW49는 본 블로그 중고폰 체크리스트와 겹침, SW50·SW51·SW52는 지역성 부족 또는 본 블로그 통신비 글과 겹침, SW55는 진행 중 사전예약 없음.",
-    "heads_read": {
-      "htglove/htglove.github.io": "62b28ab48a640dd11de8153ee04d9d5b83000226",
-      "suwon-seongji/suwon-seongji.github.io": "f1723ef2bfd7da307e99156d02756a8c1a995c57"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 17,
-      "suwon-seongji/suwon-seongji.github.io": 11
-    },
-    "evidence": [
-      "지디넷코리아 2026-10-30 갤럭시 A18 LTE 국내 출시(가격·전작 비교·판매처)",
-      "경북매일 2026-10-30 교차 확인",
-      "롯데하이마트 자급제 A18 128GB 상품 페이지(SM-A185N, 42만 5,700원)",
-      "더팩트 2026-06-05 통합요금제 개편",
-      "아이뉴스24 2026-09-16 유통점 추가지원금 게시·요금제 유지기간 알림 시책"
-    ],
-    "duplicate_review": "본 블로그 17개·수원 11개 글과 제목·소제목·문단 직접 비교: 보급형 갤럭시 A18이나 저가폰 조건 비용 비중을 다룬 글 없음. 수원 S26 글(SW42)은 플래그십 출고가 인상·FE 비교라 질문이 다르고, 삼성스토어 위치는 그 글로 링크 처리. 통합요금제·선택약정 계산은 본 블로그 save-phone-bill·subsidy-vs-discount 링크로 요약. validate.py 통과(최고 문단 유사도 0.191).",
-    "unverified": "국내 삼성 뉴스룸 원문과 수원 삼성스토어 매장 페이지는 당일 열지 못해 매장 정보는 11-05 글 링크로만 안내. A18 통신사 공통지원금은 공식 확인 못 해 본문에 금액 미기재. 국내 모델 칩셋·OS 업데이트 기간 미확인으로 미기재."
+  "existing_posts": {
+   "htglove/htglove.github.io": 10,
+   "suwon-seongji/suwon-seongji.github.io": 5
   },
-  {
-    "date": "2026-11-18",
-    "weekday": "수",
-    "track": "keyword (seongji 대체)",
-    "topic_id": "SW57",
-    "title": "수원 수험생 휴대폰 개통, 부모 서류부터 챙기기",
-    "url": "https://suwon-seongji.github.io/guide/suwon-student-phone/",
-    "primary_keyword": "수원 수험생 휴대폰",
-    "secondary_keyword": "수원 수험생 휴대폰 개통",
-    "reason": "수요일 성지 트랙. 남은 seongji 후보를 두 저장소 글과 대조: SW31(상담 전 조건)은 본 블로그 성지 뜻·시세표 읽는 법, 피해 예방 5단계 '조건 목록으로 받기'와 축이 같고, SW34(계약서 확인)는 본 블로그 피해 유형 글(개통 직후 앱 확인·이용자 참여 신고제)과 통신분쟁 조정 글(분쟁 대비 계약 체크리스트·창구 표)에 거의 그대로 있으며, SW35(번호이동 상담)는 본 블로그 번호이동 기기변경 글과 수원 알뜰폰 글(번호이동 마감 시간표·정리할 돈)과 겹침. SW01은 SW32의 철도 생활권 내용과 겹치고 매장 위치 자료가 없어 마지막 이동 구간을 쓸 수 없음. SW21~SW30은 local-facts 자료 없음. 규칙대로 keyword 트랙으로 대체. 당일 검색에서 신제품 출시·사전예약은 찾지 못했고, 2027학년도 수능(11-19) 직후 수험생 폰 교체가 가장 시의성 큰 이슈라 새 후보 SW57 추가. 본 블로그 3분기 실적 글은 수험생 지원금 흐름을 짧게 언급만 해 개통 서류·일정이라는 다른 질문으로 작성.",
-    "heads_read": {
-      "htglove/htglove.github.io": "95647e798e5b482895e70bd93f9ee66341d5a235",
-      "suwon-seongji/suwon-seongji.github.io": "dd4cd8b221a23fa75b4b54b452a616df372f318a"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 18,
-      "suwon-seongji/suwon-seongji.github.io": 12
-    },
-    "evidence": [
-      "SK텔레콤 T world FAQ 미성년자 가입 필요 서류(방문자별)",
-      "SK텔레콤 미성년자 법정대리인 가입동의서 2026.02 양식",
-      "민법 제4조(한국법제연구원)",
-      "수원특례시 전자본인서명확인서 발급 안내",
-      "정책브리핑 본인서명사실확인서 안내(2021-10-20)",
-      "베리타스알파 2026-11-17·신아일보 2026-11-14 수험생 혜택",
-      "디지털데일리 2025-11-25·조선비즈 2025-11-27 작년 수능 시즌 지원금"
-    ],
-    "duplicate_review": "본 블로그 18개·수원 12개 글과 제목·소제목·문단 직접 비교: 미성년자 개통 서류·법정대리인 동의서·수험생 혜택을 주제로 한 글 없음. 수원 방문 준비물 글의 가족 명의 한 문단(법정대리인 서류 필요할 수 있음)을 구체화했고 본인확인 강화는 링크 처리. 연말 지원금 전망·선택약정 계산·시세표 읽기는 본 블로그 링크로 요약. validate.py 통과(최고 문단 유사도 0.239).",
-    "unverified": "KT·LG유플러스 공식 미성년자 가입 서류 페이지는 확인하지 못해 SK텔레콤 기준임을 명시하고 매장 확인 안내. 본인서명사실확인서 발급 안내는 2021년 정책브리핑 기준. 전자본인서명확인서의 통신사 제출 가능 여부는 공식 자료 없음(수원시 안내상 제출 대상은 행정기관). SK텔레콤 수험생 행사 정확한 일정과 삼성 행사 모델 목록 미확인. 올댓폰 공동구매의 미성년자 명의 신청 가능 여부는 자료 없어 카페 확인 안내. 공개 페이지 직접 확인은 이 세션 도구 제한으로 별도."
+  "evidence": [
+   "수원우체국 누리집(2026-11-10 확인)",
+   "KT엠모바일 유심 구매·개통 가이드·셀프개통·eSIM·FAQ",
+   "U+유모바일 셀프개통·eSIM 안내",
+   "글로벌이코노믹 2026-11-09 우리WON모바일 이벤트(단일 보도)",
+   "모요 운영자 답변 2026-09-16(우체국 준비물·시간 참고, 비공식)"
+  ],
+  "duplicate_review": "본 블로그 10개·수원 5개 글과 비교: 알뜰폰 개통 창구·수원우체국·유심 구매처·셀프개통 시간은 기존 글에 없음. 일요일 번호이동 제한은 주말 글로, 지원금·구매처는 본 블로그 링크로 처리. validate.py 통과(최고 문단 유사도 0.205). 미확인 표시: 수원우체국 알뜰폰 상담 시간(이미지), 동수원·서수원 취급 여부, 우체국 취급 사업자(epost 페이지 열람 불가)."
+ },
+ {
+  "date": "2026-11-11",
+  "weekday": "수",
+  "track": "seongji",
+  "topic_id": "SW33",
+  "title": "수원 휴대폰 성지 방문 준비물, 신분증 하나로는 부족",
+  "url": "https://suwon-seongji.github.io/guide/suwon-seongji-visit-items/",
+  "primary_keyword": "수원 휴대폰 성지 방문 준비물",
+  "secondary_keyword": "수원 휴대폰 성지 방문",
+  "reason": "수요일 성지 트랙. 남은 seongji 후보 중 SW33은 2026-07-06 시행 개통 본인확인 강화(안면인증·모바일 신분증·당일 초본)라는 공개 자료가 충분하고 두 저장소 어디에도 다룬 적 없음. SW31·SW35는 본 블로그 시세표·번호이동 글과 축이 겹칠 위험, SW34는 피해·분쟁조정 글과 인접, SW01·SW32는 수원 교통 공식 자료 조사가 더 필요해 보류.",
+  "heads_read": {
+   "htglove/htglove.github.io": "0a26807",
+   "suwon-seongji/suwon-seongji.github.io": "63cf896"
   },
-  {
-    "date": "2026-11-19",
-    "weekday": "목",
-    "track": "keyword",
-    "topic_id": "SW58",
-    "title": "수원 샤오미 18 프로 맥스 사전예약 전 AS부터",
-    "url": "https://suwon-seongji.github.io/guide/suwon-xiaomi-18-pro-max/",
-    "primary_keyword": "수원 샤오미 18 프로 맥스",
-    "secondary_keyword": "수원 샤오미 18 프로 맥스 사전예약",
-    "reason": "목요일 keyword 트랙. 당일 검색에서 2026-11-17 밤 샤오미 코리아가 18 프로 맥스 사전예약(11/23까지, 20만 원 할인)을 시작한 것이 가장 시의성 큰 신제품 이슈였고, 샤오미 공식 서비스센터 목록에 수원 영통구 큐에이드 동수원점이 있어 수원 실무(AS 동선·운영시간)를 쓸 수 있어 새 후보 SW58 추가. 신규 지원금 변화 보도는 찾지 못함. 기존 keyword 후보 중 SW46·SW47·SW49·SW53은 본 블로그 11-14~11-18 글(쓰던 폰 팔기·eSIM·효도폰·키즈폰)과 바로 겹치고, SW54 보험은 본 블로그 다음 주제(phone-insurance)라 피함. SW44 자급제 개통은 수원 알뜰폰 글(편의점 유심·eSIM)과 겹쳐 이번 글에서 링크 처리.",
-    "heads_read": {
-      "htglove/htglove.github.io": "19d9b786b46c4c522ff4eb340e663fb0546ca83f",
-      "suwon-seongji/suwon-seongji.github.io": "3cf445dec28870e838afac73d8465281a6ff30f0"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 19,
-      "suwon-seongji/suwon-seongji.github.io": 13
-    },
-    "evidence": [
-      "Xiaomi 코리아 출시 안내 페이지(사전예약 기간·혜택·보증)",
-      "Xiaomi 코리아 서비스센터 안내(큐에이드 동수원점·죽전점)",
-      "Xiaomi 코리아 고객 지원 센터(고객센터 시간·택배 수거 범위)",
-      "데일리안·아주경제 2026-11-18 가격 교차 확인",
-      "복지로 선택약정 25% 대상 안내(2021-07-09)"
-    ],
-    "duplicate_review": "본 블로그 19개·수원 13개 글과 제목·주제·키워드·소제목·문단 직접 비교: 샤오미·자급제 플래그십·샤오미 AS를 다룬 글 없음. 자급제 일반 설명과 선택약정 공식은 본 블로그 휴대폰 사는 곳·지원금 계산 글로 링크, 유심 구하는 창구는 수원 알뜰폰 글, 갤럭시·아이폰 수리센터는 수원 수리 글로 링크 처리. validate.py 통과(최고 문단 유사도 0.217, 수원 아이폰 글).",
-    "unverified": "국내판 eSIM·통신사 호환 상세, 공식 온라인 스토어 외 판매 채널, 사전예약과 첫 구매 기간 혜택 중복 여부, 휴대폰 택배 수리 가능 여부는 확인하지 못해 확인 안내로 처리. 올댓폰 시세표·공동구매의 샤오미 취급 여부 자료 없음(취급한다고 쓰지 않음). 수원 내 샤오미 스토어(판매·체험) 존재 여부는 스토어 찾기 페이지가 스크립트로만 열려 확인 못 해 언급하지 않음."
+  "existing_posts": {
+   "htglove/htglove.github.io": 11,
+   "suwon-seongji/suwon-seongji.github.io": 6
   },
-  {
-    "date": "2026-11-20",
-    "weekday": "금",
-    "track": "keyword",
-    "topic_id": "SW59",
-    "title": "수원 휴대폰 블랙프라이데이 할인, 추첨 몫 빼고 계산",
-    "url": "https://suwon-seongji.github.io/guide/suwon-black-friday-phone/",
-    "primary_keyword": "수원 휴대폰 블랙프라이데이",
-    "secondary_keyword": "수원 휴대폰 블랙프라이데이 할인",
-    "reason": "금요일 keyword 트랙. 당일 검색에서 신제품 출시·요금제·공시지원금의 새 변화 보도는 찾지 못했고, 11월 30일 마감인 통신사 온라인몰 블랙프라이데이 기획전(SKT T 다이렉트샵 갤럭시 브랜드관)이 지금 진행 중인 가장 시의성 큰 구매 이슈라 새 후보 SW59 추가. 광고 최대 할인에 추첨 이용권이 섞여 있다는 점과 11/30(월) 마감 기준 수원 주말 방문·반납 일정을 수원 실무로 정리. 기존 keyword 후보 SW46·SW47·SW49·SW53은 본 블로그 11-14~11-18 글과 겹치고, SW54는 본 블로그 다음 주제라 계속 보류.",
-    "heads_read": {
-      "htglove/htglove.github.io": "e467d776ae00f0af8757e6aebf19f0b6b6f7c29e",
-      "suwon-seongji/suwon-seongji.github.io": "b4a92cbc2652dba06a142324f1048df2d06abf32"
-    },
-    "existing_posts": {
-      "htglove/htglove.github.io": 20,
-      "suwon-seongji/suwon-seongji.github.io": 14
-    },
-    "evidence": [
-      "SK텔레콤 T 다이렉트샵 갤럭시 브랜드관 Happy 11 BLACK FRIDAY 기획전 페이지(할인 구성, 이용권 추첨·조건·기한, 기종별 최대 할인 적용가, 반납 보상)"
-    ],
-    "duplicate_review": "본 블로그 20개·수원 14개 글과 제목·주제·키워드·소제목·문단 직접 비교: 블랙프라이데이·통신사 온라인몰 기획전·추첨 이용권을 다룬 글 없음. 지원금 vs 선택약정, 구매처 비교는 본 블로그 글 링크, 삼성스토어 실물·폴더블·폐휴대폰·주말 개통은 수원 기존 글 링크 처리. validate.py 통과(최고 문단 유사도 0.312, 수원 샤오미 글 — 통일 올댓폰 소개 문장 구간).",
-    "unverified": "KT닷컴 기획전 페이지는 리다이렉트만 반환돼 내용 확인 실패, LG U+ 기획전은 공식 페이지를 찾지 못해 다루지 않음. 기획전 페이지 뒷부분(약 9천 자)은 원문 미확인이라 그 부분 조건(요금제 세부, 추가 특별 할인 팝업 등)은 쓰지 않음. 할부 수수료율, 베스트 109 요금제 월정액, 수원 내 민팃 ATM 위치(공식 페이지 접근 실패), 배송 기간은 확인하지 못해 확인 안내로 처리."
+  "evidence": [
+   "뉴시스 2026-06-30 과기정통부 브리핑 보도",
+   "아이뉴스24 2026-06-30",
+   "데일리안 2026-07-07 매장 르포",
+   "SBS Biz 2026-09-03",
+   "정책브리핑(행정안전부) 2025-02-10 모바일 주민등록증",
+   "아시아경제 2025-06-30 수원 24시간 무인민원발급기",
+   "SK텔레콤 T world 이용계약증명서 FAQ"
+  ],
+  "duplicate_review": "본 블로그 11개·수원 6개 글과 제목·소제목·문단 직접 비교: 개통 본인확인 강화(안면인증·모바일 신분증·당일 초본), 수원 행정복지센터 모바일 주민등록증, 수원 24시간 무인민원발급기, 가족 명의 준비물은 기존 글에 없음. 주말 시간은 SW36 링크, 가입 유형·현금가는 본 블로그 링크로 처리. validate.py 통과(최고 문단 유사도 0.185, 올댓폰 안내 문단은 재작성).",
+  "unverified": "수원시 공식 누리집·공공데이터 무인민원발급기 목록은 이 세션에서 열람 불가(아시아경제 단일 보도 사용). 9월 이후 추가 대체 인증수단 확정 여부 미확인. 통신사 공식 가입 구비서류(미성년·대리) 페이지 미확인이라 매장 확인으로 안내."
+ },
+ {
+  "date": "2026-11-12",
+  "weekday": "목",
+  "track": "keyword",
+  "topic_id": "SW11",
+  "title": "수원 폐휴대폰 수거, 서랍 속 폰 보내는 세 갈래",
+  "url": "https://suwon-seongji.github.io/guide/suwon-phone-recycling/",
+  "primary_keyword": "수원 폐휴대폰",
+  "secondary_keyword": "수원 폐휴대폰 수거",
+  "reason": "목요일 키워드 트랙. 당일 검색에서 신제품 출시·사전예약 등 새 시의성 이슈는 없었고(요금제 유지기간 종료 알림은 2027년 1분기 검토 단계), 아이폰18·듀오·폴드8 교체 이후 남는 폐휴대폰 처리와 9월 정부 회수 캠페인·우체국 방문수거 연내 도입 계획이 시의성 있음. SW11은 수원시 공식 무상방문수거 안내(2026-07-07 수정)와 영통2동 수거함 사례로 수원 자료 확보. SW50 할부는 본 블로그 성지 뜻 글과 중복, SW10 유실물은 공식 수원역 유실물센터 자료 열람 불가, SW46·SW09는 수원 교육 현행 모집 자료 부족, SW44·SW53은 알뜰폰 글과 인접해 보류.",
+  "heads_read": {
+   "htglove/htglove.github.io": "50339f4",
+   "suwon-seongji/suwon-seongji.github.io": "622606c"
   },
-  {
-    "date": "2026-11-21",
-    "weekday": "토",
-    "track": "seongji",
-    "topic_id": "SW60",
-    "title": "수원 휴대폰 성지 개통 철회, 14일 안에 할 일",
-    "primary_keyword": "수원 휴대폰 성지 개통 철회",
-    "secondary_keyword": "수원 휴대폰 성지 개통",
-    "url": "https://suwon-seongji.github.io/guide/suwon-seongji-activation-cancel/",
-    "reason": "토요일 성지 트랙. 남은 seongji 후보 SW31·SW34·SW35·SW01은 11-18 기록대로 본 블로그 시세표·피해 예방·분쟁조정·번호이동 글과 수원 기존 글에 겹치고, SW21~SW30은 local-facts 자료 없음. 두 저장소 어디에도 개통 철회(사유별 기한·서류) 자체를 다룬 글이 없어(본 블로그 피해 유형 글은 보상금 제한 맥락에서 14일을 한 줄 언급) 새 성지 후보 SW60 추가. 수원 매장 개통 뒤 14일 일정, 수원 서비스센터 판정서 동선(수리 글 링크), 매장 접수 순서를 수원 실무로 정리. 당일 검색에서 새 출시·지원금 변화 보도는 찾지 못함.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 21,
-      "suwon-seongji/suwon-seongji.github.io": 15
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "d9237656a2a71fd811a00c423efe9da644376c25",
-      "suwon-seongji/suwon-seongji.github.io": "c222c4207ce1feaca3becea0fdd9e10d29aec809"
-    },
-    "evidence": [
-      "SK텔레콤 T 다이렉트샵 교환·반품·청약철회 안내(14일·불량판정서·애플 9일/30일·박스·일련번호)",
-      "T 다이렉트샵 고객센터 안내(확인서 원본 반납)",
-      "소비자가 만드는 신문 2026-01-08(통신 3사 철회 기준, LG유플러스 번호이동 4일)",
-      "소비자가 만드는 신문 2025-02-26(할부거래법 7일·14일, 단순 변심 불가 입장, 매장 개통 건 협의)"
-    ],
-    "duplicate_review": "본 블로그 21개·수원 15개 글과 제목·주제·키워드·소제목·문단 직접 비교: 개통 철회 사유별 기한·서류·14일 날짜 계산을 다룬 글 없음. 계약서 확인·신고·조정은 수원 준비물 글과 본 블로그 피해 유형·분쟁조정 글로 링크, 서비스센터 위치·시간은 수원 수리 글 링크로 처리. validate.py 통과(최고 문단 유사도 0.286, 수원 갤럭시 A18 글).",
-    "unverified": "KT·LG유플러스 공식 철회 안내 페이지는 직접 열지 않고 보도로만 인용. 할부거래법 원문과 생활법령정보(easylaw)는 열지 못해 보도 인용으로 표기. 삼성전자서비스·TUVA 수원 센터 페이지는 오늘 다시 열지 못해 운영시간은 11-08 수리 글 링크로 처리. 매장 개통 건의 실제 처리 기준과 올댓폰 공동구매 반품 조건은 자료 없어 확인 안내로 처리."
+  "existing_posts": {
+   "htglove/htglove.github.io": 12,
+   "suwon-seongji/suwon-seongji.github.io": 7
   },
-  {
-    "date": "2026-11-22",
-    "weekday": "일",
-    "track": "keyword",
-    "topic_id": "SW05",
-    "title": "수원 휴대폰 교체 앱, 수원페이부터 옮기는 순서",
-    "primary_keyword": "수원 휴대폰 교체",
-    "secondary_keyword": "수원 휴대폰 교체 앱",
-    "url": "https://suwon-seongji.github.io/guide/suwon-pay-device-change/",
-    "reason": "일요일 키워드 트랙. 당일 웹 검색에서 새 출시·사전예약·요금제·지원금 변화 보도를 찾지 못해 새 후보를 추가하지 않음. 남은 keyword 후보 중 SW44 자급제·SW46 효도폰·SW47 키즈폰·SW49 중고폰·SW50 할부·SW52 요금제·SW53 eSIM·SW54 보험은 본 블로그 같은 주제 글(데이터 옮기기·효도폰·키즈폰·중고폰 체크리스트·성지 뜻 할부수수료·통신비·eSIM·보험)과 수원 기존 글(알뜰폰 개통·샤오미 자급제)에 겹치고, SW09 교육은 수원 현재 모집 자료를 열지 못함. SW05는 수원시 지역화폐 안내와 세 앱의 공식 스토어 정보로 수원 전용 내용이 충분해 선택(새빛톡톡·경기버스정보를 함께 다룸).",
-    "existing_posts": {
-      "htglove/htglove.github.io": 22,
-      "suwon-seongji/suwon-seongji.github.io": 16
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "5f6aa6bc862f215703f977ef353ac1adfd4f98b9",
-      "suwon-seongji/suwon-seongji.github.io": "e05399d84d7a75ab563867b288286f225f81d619"
-    },
-    "evidence": [
-      "수원특례시 수원페이(지역화폐) 안내(2026-07-30 수정)",
-      "App Store 경기지역화폐(코나아이)",
-      "App Store 새빛톡톡(수원시청)",
-      "경기신문 2026-07-28 새빛톡톡 보도",
-      "App Store 경기버스정보(경기도)"
-    ],
-    "duplicate_review": "본 블로그 22개·수원 16개 글과 제목·주제·키워드·소제목·문단 직접 비교: 수원페이·새빛톡톡·경기버스정보 등 수원 생활 앱의 폰 교체 순서를 다룬 글 없음. 일반 데이터 옮기기·초기화는 본 블로그 데이터 옮기기·중고폰 체크리스트 글 링크로 처리, 주말 개통은 수원 주말 방문 글 링크. validate.py 통과(최고 문단 유사도 0.218, 수원 개통 철회 글; 첫 검사 0.55였던 올댓폰 방문 경로 문단은 다시 씀).",
-    "unverified": "세 앱 모두 기기 변경 시 잔액·마일리지·즐겨찾기 이전에 대한 공식 안내를 찾지 못해 옛 폰 캡처·대조 방식으로만 안내. 2026년 수원페이 충전 한도·인센티브율은 수원시 페이지에 앱 확인으로만 돼 있어 다루지 않음. 수원시도서관 앱 스토어 페이지와 파주시 게시 경기지역화폐 앱 가이드 PDF(이미지형)는 열지 못함. 삼성 월렛 등 간편결제 재등록은 확인하지 않아 본문에서 제외."
+  "evidence": [
+   "수원특례시 재활용분리배출(폐가전 무상방문수거) 2026-07-07 수정",
+   "환경보건신문 2026-09-01",
+   "아주경제 2026-09-01",
+   "에너지데일리 2026-09-01",
+   "SBS Biz 2026-09-01",
+   "뉴스Q·정도일보 2024-09-23 영통2동 수거함"
+  ],
+  "duplicate_review": "본 블로그 12개·수원 7개 글과 제목·소제목·문단 직접 비교: 폐휴대폰·나눔폰·소형가전 수거를 다룬 글 없음. 초기화는 3항목으로 짧게 처리. validate.py 통과(최고 문단 유사도 0.491은 운영자 지정 올댓폰 소개 문장 그대로 사용 때문, 그 외 문단은 0.25 미만).",
+  "unverified": "나눔폰 공식 누리집·수원우체국 누리집·모두비움 수거함 목록은 이 세션에서 열람 불가(보도 기준). 우체국 방문수거 실제 시작 여부 미확인. 영통2동 수거함의 휴대폰 수거 여부·현재 운영 여부 미확인으로 전화 확인 안내."
+ },
+ {
+  "date": "2026-11-13",
+  "weekday": "금",
+  "track": "seongji (keyword 대체)",
+  "topic_id": "SW32",
+  "title": "수원 휴대폰 성지 공동구매 차이, 이동 시간으로 고르기",
+  "url": "https://suwon-seongji.github.io/guide/suwon-seongji-vs-groupbuy/",
+  "primary_keyword": "수원 휴대폰 성지 공동구매",
+  "secondary_keyword": "수원 휴대폰 성지 공동구매 차이",
+  "reason": "금요일 키워드 트랙. 당일 검색에서 신제품 출시·사전예약·지원금 변화 등 새 시의성 이슈는 찾지 못함(폴드8 지원금 상향·KT 골드번호는 기존 글에서 다룸). 남은 keyword 후보를 조사했으나 수원 공개 자료 부족: SW05 수원페이 기기변경 절차는 수원시·앱 공식 안내에 없음, SW10 수원역·버스 유실물 공식 자료 열람 불가, SW02 수원시 공공와이파이 공식 페이지 열람 오류·최신 자료 2018년, SW09·SW46 수원 교육은 9월 영화동 주민자치회 교육 보도만 확인, SW44·SW49·SW53·SW54·SW47·SW52는 지역명만 바꾼 일반론이 되거나 본 블로그 예정 주제(중고폰·eSIM·보험·키즈폰)와 겹침, SW50은 본 블로그 성지 뜻 글과 중복, SW55는 진행 중 사전예약 없음. 규칙대로 다른 트랙(seongji)으로 대체. SW32는 수원시 철도네트워크 공식 안내(2026-09-03 수정)로 노선·미개통 구간 근거 확보, 본 블로그 구매처 비교와 다른 축(수원 생활권 이동 시간·비용).",
+  "heads_read": {
+   "htglove/htglove.github.io": "af9e357",
+   "suwon-seongji/suwon-seongji.github.io": "aee91c6"
   },
-  {
-    "date": "2026-11-23",
-    "weekday": "월",
-    "track": "keyword",
-    "topic_id": "SW61",
-    "title": "수원 휴대폰 배터리 교체, 새 폰 사기 전 점검",
-    "primary_keyword": "수원 휴대폰 배터리 교체",
-    "secondary_keyword": "수원 휴대폰 배터리",
-    "url": "https://suwon-seongji.github.io/guide/suwon-phone-battery/",
-    "reason": "월요일 키워드 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(샤오미 18 프로 맥스·블랙프라이데이는 기존 글). 남은 keyword 후보 SW44·46·47·49·50·51·52·53·54는 본 블로그 같은 주제 글과 수원 기존 글에 겹치고, SW55는 진행 중 사전예약이 없으며, SW09는 수원시·평생학습 모집 페이지를 열지 못하고 수원미디어센터 목록에는 AI 창작 강좌만 확인돼 자료 부족, SW49는 수원 매입·안심거래 장소 공식 자료 미확인. 두 저장소 어디에도 없는 배터리 교체 판단을 겨울철 꺼짐 시기에 맞춰 새 후보 SW61로 추가(수원 TUVA 광교 공식 운영 정보 포함).",
-    "existing_posts": {
-      "htglove/htglove.github.io": 23,
-      "suwon-seongji/suwon-seongji.github.io": 17
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "8e9c9e172d71676dc4e6db20a4d456125573188d",
-      "suwon-seongji/suwon-seongji.github.io": "9b7c169373c8d885c7acd10fc042a148526a2a39"
-    },
-    "evidence": [
-      "삼성전자 배터리 알아보기",
-      "삼성전자 배터리 보호 TIP",
-      "Apple iPhone 배터리 서비스(미국 페이지)",
-      "Apple iPhone battery and performance(2026-06-01)",
-      "TUVA 수원 광교 센터 위치 안내"
-    ],
-    "duplicate_review": "본 블로그 23개·수원 17개 글과 제목·주제·키워드·소제목·문단 직접 비교: 배터리 상태 점검·교체 판단을 다룬 글 없음. 수원 수리 창구 글(SW48)은 센터 선택 질문이라 삼성 센터 정보는 링크로만 처리하고 TUVA 문단은 오늘 확인한 예약·당일 처리 관점으로 새로 씀. 시세표 용어·중고폰 정리는 본 블로그 링크. validate.py 통과(최고 문단 유사도 0.216, 수원 휴대폰 수리 글).",
-    "unverified": "기종별 배터리 교체 금액은 Apple 페이지 가격 표시가 로드되지 않고 삼성전자서비스 페이지가 오류로 열리지 않아 쓰지 않음(공식으로 견적 확인 안내). 삼성 북수원·수원·영통휴대폰센터 운영시간은 오늘 재확인 못 해 수리 글 링크와 센터 찾기 안내로 처리. 아이폰 충전 사이클 수 표시 위치는 원문 확인 못 해 제외."
+  "existing_posts": {
+   "htglove/htglove.github.io": 13,
+   "suwon-seongji/suwon-seongji.github.io": 8
   },
-  {
-    "date": "2026-11-24",
-    "weekday": "화",
-    "track": "reserve",
-    "topic_id": "SW14",
-    "title": "수원 재난문자 신청, 새 폰에서 놓치지 않는 법",
-    "primary_keyword": "수원 재난문자",
-    "secondary_keyword": "수원 재난문자 신청",
-    "url": "https://suwon-seongji.github.io/guide/suwon-local-alerts/",
-    "reason": "화요일 키워드 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(최근 보도는 수능 이벤트 11-19, 갤S26 성지 시세 11-08, 방미통위 유통 시책 9-16으로 모두 기존 글에서 다룸). 남은 keyword 후보 SW44(자급제 개통)는 본 블로그 eSIM·구매처 글과 수원 알뜰폰·샤오미 글에 유심·eSIM·선택약정이 이미 겹치고, SW46·47·49~54는 본 블로그 같은 주제 글과 겹치며, SW55는 진행 중 사전예약 없음, SW09는 자료 부족. 대체 seongji 후보 SW31(시세표 조건)·SW34(계약서)·SW35(번호이동 상담)는 본 블로그 시세표·피해 유형·번호이동 글과 수원 준비물 글에 겹치고, SW01은 매장 위치 자료 없이 일반 동선뿐이라 제외. reserve SW14는 수원시가 실제 운영하는 시민 맞춤형 재난문자 공식 페이지가 확인되고 겨울철 안전안내문자 시기와 맞아 선택.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 24,
-      "suwon-seongji/suwon-seongji.github.io": 18
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "420ee348604cb1926a1b2bb7527ed618d6f6c394",
-      "suwon-seongji/suwon-seongji.github.io": "62fe38bac964d9e59a4114eddfc65c6cc29b6f81"
-    },
-    "evidence": [
-      "수원시 시민 맞춤형 재난문자 서비스",
-      "수원시 안전디딤돌 안내",
-      "삼성전자서비스 재난 문자 기능(2026-10-01)",
-      "국민안전처 재난문자 등급별 경보음(2016-01-11)",
-      "Apple Government Alerts on iPhone(2025-12-19)",
-      "기상청 재난성호우 긴급재난문자(2026-07-20)"
-    ],
-    "duplicate_review": "본 블로그 24개·수원 18개 글과 제목·주제·키워드·소제목·문단 직접 비교: 재난문자 수신·신청을 다룬 글 없음(본 블로그 KT 3G 글에 3G 재난문자 미지원 한 줄만 있어 링크 처리). 수원 두 경로 문단은 어제 배터리 글과 유사도 0.374가 나와 새로 씀. validate.py 통과(최고 문단 유사도 0.186, 수원 배터리 글).",
-    "unverified": "수원시 서비스 신청 페이지(suwon.go.kr/sms119)는 서버 오류로 열리지 않아 입력 항목·비용은 쓰지 않고 문의처 안내. 갤럭시 메뉴 경로는 삼성 안내의 안드로이드 12·11 기준이라 최신 One UI는 설정 검색 안내. 아이폰 한국어 메뉴명은 영문 페이지 기준이라 영문 병기. 등급별 dB·수신거부 불가는 2016년 발표 기준으로 명시. 번호 변경 시 재등록 필요 여부는 문의처 확인 안내."
+  "evidence": [
+   "수원특례시 철도네트워크(2026-09-03 수정)",
+   "경향신문 2026-06-15(기본운임 1,550원)",
+   "경인방송 2026-04-15(The 경기패스 환급률·월 15회 조건)"
+  ],
+  "duplicate_review": "본 블로그 13개·수원 8개 글과 제목·소제목·문단 직접 비교: 수원 생활권 이동 시간·교통비로 방문과 공동구매를 비교한 글 없음. 본 블로그 구매처 비교·번호이동 글은 링크 처리, 개통 시간·준비물은 수원 기존 글 링크로 처리. validate.py 통과(최고 문단 유사도 0.2).",
+  "unverified": "올댓폰 수원 매장 위치·수·가격·배송 기간은 자료 없음으로 쓰지 않음. 경기도 시내버스 요금은 2025년 조정 이후 금액을 공식 자료로 확인하지 못해 수치 생략."
+ },
+ {
+  "date": "2026-11-15",
+  "weekday": "일",
+  "track": "keyword",
+  "topic_id": "SW10",
+  "title": "수원 휴대폰 분실물 찾는 순서, 첫 1시간에 할 일",
+  "url": "https://suwon-seongji.github.io/guide/suwon-lost-phone/",
+  "primary_keyword": "수원 휴대폰 분실",
+  "secondary_keyword": "수원 휴대폰 분실물",
+  "reason": "일요일 키워드 트랙. 당일 검색에서 국내 신제품 출시·사전예약·지원금 변화 등 새 시의성 이슈는 찾지 못함(최적요금제 고지·요금제 유지기간 종료 알림은 2027년 1분기 시행 검토로 본 블로그 피해 유형 글에서 이미 다룸). SW10은 이전 실행에서 수원역 유실물 공식 자료를 열람하지 못해 보류했으나, 이번에 국가철도공단 코레일 유실물센터 공공데이터(수정 2026-11-11)와 그 기반 목록으로 수원역 1호선·수인분당선 센터 정보를 확보했고, 2026년 1월 LOST112→경찰민원24 통합이라는 새 공식 변화가 있어 선택. SW46·SW09는 수원 어르신 스마트폰 교육 현행 모집 자료 부족(수원시미디어센터 시니어 AI 강좌만 확인, 마감), SW44·SW53은 알뜰폰 글과 인접, SW47·SW49·SW54는 본 블로그 주제(키즈폰·중고폰·보험)와 겹침, SW55는 진행 중 사전예약 없음.",
+  "heads_read": {
+   "htglove/htglove.github.io": "536b821",
+   "suwon-seongji/suwon-seongji.github.io": "f66244b"
   },
-  {
-    "date": "2026-11-25",
-    "weekday": "수",
-    "track": "seongji",
-    "topic_id": "SW62",
-    "title": "수원 휴대폰 성지 사전승낙서, 서명 전 벽부터 보기",
-    "primary_keyword": "수원 휴대폰 성지 사전승낙서",
-    "secondary_keyword": "수원 휴대폰 성지 사전승낙",
-    "url": "https://suwon-seongji.github.io/guide/suwon-seongji-preapproval/",
-    "reason": "수요일 성지 트랙. 당일 웹 검색에서 새 출시·사전예약·지원금 변화 보도는 찾지 못함(최근 보도는 이용자 참여 신고제 10-01, 본 블로그 피해 유형 글에서 다룸). 남은 seongji 후보 SW31(시세표 조건)·SW34(계약서)·SW35(번호이동 상담)는 본 블로그 시세표·피해 유형·번호이동 글과 수원 준비물·철회 글에 겹치고, SW01은 매장 위치 자료 없이 일반 동선뿐이며, SW21~SW30은 local-facts 자료 없음. 두 저장소 어디에도 '사전승낙'을 다룬 글이 없어 판매 주체 확인(승낙서·인증마크·철회 공지문·계약서 판매점 대조)을 새 성지 후보 SW62로 추가.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 25,
-      "suwon-seongji/suwon-seongji.github.io": 19
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "fed0ef5703e82394f3ca1b7abf4abd3675623503",
-      "suwon-seongji/suwon-seongji.github.io": "776f6b82c1851b839ec4ec756b495af08297eab0"
-    },
-    "evidence": [
-      "방송통신위원회 보도자료 '휴대폰 판매점은 사전승낙서를 게시해 주세요'(2021-02-16)",
-      "방통위·과기정통부 보도자료 단말기유통법 폐지에 따른 시행령 개정 착수(2025-04-23)",
-      "아주경제 2025-07-17 승낙 표시 의무 전기통신사업법 이관·유지",
-      "뉴시스 2025-08-08 KAIT 2025-09-04 통합 인증마크·철회 공지문",
-      "수원시 행정정보종합센터 소비자보호 창구 안내(2026-11-25 확인)"
-    ],
-    "duplicate_review": "본 블로그 25개·수원 19개 글과 제목·주제·키워드·소제목·문단 직접 비교: 사전승낙서·인증마크·철회 공지문을 다룬 글 없음. 본 블로그 피해 유형 글의 '계약서 판매점 이름 확인' 한 줄·이동개통 신고는 링크 처리, 철회 기한은 수원 철회 글 링크, 개통 시간·준비물은 수원 기존 글 링크. validate.py 통과(최고 문단 유사도 0.256, 수원 개통 철회 글).",
-    "unverified": "사전승낙제 세부 요건(대리점 선임 승낙·KAIT 대행)이 전기통신사업법 어느 조문으로 옮겨졌는지는 원문 미확인이라 조문 번호를 쓰지 않음. 소비자가 쓸 수 있는 공식 사전승낙 조회 사이트는 확인하지 못해 언급하지 않음. 수원시 소비자보호 창구의 휴대폰 계약 처리 여부는 페이지에 없어 전화 문의로 안내."
+  "existing_posts": {
+   "htglove/htglove.github.io": 15,
+   "suwon-seongji/suwon-seongji.github.io": 9
   },
-  {
-    "date": "2026-11-26",
-    "weekday": "목",
-    "track": "reserve",
-    "topic_id": "SW04",
-    "title": "수원 도서관 앱 모바일회원증, 새 폰에서 책나루까지 다시 켜기",
-    "primary_keyword": "수원 도서관 앱",
-    "secondary_keyword": "수원 도서관 앱 모바일회원증",
-    "url": "https://suwon-seongji.github.io/guide/suwon-library-mobile-card/",
-    "reason": "목요일 keyword 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(최근 보도는 수능 이벤트 11-19, 폴드8·아이폰18 지원금 9월, 최적요금제 고지 10월 시행으로 모두 기존 글 또는 본 블로그 유지기간·재약정 글에서 다룸). 남은 keyword 후보 SW44·46·47·49~54는 본 블로그 같은 주제 글과 수원 기존 글에 겹치고, SW55는 진행 중 사전예약 없음, SW09는 자료 부족. 대체 seongji 후보 SW31·SW34·SW35·SW01은 11-18·11-25 기록대로 겹치거나 자료 부족, SW21~SW30은 local-facts 자료 없음. reserve SW04는 수원시도서관 공식 안내(앱·모바일 회원증·책나루 5개 역 규칙)로 수원 전용 실무가 충분해 선택. 두 저장소에 도서관 앱·책나루를 다룬 글 없음.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 26,
-      "suwon-seongji/suwon-seongji.github.io": 20
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "3e7db7da779a95326d2d7b59faed59ff98d971cd",
-      "suwon-seongji/suwon-seongji.github.io": "ad9170c4a3dedbc894d3534b1a58de09b2e96ca4"
-    },
-    "evidence": [
-      "수원시 도서관사업소 '찾아가는 도서관'(책나루·모바일 앱 안내, 2026-11-26 확인)",
-      "수원시도서관 모바일(모바일 회원증·정회원·대출비밀번호·개인정보 재동의, 2026-11-26 확인)",
-      "수원특례시 공유 서비스 도서 대여(2026-11-26 확인)"
-    ],
-    "duplicate_review": "본 블로그 26개·수원 20개 글과 제목·주제·키워드·소제목·문단 직접 비교: 도서관 앱·모바일회원증·책나루를 다룬 글 없음(수원 공공와이파이 글은 설치 장소로 도서관을 한 줄 언급). 일반 데이터 이전은 본 블로그 링크, 수원페이·버스 앱은 수원 교체 앱 글 링크, 주말 개통은 수원 주말 글 링크. validate.py 통과(최고 문단 유사도 0.291, 수원 교체 앱 글의 성지·공동구매 링크 문장).",
-    "unverified": "앱 스토어 페이지(개발자·버전)는 열지 못해 앱 이름 대신 공식 안내의 검색어 '수원 도서관'만 씀. 책나루 기기에서 모바일 회원증 인정 여부, 무인기 이용 시간, 정회원 가입 서류·본인인증, 휴대폰 번호 변경 절차, 상호대차·전자도서관 세부는 도서관별 안내 페이지를 열지 못해 쓰지 않거나 문의로 안내."
+  "evidence": [
+   "삼성전자 Samsung Find 앱 안내",
+   "Apple 지원 101593(분실한 iPhone 찾기)",
+   "정책브리핑 2026-10-01(경찰민원24 통합)",
+   "공공데이터포털 국가철도공단_코레일_유실물센터(수정 2026-11-11)",
+   "모든노선 수원역 유실물센터 목록(공공데이터 기반)",
+   "SK텔레콤 T world 임대폰 안내"
+  ],
+  "duplicate_review": "본 블로그 15개·수원 9개 글과 제목·소제목·문단 직접 비교: 휴대폰 분실 대응·유실물센터·경찰민원24·임대폰을 다룬 글 없음(본 블로그 중고폰 글의 분실·도난 조회는 판매자 관점으로 다름). 올댓폰 두 경로 문단은 기존 글과 표현을 바꿔 씀. validate.py 통과(최고 문단 유사도 0.153).",
+  "unverified": "수원역 유실물센터 정보는 공공데이터 원본 파일을 직접 열지 못해 그 데이터를 옮긴 목록 기준이며 수인분당선 센터 층 표기가 엇갈려 전화 확인 안내. 신분당선(광교·광교중앙) 유실물 창구, 수원 시내버스 운수회사 분실물 처리 방식, KT·LG유플러스 임대폰 조건은 공식 자료 미확인으로 구체 수치 생략. 11-14(토) 성지 글은 발행 기록이 없음(해당 실행 미발행 추정)."
+ },
+ {
+  "date": "2026-11-16",
+  "weekday": "월",
+  "track": "keyword",
+  "topic_id": "SW02",
+  "title": "수원 공공와이파이 접속, 보안 연결부터 켜는 법",
+  "url": "https://suwon-seongji.github.io/guide/suwon-public-wifi/",
+  "primary_keyword": "수원 공공와이파이",
+  "secondary_keyword": "수원 공공와이파이 접속",
+  "reason": "월요일 키워드 트랙. 당일 검색에서 새 국내 신제품 출시·사전예약·지원금 큰 변화는 찾지 못함(11-14 기준 공시지원금 변동 없음, 최적요금제 알림은 2026-10 시작 보도로 본 블로그 피해 유형·통신비 글과 인접). SW02는 수원시 누리집 공공와이파이 안내(SSID·보안 접속 입력값)와 255곳 설치·ID 통일 보도, 행안부 표준데이터, 2026년 전국 시내버스 와이파이7 교체 보도로 수원 실무 내용이 충분해 선택. SW05(수원페이)는 경기지역화폐 앱 기기변경 공식 안내를 확인하지 못해 보류, SW46·SW09는 현행 수원 교육 모집 자료 부족, SW44·SW53은 알뜰폰·본 블로그 eSIM 글과 인접, SW47·SW49·SW54는 본 블로그 주제와 겹침, SW52는 본 블로그 통신비 요금제 글과 겹침, SW55는 진행 중 사전예약 없음.",
+  "heads_read": {
+   "htglove/htglove.github.io": "1c144da361be4b24569176799a860e744facea9f",
+   "suwon-seongji/suwon-seongji.github.io": "d8fe6ccef163225343561903ff1de45ca5dd7613"
   },
-  {
-    "date": "2026-11-27",
-    "weekday": "금",
-    "track": "reserve",
-    "topic_id": "SW16",
-    "title": "수원 관광 앱 터치수원, 화성 가기 전 폰부터 점검",
-    "primary_keyword": "수원 관광 앱",
-    "secondary_keyword": "수원 관광 앱 터치수원",
-    "url": "https://suwon-seongji.github.io/guide/suwon-touch-suwon-app/",
-    "reason": "금요일 keyword 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(최근 보도는 폴드8 지원금 인상 10월, 2만원대 통합요금제 6~7월로 본 블로그 통신비·알뜰폰 글에서 다룸). 남은 keyword 후보 SW44·46·47·49~54는 11-22~11-26 기록대로 본 블로그 같은 주제 글과 수원 기존 글에 겹치고, SW55는 진행 중 사전예약 없음, SW09는 수원 현재 스마트폰 교육 모집 자료를 찾지 못함(수원시 접수 목록은 마감된 AI 티처 양성 과정뿐). 대체 seongji 후보 SW31·SW34·SW35·SW01은 기존 기록대로 겹치거나 자료 부족, SW21~SW30은 local-facts 자료 없음. reserve SW16은 수원시 공식 터치수원 안내·앱스토어 정보·한국관광공사 스마트관광도시·화성어차 공식 안내로 수원 전용 실무가 충분해 선택. 두 저장소에 관광 앱·수원화성을 다룬 글 없음.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 27,
-      "suwon-seongji/suwon-seongji.github.io": 21
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "12f2a973779a91b0741ee0ef82a468830d9057a6",
-      "suwon-seongji/suwon-seongji.github.io": "5b724d7be9f0094ace596e5b09e880a81d4d77f4"
-    },
-    "evidence": [
-      "수원특례시 '터치수원 앱 수원시 스마트 관광 앱'(수정일 2026-05-12, 2026-11-27 확인)",
-      "Apple App Store 터치수원(iOS 16.0 이상, 221.6MB, 버전 1.6.2, 2026-11-27 확인)",
-      "한국관광공사 스마트관광도시 수원(2026-11-27 확인)",
-      "수원특례시 화성어차 코스 안내(수정일 2026-05-12, 2026-11-27 확인)"
-    ],
-    "duplicate_review": "본 블로그 27개·수원 21개 글과 제목·주제·키워드·소제목·문단 직접 비교: 관광 앱·터치수원·수원화성·화성어차를 다룬 글 없음. 효도폰 초기 설정은 본 블로그 링크, 배터리는 수원 배터리 글 링크, 구매 비교는 수원 성지·공동구매 글 링크. validate.py 통과(최고 문단 유사도 0.357, 수원 도서관 앱 글의 두 경로 안내 문단).",
-    "unverified": "구글플레이 페이지(안드로이드 최소 버전·용량)와 수원시 관광 리플릿 PDF·일부 관광 페이지는 열지 못해 쓰지 않음. 회원가입·로그인 필요 여부, 화성어차 앱 예약 세부 절차·쿠폰 금액, 스탬프 기념품 내용, 사물함 위치는 확인하지 못해 쓰지 않거나 확인하도록 안내."
+  "existing_posts": {
+   "htglove/htglove.github.io": 16,
+   "suwon-seongji/suwon-seongji.github.io": 10
   },
-  {
-    "date": "2026-11-28",
-    "weekday": "토",
-    "track": "seongji",
-    "topic_id": "SW63",
-    "title": "수원 휴대폰 성지 결제 방법, 이체 전에 물을 것",
-    "primary_keyword": "수원 휴대폰 성지 결제",
-    "secondary_keyword": "수원 휴대폰 성지 결제 방법",
-    "url": "https://suwon-seongji.github.io/guide/suwon-seongji-payment/",
-    "reason": "토요일 성지 트랙. 당일 웹 검색에서 새 출시·지원금 변화 보도는 찾지 못했고, 결제 관련으로 2026-10 여신전문금융업법 개정안 발의(현금 등 수수료 낮은 결제수단 할인 허용) 보도를 확인. 남은 seongji 후보 SW31(시세표 조건)·SW34(계약서)·SW35(번호이동 상담)는 기존 기록대로 본 블로그 시세표·피해 유형·번호이동 글과 수원 준비물·철회·사전승낙서 글에 겹치고, SW01은 매장 위치 자료 없이 일반 동선뿐이며, SW21~SW30은 local-facts 자료 없음. 두 저장소 어디에도 결제 수단(카드·이체·수원페이) 자체를 다룬 글이 없어(준비물 글 한 줄, 성지 뜻 글은 할부수수료만) 새 성지 후보 SW63 추가. 수원페이 가맹점 기준이 수원 전용 실무.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 28,
-      "suwon-seongji/suwon-seongji.github.io": 22
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "63a8f969e939c1b8a2b73a1bb9f979935fb7f421",
-      "suwon-seongji/suwon-seongji.github.io": "06d5b72b1189fe0693411ad63f1e4452579012ca"
-    },
-    "evidence": [
-      "신한카드 고객센터 '불법가맹점 제보'(여전법 제19조, 거래거절·수수료 전가 신고 대상, 게시일 미표시, 2026-11-28 확인)",
-      "머니투데이 '현금·페이머니 쓰면 10% 할인?'(2026-10-20, 개정안 발의 단계)",
-      "수원특례시 '수원페이 카드'(수정일 2026-07-30, 2026-11-28 확인)",
-      "수원특례시 '수원페이 가맹점 안내'(수정일 2026-02-27, 2026-11-28 확인)",
-      "아주경제 단통법 폐지 계약서 명시(2025-07-17)"
-    ],
-    "duplicate_review": "본 블로그 28개·수원 22개 글과 제목·주제·키워드·소제목·문단 직접 비교: 결제 수단(카드 결제·계좌이체 예금주·수원페이 가맹점)을 다룬 글 없음. 할부수수료는 본 블로그 성지 뜻 글, 제휴카드는 피해 유형 글, 예금주 대조는 수원 사전승낙서 글, 수원페이 앱 이전은 수원 교체 앱 글, 철회는 수원 철회 글로 링크. validate.py 통과(최고 문단 유사도 0.221, 수원 사전승낙서 글의 두 경로 안내 문단; 처음 0.527이던 두 경로·마무리 문단을 다시 써서 낮춤).",
-    "unverified": "국세청 현금영수증 의무발행업종 페이지와 법제처 법령 원문(여전법)은 열지 못해 의무발행 여부·조문 원문은 쓰지 않고 카드사 안내와 보도로 대체. 수원시 두 페이지는 본문 일부가 요약으로만 읽혀 인센티브 비율·충전 한도·소득공제율 수치는 쓰지 않고 앱 확인으로 안내. 휴대폰 판매점의 수원페이 가맹 여부는 매장별로 미확인."
+  "evidence": [
+   "수원특례시 공공와이파이 안내(수정 2025-07-03)",
+   "수원시 공공와이파이 ID 통일 보도(2025-05-14)",
+   "정책브리핑 공공와이파이 이용 방법(2021-05-31)",
+   "공공데이터포털 전국무료와이파이표준데이터(수정 2025-11-27)",
+   "SBS Biz 2026-07-13, MTN 2026-05-28 시내버스 와이파이7",
+   "IT동아 2025-12-22 공공 와이파이 보안"
+  ],
+  "duplicate_review": "본 블로그 16개·수원 10개 글과 제목·소제목·문단 직접 비교: 공공와이파이 접속·위치·버스 와이파이·공공망 보안을 다룬 글 없음(본 블로그 통신비·알뜰폰 글은 '와이파이 위주' 사용자 언급뿐, eSIM·데이터 옮기기 글은 개통 중 와이파이 연결 언급뿐). 요금제 고르는 일반 순서는 본 블로그 통신비 글 링크로 처리. 올댓폰 두 경로 문단은 기존 글과 표현을 바꿔 씀(수정 전 0.441→0.13). validate.py 통과(최고 문단 유사도 0.13).",
+  "unverified": "수원시 페이지 세부현황 표가 비어 있어 장소별 목록은 표준데이터 CSV 안내로 대체(수원시 행 포함 여부는 파일을 직접 열지 못해 미확인). 수원 시내버스 와이파이7 교체 시점 공식 자료 미확인. 수원시 페이지에 문의 부서가 디지털정책과·정보통신과로 함께 표기돼 문의처 표기의 디지털정책과만 씀."
+ },
+ {
+  "date": "2026-11-17",
+  "weekday": "화",
+  "track": "keyword",
+  "topic_id": "SW56",
+  "title": "수원 갤럭시 A18 가격, 42만원대 폰에서 따질 것",
+  "url": "https://suwon-seongji.github.io/guide/suwon-galaxy-a18/",
+  "primary_keyword": "수원 갤럭시 A18",
+  "secondary_keyword": "수원 갤럭시 A18 가격",
+  "reason": "화요일 키워드 트랙. 당일 검색에서 진행 중인 사전예약은 없었고, 가장 최근 국내 신제품은 2026-10-30 출시 갤럭시 A18 LTE(출고가 42만 5,700원, 전작보다 10만 6,700원 인상)여서 시의성 있는 새 후보 SW56으로 추가. 기존 후보 중 SW05(수원페이)는 경기지역화폐 앱 기기변경 공식 안내를 여전히 찾지 못해 보류, SW46·SW47·SW54는 본 블로그 예정 주제(phone-for-parents·first-phone-for-kids·phone-insurance)와 겹침, SW44·SW53은 본 블로그 where-to-buy·eSIM 글과 인접, SW49는 본 블로그 중고폰 체크리스트와 겹침, SW50·SW51·SW52는 지역성 부족 또는 본 블로그 통신비 글과 겹침, SW55는 진행 중 사전예약 없음.",
+  "heads_read": {
+   "htglove/htglove.github.io": "62b28ab48a640dd11de8153ee04d9d5b83000226",
+   "suwon-seongji/suwon-seongji.github.io": "f1723ef2bfd7da307e99156d02756a8c1a995c57"
   },
-  {
-    "date": "2026-11-29",
-    "weekday": "일",
-    "track": "keyword",
-    "topic_id": "SW64",
-    "title": "수원 휴대폰 교통카드 이전, 잔액·경기패스부터 챙기기",
-    "primary_keyword": "수원 휴대폰 교통카드",
-    "secondary_keyword": "수원 휴대폰 교통카드 이전",
-    "url": "https://suwon-seongji.github.io/guide/suwon-phone-transit-card/",
-    "reason": "일요일 키워드 트랙. 당일 웹 검색에서 진행 중인 신제품 사전예약·요금제 개편은 찾지 못했고(갤럭시 S27은 2027년 1~2월 공개 예상 유출 보도, 메모리 원가발 가격 인상 우려 보도, 갤럭시 S26 지원금 확대 보도는 기존 S26·시세 변동 글과 겹침), 연말 교체 수요가 이어지는 시점이라 폰 교체 실무 주제로 판단. 남은 keyword 후보 SW44(자급제)·SW53(eSIM)은 수원 알뜰폰 글과 본 블로그 eSIM 글, SW46·SW47·SW49·SW54는 본 블로그 효도폰·키즈폰·중고폰·보험 글, SW50은 수원 결제 글과 겹치고, SW09는 수원 스마트폰 교육 현행 모집 자료를 찾지 못했으며, SW51·SW52는 지역명만 바꾼 글이 될 위험이 커 보류. 두 저장소에 휴대폰 교통카드 이전과 경기패스·경기도 청소년 교통비 카드 재등록을 다룬 글이 없어(본 블로그 중고폰 글 한 줄, 수원 교체 앱 글은 수원페이·새빛톡톡·버스 앱) 새 후보 SW64 추가. 경기도민 대상 The 경기패스와 수원시 안내 청소년 교통비 포털 카드 등록이 수원 실무.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 29,
-      "suwon-seongji/suwon-seongji.github.io": 23
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "86a92064e528ca789e3aef441f4e6a79d1a3906a",
-      "suwon-seongji/suwon-seongji.github.io": "8e199fcf7910c980ca6571e796b0461599e3cf62"
-    },
-    "evidence": [
-      "삼성전자서비스 '삼성월렛 교통카드 사용 방법'(2026-10-05, 기기변경 신청·3일 제한·삭제 전 환불)",
-      "이즐 공식 블로그 모바일이즐 FAQ ⑤(2026-09-30 수정, 잔액 보관·이전 받기)",
-      "SBS Biz 2025-04-29 유심 교체 시 티머니 잔액 0원·환불 순서",
-      "뉴스1 2025-04-30·스마트투데이 2025-04-29 K-패스 카드번호 재등록",
-      "Apple KR Apple Pay 교통카드(카드 간 잔액 이전 불가)",
-      "수원특례시 대중교통과 '경기도 청소년 교통비 지원'(수정 2025-08-07, 카드 2장 등록)",
-      "경인방송 2026-04-15·정책브리핑 2026-01-19·서울신문 2026-06-12 경기패스·모두의 카드"
-    ],
-    "duplicate_review": "본 블로그 29개·수원 23개 글과 제목·주제·키워드·소제목·문단 직접 비교: 휴대폰 교통카드 잔액 이전과 K-패스·청소년 교통비 카드 재등록을 다룬 글 없음. 일반 데이터 이전·초기화는 본 블로그 글 링크, 수원페이 앱 이전은 수원 교체 앱 글 링크로 처리하고 반복하지 않음. validate.py 통과(최고 문단 유사도 0.296, 수원 교체 앱 글).",
-    "unverified": "모바일티머니 공식 FAQ와 K-패스 누리집 재등록 화면, 경기도 경기패스 공식 페이지(gg.go.kr 서버 오류)는 열지 못해 보도와 운영사 블로그로 대체. 아이폰 기기 교체 시 티머니 이전 단계는 Apple 페이지에 없어 대조 방법만 안내. 재등록 전 이용분의 환급 반영 여부는 공식 문구 미확인으로 보수적 가정임을 본문에 명시. 서울신문의 시차 출퇴근 한시 상향(9월까지)은 현행 여부 미확인으로 제외. 수원시 청소년 교통비 페이지 뒷부분은 요약으로만 읽음."
+  "existing_posts": {
+   "htglove/htglove.github.io": 17,
+   "suwon-seongji/suwon-seongji.github.io": 11
   },
-  {
-    "date": "2026-11-30",
-    "weekday": "월",
-    "track": "keyword",
-    "topic_id": "SW46",
-    "title": "수원 효도폰 개통, 바꾼 뒤 배울 곳까지 한 번에",
-    "primary_keyword": "수원 효도폰",
-    "secondary_keyword": "수원 효도폰 개통",
-    "url": "https://suwon-seongji.github.io/guide/suwon-senior-phone/",
-    "reason": "월요일 키워드 트랙. 당일 웹 검색에서 진행 중인 신제품 사전예약은 찾지 못했고, 최근 이슈(11-20 가입제한서비스 기본 적용, 12월 5G SA 상용화, 10월 최적요금 고지, 수험생 이벤트)는 본 블로그 뉴스 글과 수원 수험생 글이 이미 다뤄 새 후보를 추가하지 않음. SW46은 이전 실행에서 본 블로그 효도폰 글과 겹쳐 보류했으나, 이번에 수원시 누리집 노인복지관 연락처·기초연금 창구, 인계동·영화동 주민자치회 2026년 스마트폰 교육 보도, 경기도 AI디지털배움터 자료를 확인해 '개통 날 동선과 개통 뒤 수원에서 배울 곳'으로 본 블로그(기종 선택·초기 설정·감면 금액)와 다른 질문을 세움.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 30,
-      "suwon-seongji/suwon-seongji.github.io": 24
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "9a7dde8843665a32d41ae39ec5763dab27a2fc0c",
-      "suwon-seongji/suwon-seongji.github.io": "cf779151b560be5d4838fc9dedb7b4053696b55d"
-    },
-    "evidence": [
-      "SBS Biz 2026-07-05 개통 본인확인 강화·기기변경 제외",
-      "SBS Biz 2026-06-30 고령자 대체 인증",
-      "파이낸셜뉴스 2026-11-22 가입제한서비스 기본 적용",
-      "SK텔레콤 뉴스룸 2026-08-20 3G 신규가입 중단·65세 뉴실버요금제",
-      "SBS Biz 2026-11-02 KT 3G 신규가입·번호이동·기기변경 중단",
-      "뉴시스 2026-05-06 LGU+ 65세 음성·문자 자동",
-      "디지털데일리 2026-06-05 KT 65+덤 자동",
-      "수원시 기초연금지원제도(수정 2026-02-25)",
-      "수원시 노인복지관 운영(수정 2024-02-26)",
-      "경기탑뉴스 2026-10-12 인계동 경로당 교육",
-      "웹이코노미 2026-09-09 영화동 디지털 생활문해교육",
-      "경기신문 2026-05-27 경기도 AI디지털배움터"
-    ],
-    "duplicate_review": "본 블로그 30개·수원 24개 글과 제목·주제·키워드·소제목·문단 직접 비교: 본 블로그 효도폰 글(기종 비교·초기 설정·65세 혜택 표·감면 금액·체크리스트)과 겹치는 내용은 2~3문장 요약과 링크로 처리, 3G·가입제한은 본 블로그 뉴스 글 링크, 초본 발급처는 수원 방문 준비물 글 링크. 수원 노인복지관·동 주민자치회·AI디지털배움터 연결과 자녀 방문 횟수 공식은 두 저장소에 없음. validate.py 통과(최고 문단 유사도 0.194, 터치수원 글; 처음 0.39였던 구매 경로 문단은 고쳐 씀).",
-    "unverified": "부모님 명의 대리 개통 서류는 T world FAQ가 열리지 않아 통신사 공식 안내 미확인으로 본문에 '매장·고객센터에 확인'으로 처리. SK텔레콤 65세 이상 일반 요금제 음성·문자 혜택은 확인 자료 없음. 노인복지관 페이지는 2024-02 수정본이고 스마트폰 수업 운영 여부가 없어 전화 확인을 안내. AI디지털배움터 누리집 주소와 현재 모집은 미확인(gg.go.kr 서버 오류). LGU+ 데이터 안심옵션 적용 범위는 보도마다 달라 본문에서 제외."
+  "evidence": [
+   "지디넷코리아 2026-10-30 갤럭시 A18 LTE 국내 출시(가격·전작 비교·판매처)",
+   "경북매일 2026-10-30 교차 확인",
+   "롯데하이마트 자급제 A18 128GB 상품 페이지(SM-A185N, 42만 5,700원)",
+   "더팩트 2026-06-05 통합요금제 개편",
+   "아이뉴스24 2026-09-16 유통점 추가지원금 게시·요금제 유지기간 알림 시책"
+  ],
+  "duplicate_review": "본 블로그 17개·수원 11개 글과 제목·소제목·문단 직접 비교: 보급형 갤럭시 A18이나 저가폰 조건 비용 비중을 다룬 글 없음. 수원 S26 글(SW42)은 플래그십 출고가 인상·FE 비교라 질문이 다르고, 삼성스토어 위치는 그 글로 링크 처리. 통합요금제·선택약정 계산은 본 블로그 save-phone-bill·subsidy-vs-discount 링크로 요약. validate.py 통과(최고 문단 유사도 0.191).",
+  "unverified": "국내 삼성 뉴스룸 원문과 수원 삼성스토어 매장 페이지는 당일 열지 못해 매장 정보는 11-05 글 링크로만 안내. A18 통신사 공통지원금은 공식 확인 못 해 본문에 금액 미기재. 국내 모델 칩셋·OS 업데이트 기간 미확인으로 미기재."
+ },
+ {
+  "date": "2026-11-18",
+  "weekday": "수",
+  "track": "keyword (seongji 대체)",
+  "topic_id": "SW57",
+  "title": "수원 수험생 휴대폰 개통, 부모 서류부터 챙기기",
+  "url": "https://suwon-seongji.github.io/guide/suwon-student-phone/",
+  "primary_keyword": "수원 수험생 휴대폰",
+  "secondary_keyword": "수원 수험생 휴대폰 개통",
+  "reason": "수요일 성지 트랙. 남은 seongji 후보를 두 저장소 글과 대조: SW31(상담 전 조건)은 본 블로그 성지 뜻·시세표 읽는 법, 피해 예방 5단계 '조건 목록으로 받기'와 축이 같고, SW34(계약서 확인)는 본 블로그 피해 유형 글(개통 직후 앱 확인·이용자 참여 신고제)과 통신분쟁 조정 글(분쟁 대비 계약 체크리스트·창구 표)에 거의 그대로 있으며, SW35(번호이동 상담)는 본 블로그 번호이동 기기변경 글과 수원 알뜰폰 글(번호이동 마감 시간표·정리할 돈)과 겹침. SW01은 SW32의 철도 생활권 내용과 겹치고 매장 위치 자료가 없어 마지막 이동 구간을 쓸 수 없음. SW21~SW30은 local-facts 자료 없음. 규칙대로 keyword 트랙으로 대체. 당일 검색에서 신제품 출시·사전예약은 찾지 못했고, 2027학년도 수능(11-19) 직후 수험생 폰 교체가 가장 시의성 큰 이슈라 새 후보 SW57 추가. 본 블로그 3분기 실적 글은 수험생 지원금 흐름을 짧게 언급만 해 개통 서류·일정이라는 다른 질문으로 작성.",
+  "heads_read": {
+   "htglove/htglove.github.io": "95647e798e5b482895e70bd93f9ee66341d5a235",
+   "suwon-seongji/suwon-seongji.github.io": "dd4cd8b221a23fa75b4b54b452a616df372f318a"
   },
-  {
-    "date": "2026-12-01",
-    "weekday": "화",
-    "track": "keyword",
-    "topic_id": "SW47",
-    "title": "수원 키즈폰 개통, 스쿨존 앱부터 확인",
-    "primary_keyword": "수원 키즈폰",
-    "secondary_keyword": "수원 키즈폰 개통",
-    "url": "https://suwon-seongji.github.io/guide/suwon-kids-phone/",
-    "reason": "화요일 키워드 트랙. 당일 웹 검색에서 진행 중인 신제품 사전예약이나 새 지원금 변화는 찾지 못했고, 12월 1일 5G SA 상용화는 본 블로그 11-28 글이 다뤄 새 후보를 추가하지 않음. SW44(자급제)·SW53(eSIM)은 수원 알뜰폰·샤오미 글과 본 블로그 eSIM 글과 겹쳐 제외. SW47은 11월 25일 수원특례시의회 행정사무감사에서 지적된 수원시 스쿨존 보행 중 스마트폰 제한 장치(12개 초등학교, 앱 설치 학생에게만 작동)라는 수원 고유 근거가 있어 본 블로그 키즈폰 글(기종·통신사·보호 설정)과 다른 질문으로 세움.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 30,
-      "suwon-seongji/suwon-seongji.github.io": 25
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "0eba64bf5dbf108c0b5ea9c373cf8e1c1934a6b0",
-      "suwon-seongji/suwon-seongji.github.io": "89971d97b1df02193f401cef931a50d07582e65a"
-    },
-    "evidence": [
-      "서울신문 2023-11-20 수원 앱 사용 제한 스쿨존 9개교",
-      "서울신문 2025-11-26 11개교",
-      "머니투데이 2026-08-28 작동 방식·사용 시도율·2,200명",
-      "웹이코노미 2026-11-26 행정사무감사 12개교·5억3천만 원",
-      "경기중앙신문 2026-11-26",
-      "한국교육신문 2026-09-11 학칙 정비 83.2%·소지형 57.6%·분리보관형 42.0%",
-      "정책브리핑 2025-09-15 수업 중 사용 제한·예외",
-      "수원시 청소년동반자 프로그램(수정 2024-02-23) 212-1318",
-      "수원시 청소년 상담 페이지",
-      "비전21뉴스 2026-08-13 보호자 교육(종료)"
-    ],
-    "duplicate_review": "본 블로그 30개·수원 25개 글과 제목·주제·키워드·소제목·문단 직접 비교: 본 블로그 아이 첫 키즈폰 글(키즈폰 vs 일반폰, 통신 3사, 학교 제한 법, 서류, 패밀리 링크)은 첫 문단 링크와 1~2문장 요약으로 처리, 학교 수거 비율은 다른 출처(한국교육신문 6개월 점검)로 짧게, 서류는 수원 수험생 글·준비물 글 링크. 스쿨존 보행안전 앱과 의회 지적, 앱 설치 가능 여부 확인, 첫 폰 월 부담 공식, 청소년상담복지센터는 두 저장소에 없음. validate.py 통과(최고 문단 유사도 0.171, 수원 수험생 글).",
-    "unverified": "스쿨존 보행안전 앱의 현재 12개교 명단·앱 이름·설치 절차·지원 기종은 공개 자료에서 확인하지 못해 학교 확인으로 안내(개발사 알티앤씨 사이트는 접근 불가). 수원시 청소년상담복지센터 운영시간·주소는 수원시 페이지 일부만 확인돼 본문에서 제외. 경기 스마트쉼센터 자료는 확인 실패로 제외."
+  "existing_posts": {
+   "htglove/htglove.github.io": 18,
+   "suwon-seongji/suwon-seongji.github.io": 12
   },
-  {
-    "date": "2026-12-02",
-    "weekday": "수",
-    "track": "seongji",
-    "topic_id": "SW34",
-    "title": "수원 휴대폰 성지 계약서 확인, 집에 와서 앱과 맞추기",
-    "primary_keyword": "수원 휴대폰 성지 계약서",
-    "secondary_keyword": "수원 휴대폰 성지 계약서 확인",
-    "url": "https://suwon-seongji.github.io/guide/suwon-seongji-contract-review/",
-    "reason": "수요일 성지 트랙. 남은 성지 후보 중 SW35(번호이동 상담)는 수원 알뜰폰 글의 번호이동 마감 시간표·정리할 돈과 주말 개통 글, 본 블로그 번호이동·기기변경 글과 겹치고, SW31(시세표 상담 전 조건)은 본 블로그 시세표 읽는 법과 수원 공동구매 비교 글의 '카페에 물을 네 가지'와 겹치며, SW01(동선)은 매장 위치 자료 없이 쓰면 얇아 제외. SW34는 현행 시행령 제37조의15(계약서 명시 6개 항목)·제37조의3(사본 1개월 송부)과 11-20 신규 가입자 가입제한 기본 제공이라는 확인 가능한 공식 근거가 있고, 서명 '뒤' 개통 다음 날 3곳 대조라는 질문은 두 저장소에 없음. needs_data 후보(SW21~SW30)는 local-facts.json이 비어 있어 제외.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 32,
-      "suwon-seongji/suwon-seongji.github.io": 26
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "b588ada35a42d6a381df94e50f2ff723a78c9b08",
-      "suwon-seongji/suwon-seongji.github.io": "6feb83ac4abc83987ccd361e860ce7bf08022d14"
-    },
-    "evidence": [
-      "LawPlayer(국가법령정보센터 원문) 전기통신사업법 시행령 제37조의15·제37조의13·제37조의3, 공포 2026-11-17",
-      "디지털데일리 2026-05-15 시행령 4월 말 시행",
-      "뉴시스 2025-07-19 단통법 폐지 A to Z",
-      "T world FAQ 할부 수수료·나의 가입 정보",
-      "마이케이티·U+one App Store 설명",
-      "MTN 2026-09-22 마이케이티 개편",
-      "뉴시스 2023-10-25 PASS 가입사실현황조회",
-      "디지털투데이 2026-11-16 가입제한 기본 제공 고시"
-    ],
-    "duplicate_review": "본 블로그 32개·수원 26개 글과 제목·주제·키워드·소제목·문단 직접 비교: 본 블로그 성지 피해 유형 글(서명 전 계약서 체크)·통신분쟁 조정 글·가입제한 해제 글은 링크로 처리, 수원 결제 글의 할부원금 공식·사전승낙서 글의 수원 창구·개통 철회 글의 14일은 링크로만 연결. 시행령 제37조의15 6개 항목, 제37조의3 사본 송부, 통신사 앱·명의 조회 3곳 대조 표, '앱 숫자 − 계약서 숫자' 공식은 두 저장소에 없음. validate.py 통과(최고 문단 유사도 0.308, 수원 사전승낙서 글 — 통일 올댓폰 소개 문단).",
-    "unverified": "엠세이퍼 공지 원문(msafer.or.kr)과 T 통화매니저 페이지는 이번 실행에서 열지 못해 디지털투데이 보도로 대체하고 11-20 시행은 보도 표현대로 적음. 통신 3사 앱의 정확한 현재 메뉴 경로는 SKT FAQ 외에는 앱 설명 수준까지만 확인. 계약서 사본을 매장·고객센터에서 즉시 받는 절차는 공식 자료를 찾지 못해 '요청·문의'로만 안내."
+  "evidence": [
+   "SK텔레콤 T world FAQ 미성년자 가입 필요 서류(방문자별)",
+   "SK텔레콤 미성년자 법정대리인 가입동의서 2026.02 양식",
+   "민법 제4조(한국법제연구원)",
+   "수원특례시 전자본인서명확인서 발급 안내",
+   "정책브리핑 본인서명사실확인서 안내(2021-10-20)",
+   "베리타스알파 2026-11-17·신아일보 2026-11-14 수험생 혜택",
+   "디지털데일리 2025-11-25·조선비즈 2025-11-27 작년 수능 시즌 지원금"
+  ],
+  "duplicate_review": "본 블로그 18개·수원 12개 글과 제목·소제목·문단 직접 비교: 미성년자 개통 서류·법정대리인 동의서·수험생 혜택을 주제로 한 글 없음. 수원 방문 준비물 글의 가족 명의 한 문단(법정대리인 서류 필요할 수 있음)을 구체화했고 본인확인 강화는 링크 처리. 연말 지원금 전망·선택약정 계산·시세표 읽기는 본 블로그 링크로 요약. validate.py 통과(최고 문단 유사도 0.239).",
+  "unverified": "KT·LG유플러스 공식 미성년자 가입 서류 페이지는 확인하지 못해 SK텔레콤 기준임을 명시하고 매장 확인 안내. 본인서명사실확인서 발급 안내는 2021년 정책브리핑 기준. 전자본인서명확인서의 통신사 제출 가능 여부는 공식 자료 없음(수원시 안내상 제출 대상은 행정기관). SK텔레콤 수험생 행사 정확한 일정과 삼성 행사 모델 목록 미확인. 올댓폰 공동구매의 미성년자 명의 신청 가능 여부는 자료 없어 카페 확인 안내. 공개 페이지 직접 확인은 이 세션 도구 제한으로 별도."
+ },
+ {
+  "date": "2026-11-19",
+  "weekday": "목",
+  "track": "keyword",
+  "topic_id": "SW58",
+  "title": "수원 샤오미 18 프로 맥스 사전예약 전 AS부터",
+  "url": "https://suwon-seongji.github.io/guide/suwon-xiaomi-18-pro-max/",
+  "primary_keyword": "수원 샤오미 18 프로 맥스",
+  "secondary_keyword": "수원 샤오미 18 프로 맥스 사전예약",
+  "reason": "목요일 keyword 트랙. 당일 검색에서 2026-11-17 밤 샤오미 코리아가 18 프로 맥스 사전예약(11/23까지, 20만 원 할인)을 시작한 것이 가장 시의성 큰 신제품 이슈였고, 샤오미 공식 서비스센터 목록에 수원 영통구 큐에이드 동수원점이 있어 수원 실무(AS 동선·운영시간)를 쓸 수 있어 새 후보 SW58 추가. 신규 지원금 변화 보도는 찾지 못함. 기존 keyword 후보 중 SW46·SW47·SW49·SW53은 본 블로그 11-14~11-18 글(쓰던 폰 팔기·eSIM·효도폰·키즈폰)과 바로 겹치고, SW54 보험은 본 블로그 다음 주제(phone-insurance)라 피함. SW44 자급제 개통은 수원 알뜰폰 글(편의점 유심·eSIM)과 겹쳐 이번 글에서 링크 처리.",
+  "heads_read": {
+   "htglove/htglove.github.io": "19d9b786b46c4c522ff4eb340e663fb0546ca83f",
+   "suwon-seongji/suwon-seongji.github.io": "3cf445dec28870e838afac73d8465281a6ff30f0"
   },
-  {
-    "date": "2026-12-03",
-    "weekday": "목",
-    "track": "keyword",
-    "topic_id": "SW65",
-    "title": "수원 외국인 휴대폰 개통, 등록증 받고 한 회선부터",
-    "primary_keyword": "수원 외국인 휴대폰",
-    "secondary_keyword": "수원 외국인 휴대폰 개통",
-    "url": "https://suwon-seongji.github.io/guide/suwon-foreigner-phone/",
-    "reason": "목요일 키워드 트랙. 당일 웹 검색으로 확인한 이슈 중 12-01 보도된 전기통신사업법 시행령 개정(12-03 시행)과 외국인등록증 진위확인(12월)·외국인 1인 1회선(8월)이 시의성이 커 새 후보 SW65로 추가. 최적요금제 고지(12월)는 본 블로그 요금제 유지기간 글, 5G SA는 본 블로그 뉴스 글과 겹쳐 제외. 기존 keyword 후보 SW44·46·47·49~54는 이전 기록대로 본 블로그·수원 기존 글과 겹치고, SW55는 진행 중 사전예약 없음, SW09는 수원 효도폰 글의 배울 곳 섹션과 겹침. 외국인 개통은 두 저장소 어디에도 없는 질문이고 수원시 이주민 누리집·편의지도·생활안내서의 통번역 기관이라는 수원 자료가 있음. needs_data 후보는 local-facts.json이 비어 제외.",
-    "existing_posts": {
-      "htglove/htglove.github.io": 34,
-      "suwon-seongji/suwon-seongji.github.io": 27
-    },
-    "heads_read": {
-      "htglove/htglove.github.io": "afe5273867a1922b4146c02254ddaf0238527c63",
-      "suwon-seongji/suwon-seongji.github.io": "b879d687e5d263ae13226cf8ea02d1072e57d7b5"
-    },
-    "evidence": [
-      "지디넷코리아 2026-12-01 시행령 개정·외국인 1인 1회선·외국인등록증 진위확인",
-      "아이티데일리 2026-07-06 안면인증 의무화",
-      "정책브리핑 2025-12-24 과기정통부 안면인증 브리핑",
-      "SKT T world 구비서류 FAQ",
-      "KT Global Shop What You'll Need",
-      "경기다문화뉴스 2022-10-13 SKT 외국인 할부 제한",
-      "수원시 이주민 누리집·편의지도(2026-09-10)",
-      "수원시 2026 외국인주민 생활안내서"
-    ],
-    "duplicate_review": "본 블로그 34개·수원 27개 글과 제목·주제·키워드·소제목·문단 직접 비교: 외국인 개통을 다룬 글은 두 저장소에 없음. 수원 알뜰폰 글의 '외국인 셀프개통 제외' 한 문장, 재난문자 글의 영문 앱 언급, 본 블로그 가입제한 기본 제공 뉴스와는 질문이 다름. 계약서 대조·준비물·공동구매 비교는 링크로만 연결. validate.py 통과(최고 문단 유사도 0.234, 수원 갤럭시 A18 글).",
-    "unverified": "외국인 고객에게 안면인증이 실제 적용되는지, 외국인등록증 진위확인의 정확한 시작일은 통신사 공식 안내로 확인하지 못해 '확인하지 못함'으로 적음. KT 글로벌샵 안내는 게시일 미표시(저작권 2020), SKT 할부 표는 2022년 자료라 참고용으로만 표기. 수원출입국·외국인청 페이지(moj.go.kr)는 열지 못해 주소·관할·발급 기간은 쓰지 않음. 생활안내서 PDF 후반부(보이스피싱 항목)는 요약으로 확인. itdaily 대체인증 후속 기사는 열지 못함."
-  }
+  "existing_posts": {
+   "htglove/htglove.github.io": 19,
+   "suwon-seongji/suwon-seongji.github.io": 13
+  },
+  "evidence": [
+   "Xiaomi 코리아 출시 안내 페이지(사전예약 기간·혜택·보증)",
+   "Xiaomi 코리아 서비스센터 안내(큐에이드 동수원점·죽전점)",
+   "Xiaomi 코리아 고객 지원 센터(고객센터 시간·택배 수거 범위)",
+   "데일리안·아주경제 2026-11-18 가격 교차 확인",
+   "복지로 선택약정 25% 대상 안내(2021-07-09)"
+  ],
+  "duplicate_review": "본 블로그 19개·수원 13개 글과 제목·주제·키워드·소제목·문단 직접 비교: 샤오미·자급제 플래그십·샤오미 AS를 다룬 글 없음. 자급제 일반 설명과 선택약정 공식은 본 블로그 휴대폰 사는 곳·지원금 계산 글로 링크, 유심 구하는 창구는 수원 알뜰폰 글, 갤럭시·아이폰 수리센터는 수원 수리 글로 링크 처리. validate.py 통과(최고 문단 유사도 0.217, 수원 아이폰 글).",
+  "unverified": "국내판 eSIM·통신사 호환 상세, 공식 온라인 스토어 외 판매 채널, 사전예약과 첫 구매 기간 혜택 중복 여부, 휴대폰 택배 수리 가능 여부는 확인하지 못해 확인 안내로 처리. 올댓폰 시세표·공동구매의 샤오미 취급 여부 자료 없음(취급한다고 쓰지 않음). 수원 내 샤오미 스토어(판매·체험) 존재 여부는 스토어 찾기 페이지가 스크립트로만 열려 확인 못 해 언급하지 않음."
+ },
+ {
+  "date": "2026-11-20",
+  "weekday": "금",
+  "track": "keyword",
+  "topic_id": "SW59",
+  "title": "수원 휴대폰 블랙프라이데이 할인, 추첨 몫 빼고 계산",
+  "url": "https://suwon-seongji.github.io/guide/suwon-black-friday-phone/",
+  "primary_keyword": "수원 휴대폰 블랙프라이데이",
+  "secondary_keyword": "수원 휴대폰 블랙프라이데이 할인",
+  "reason": "금요일 keyword 트랙. 당일 검색에서 신제품 출시·요금제·공시지원금의 새 변화 보도는 찾지 못했고, 11월 30일 마감인 통신사 온라인몰 블랙프라이데이 기획전(SKT T 다이렉트샵 갤럭시 브랜드관)이 지금 진행 중인 가장 시의성 큰 구매 이슈라 새 후보 SW59 추가. 광고 최대 할인에 추첨 이용권이 섞여 있다는 점과 11/30(월) 마감 기준 수원 주말 방문·반납 일정을 수원 실무로 정리. 기존 keyword 후보 SW46·SW47·SW49·SW53은 본 블로그 11-14~11-18 글과 겹치고, SW54는 본 블로그 다음 주제라 계속 보류.",
+  "heads_read": {
+   "htglove/htglove.github.io": "e467d776ae00f0af8757e6aebf19f0b6b6f7c29e",
+   "suwon-seongji/suwon-seongji.github.io": "b4a92cbc2652dba06a142324f1048df2d06abf32"
+  },
+  "existing_posts": {
+   "htglove/htglove.github.io": 20,
+   "suwon-seongji/suwon-seongji.github.io": 14
+  },
+  "evidence": [
+   "SK텔레콤 T 다이렉트샵 갤럭시 브랜드관 Happy 11 BLACK FRIDAY 기획전 페이지(할인 구성, 이용권 추첨·조건·기한, 기종별 최대 할인 적용가, 반납 보상)"
+  ],
+  "duplicate_review": "본 블로그 20개·수원 14개 글과 제목·주제·키워드·소제목·문단 직접 비교: 블랙프라이데이·통신사 온라인몰 기획전·추첨 이용권을 다룬 글 없음. 지원금 vs 선택약정, 구매처 비교는 본 블로그 글 링크, 삼성스토어 실물·폴더블·폐휴대폰·주말 개통은 수원 기존 글 링크 처리. validate.py 통과(최고 문단 유사도 0.312, 수원 샤오미 글 — 통일 올댓폰 소개 문장 구간).",
+  "unverified": "KT닷컴 기획전 페이지는 리다이렉트만 반환돼 내용 확인 실패, LG U+ 기획전은 공식 페이지를 찾지 못해 다루지 않음. 기획전 페이지 뒷부분(약 9천 자)은 원문 미확인이라 그 부분 조건(요금제 세부, 추가 특별 할인 팝업 등)은 쓰지 않음. 할부 수수료율, 베스트 109 요금제 월정액, 수원 내 민팃 ATM 위치(공식 페이지 접근 실패), 배송 기간은 확인하지 못해 확인 안내로 처리."
+ },
+ {
+  "date": "2026-11-21",
+  "weekday": "토",
+  "track": "seongji",
+  "topic_id": "SW60",
+  "title": "수원 휴대폰 성지 개통 철회, 14일 안에 할 일",
+  "primary_keyword": "수원 휴대폰 성지 개통 철회",
+  "secondary_keyword": "수원 휴대폰 성지 개통",
+  "url": "https://suwon-seongji.github.io/guide/suwon-seongji-activation-cancel/",
+  "reason": "토요일 성지 트랙. 남은 seongji 후보 SW31·SW34·SW35·SW01은 11-18 기록대로 본 블로그 시세표·피해 예방·분쟁조정·번호이동 글과 수원 기존 글에 겹치고, SW21~SW30은 local-facts 자료 없음. 두 저장소 어디에도 개통 철회(사유별 기한·서류) 자체를 다룬 글이 없어(본 블로그 피해 유형 글은 보상금 제한 맥락에서 14일을 한 줄 언급) 새 성지 후보 SW60 추가. 수원 매장 개통 뒤 14일 일정, 수원 서비스센터 판정서 동선(수리 글 링크), 매장 접수 순서를 수원 실무로 정리. 당일 검색에서 새 출시·지원금 변화 보도는 찾지 못함.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 21,
+   "suwon-seongji/suwon-seongji.github.io": 15
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "d9237656a2a71fd811a00c423efe9da644376c25",
+   "suwon-seongji/suwon-seongji.github.io": "c222c4207ce1feaca3becea0fdd9e10d29aec809"
+  },
+  "evidence": [
+   "SK텔레콤 T 다이렉트샵 교환·반품·청약철회 안내(14일·불량판정서·애플 9일/30일·박스·일련번호)",
+   "T 다이렉트샵 고객센터 안내(확인서 원본 반납)",
+   "소비자가 만드는 신문 2026-01-08(통신 3사 철회 기준, LG유플러스 번호이동 4일)",
+   "소비자가 만드는 신문 2025-02-26(할부거래법 7일·14일, 단순 변심 불가 입장, 매장 개통 건 협의)"
+  ],
+  "duplicate_review": "본 블로그 21개·수원 15개 글과 제목·주제·키워드·소제목·문단 직접 비교: 개통 철회 사유별 기한·서류·14일 날짜 계산을 다룬 글 없음. 계약서 확인·신고·조정은 수원 준비물 글과 본 블로그 피해 유형·분쟁조정 글로 링크, 서비스센터 위치·시간은 수원 수리 글 링크로 처리. validate.py 통과(최고 문단 유사도 0.286, 수원 갤럭시 A18 글).",
+  "unverified": "KT·LG유플러스 공식 철회 안내 페이지는 직접 열지 않고 보도로만 인용. 할부거래법 원문과 생활법령정보(easylaw)는 열지 못해 보도 인용으로 표기. 삼성전자서비스·TUVA 수원 센터 페이지는 오늘 다시 열지 못해 운영시간은 11-08 수리 글 링크로 처리. 매장 개통 건의 실제 처리 기준과 올댓폰 공동구매 반품 조건은 자료 없어 확인 안내로 처리."
+ },
+ {
+  "date": "2026-11-22",
+  "weekday": "일",
+  "track": "keyword",
+  "topic_id": "SW05",
+  "title": "수원 휴대폰 교체 앱, 수원페이부터 옮기는 순서",
+  "primary_keyword": "수원 휴대폰 교체",
+  "secondary_keyword": "수원 휴대폰 교체 앱",
+  "url": "https://suwon-seongji.github.io/guide/suwon-pay-device-change/",
+  "reason": "일요일 키워드 트랙. 당일 웹 검색에서 새 출시·사전예약·요금제·지원금 변화 보도를 찾지 못해 새 후보를 추가하지 않음. 남은 keyword 후보 중 SW44 자급제·SW46 효도폰·SW47 키즈폰·SW49 중고폰·SW50 할부·SW52 요금제·SW53 eSIM·SW54 보험은 본 블로그 같은 주제 글(데이터 옮기기·효도폰·키즈폰·중고폰 체크리스트·성지 뜻 할부수수료·통신비·eSIM·보험)과 수원 기존 글(알뜰폰 개통·샤오미 자급제)에 겹치고, SW09 교육은 수원 현재 모집 자료를 열지 못함. SW05는 수원시 지역화폐 안내와 세 앱의 공식 스토어 정보로 수원 전용 내용이 충분해 선택(새빛톡톡·경기버스정보를 함께 다룸).",
+  "existing_posts": {
+   "htglove/htglove.github.io": 22,
+   "suwon-seongji/suwon-seongji.github.io": 16
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "5f6aa6bc862f215703f977ef353ac1adfd4f98b9",
+   "suwon-seongji/suwon-seongji.github.io": "e05399d84d7a75ab563867b288286f225f81d619"
+  },
+  "evidence": [
+   "수원특례시 수원페이(지역화폐) 안내(2026-07-30 수정)",
+   "App Store 경기지역화폐(코나아이)",
+   "App Store 새빛톡톡(수원시청)",
+   "경기신문 2026-07-28 새빛톡톡 보도",
+   "App Store 경기버스정보(경기도)"
+  ],
+  "duplicate_review": "본 블로그 22개·수원 16개 글과 제목·주제·키워드·소제목·문단 직접 비교: 수원페이·새빛톡톡·경기버스정보 등 수원 생활 앱의 폰 교체 순서를 다룬 글 없음. 일반 데이터 옮기기·초기화는 본 블로그 데이터 옮기기·중고폰 체크리스트 글 링크로 처리, 주말 개통은 수원 주말 방문 글 링크. validate.py 통과(최고 문단 유사도 0.218, 수원 개통 철회 글; 첫 검사 0.55였던 올댓폰 방문 경로 문단은 다시 씀).",
+  "unverified": "세 앱 모두 기기 변경 시 잔액·마일리지·즐겨찾기 이전에 대한 공식 안내를 찾지 못해 옛 폰 캡처·대조 방식으로만 안내. 2026년 수원페이 충전 한도·인센티브율은 수원시 페이지에 앱 확인으로만 돼 있어 다루지 않음. 수원시도서관 앱 스토어 페이지와 파주시 게시 경기지역화폐 앱 가이드 PDF(이미지형)는 열지 못함. 삼성 월렛 등 간편결제 재등록은 확인하지 않아 본문에서 제외."
+ },
+ {
+  "date": "2026-11-23",
+  "weekday": "월",
+  "track": "keyword",
+  "topic_id": "SW61",
+  "title": "수원 휴대폰 배터리 교체, 새 폰 사기 전 점검",
+  "primary_keyword": "수원 휴대폰 배터리 교체",
+  "secondary_keyword": "수원 휴대폰 배터리",
+  "url": "https://suwon-seongji.github.io/guide/suwon-phone-battery/",
+  "reason": "월요일 키워드 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(샤오미 18 프로 맥스·블랙프라이데이는 기존 글). 남은 keyword 후보 SW44·46·47·49·50·51·52·53·54는 본 블로그 같은 주제 글과 수원 기존 글에 겹치고, SW55는 진행 중 사전예약이 없으며, SW09는 수원시·평생학습 모집 페이지를 열지 못하고 수원미디어센터 목록에는 AI 창작 강좌만 확인돼 자료 부족, SW49는 수원 매입·안심거래 장소 공식 자료 미확인. 두 저장소 어디에도 없는 배터리 교체 판단을 겨울철 꺼짐 시기에 맞춰 새 후보 SW61로 추가(수원 TUVA 광교 공식 운영 정보 포함).",
+  "existing_posts": {
+   "htglove/htglove.github.io": 23,
+   "suwon-seongji/suwon-seongji.github.io": 17
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "8e9c9e172d71676dc4e6db20a4d456125573188d",
+   "suwon-seongji/suwon-seongji.github.io": "9b7c169373c8d885c7acd10fc042a148526a2a39"
+  },
+  "evidence": [
+   "삼성전자 배터리 알아보기",
+   "삼성전자 배터리 보호 TIP",
+   "Apple iPhone 배터리 서비스(미국 페이지)",
+   "Apple iPhone battery and performance(2026-06-01)",
+   "TUVA 수원 광교 센터 위치 안내"
+  ],
+  "duplicate_review": "본 블로그 23개·수원 17개 글과 제목·주제·키워드·소제목·문단 직접 비교: 배터리 상태 점검·교체 판단을 다룬 글 없음. 수원 수리 창구 글(SW48)은 센터 선택 질문이라 삼성 센터 정보는 링크로만 처리하고 TUVA 문단은 오늘 확인한 예약·당일 처리 관점으로 새로 씀. 시세표 용어·중고폰 정리는 본 블로그 링크. validate.py 통과(최고 문단 유사도 0.216, 수원 휴대폰 수리 글).",
+  "unverified": "기종별 배터리 교체 금액은 Apple 페이지 가격 표시가 로드되지 않고 삼성전자서비스 페이지가 오류로 열리지 않아 쓰지 않음(공식으로 견적 확인 안내). 삼성 북수원·수원·영통휴대폰센터 운영시간은 오늘 재확인 못 해 수리 글 링크와 센터 찾기 안내로 처리. 아이폰 충전 사이클 수 표시 위치는 원문 확인 못 해 제외."
+ },
+ {
+  "date": "2026-11-24",
+  "weekday": "화",
+  "track": "reserve",
+  "topic_id": "SW14",
+  "title": "수원 재난문자 신청, 새 폰에서 놓치지 않는 법",
+  "primary_keyword": "수원 재난문자",
+  "secondary_keyword": "수원 재난문자 신청",
+  "url": "https://suwon-seongji.github.io/guide/suwon-local-alerts/",
+  "reason": "화요일 키워드 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(최근 보도는 수능 이벤트 11-19, 갤S26 성지 시세 11-08, 방미통위 유통 시책 9-16으로 모두 기존 글에서 다룸). 남은 keyword 후보 SW44(자급제 개통)는 본 블로그 eSIM·구매처 글과 수원 알뜰폰·샤오미 글에 유심·eSIM·선택약정이 이미 겹치고, SW46·47·49~54는 본 블로그 같은 주제 글과 겹치며, SW55는 진행 중 사전예약 없음, SW09는 자료 부족. 대체 seongji 후보 SW31(시세표 조건)·SW34(계약서)·SW35(번호이동 상담)는 본 블로그 시세표·피해 유형·번호이동 글과 수원 준비물 글에 겹치고, SW01은 매장 위치 자료 없이 일반 동선뿐이라 제외. reserve SW14는 수원시가 실제 운영하는 시민 맞춤형 재난문자 공식 페이지가 확인되고 겨울철 안전안내문자 시기와 맞아 선택.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 24,
+   "suwon-seongji/suwon-seongji.github.io": 18
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "420ee348604cb1926a1b2bb7527ed618d6f6c394",
+   "suwon-seongji/suwon-seongji.github.io": "62fe38bac964d9e59a4114eddfc65c6cc29b6f81"
+  },
+  "evidence": [
+   "수원시 시민 맞춤형 재난문자 서비스",
+   "수원시 안전디딤돌 안내",
+   "삼성전자서비스 재난 문자 기능(2026-10-01)",
+   "국민안전처 재난문자 등급별 경보음(2016-01-11)",
+   "Apple Government Alerts on iPhone(2025-12-19)",
+   "기상청 재난성호우 긴급재난문자(2026-07-20)"
+  ],
+  "duplicate_review": "본 블로그 24개·수원 18개 글과 제목·주제·키워드·소제목·문단 직접 비교: 재난문자 수신·신청을 다룬 글 없음(본 블로그 KT 3G 글에 3G 재난문자 미지원 한 줄만 있어 링크 처리). 수원 두 경로 문단은 어제 배터리 글과 유사도 0.374가 나와 새로 씀. validate.py 통과(최고 문단 유사도 0.186, 수원 배터리 글).",
+  "unverified": "수원시 서비스 신청 페이지(suwon.go.kr/sms119)는 서버 오류로 열리지 않아 입력 항목·비용은 쓰지 않고 문의처 안내. 갤럭시 메뉴 경로는 삼성 안내의 안드로이드 12·11 기준이라 최신 One UI는 설정 검색 안내. 아이폰 한국어 메뉴명은 영문 페이지 기준이라 영문 병기. 등급별 dB·수신거부 불가는 2016년 발표 기준으로 명시. 번호 변경 시 재등록 필요 여부는 문의처 확인 안내."
+ },
+ {
+  "date": "2026-11-25",
+  "weekday": "수",
+  "track": "seongji",
+  "topic_id": "SW62",
+  "title": "수원 휴대폰 성지 사전승낙서, 서명 전 벽부터 보기",
+  "primary_keyword": "수원 휴대폰 성지 사전승낙서",
+  "secondary_keyword": "수원 휴대폰 성지 사전승낙",
+  "url": "https://suwon-seongji.github.io/guide/suwon-seongji-preapproval/",
+  "reason": "수요일 성지 트랙. 당일 웹 검색에서 새 출시·사전예약·지원금 변화 보도는 찾지 못함(최근 보도는 이용자 참여 신고제 10-01, 본 블로그 피해 유형 글에서 다룸). 남은 seongji 후보 SW31(시세표 조건)·SW34(계약서)·SW35(번호이동 상담)는 본 블로그 시세표·피해 유형·번호이동 글과 수원 준비물·철회 글에 겹치고, SW01은 매장 위치 자료 없이 일반 동선뿐이며, SW21~SW30은 local-facts 자료 없음. 두 저장소 어디에도 '사전승낙'을 다룬 글이 없어 판매 주체 확인(승낙서·인증마크·철회 공지문·계약서 판매점 대조)을 새 성지 후보 SW62로 추가.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 25,
+   "suwon-seongji/suwon-seongji.github.io": 19
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "fed0ef5703e82394f3ca1b7abf4abd3675623503",
+   "suwon-seongji/suwon-seongji.github.io": "776f6b82c1851b839ec4ec756b495af08297eab0"
+  },
+  "evidence": [
+   "방송통신위원회 보도자료 '휴대폰 판매점은 사전승낙서를 게시해 주세요'(2021-02-16)",
+   "방통위·과기정통부 보도자료 단말기유통법 폐지에 따른 시행령 개정 착수(2025-04-23)",
+   "아주경제 2025-07-17 승낙 표시 의무 전기통신사업법 이관·유지",
+   "뉴시스 2025-08-08 KAIT 2025-09-04 통합 인증마크·철회 공지문",
+   "수원시 행정정보종합센터 소비자보호 창구 안내(2026-11-25 확인)"
+  ],
+  "duplicate_review": "본 블로그 25개·수원 19개 글과 제목·주제·키워드·소제목·문단 직접 비교: 사전승낙서·인증마크·철회 공지문을 다룬 글 없음. 본 블로그 피해 유형 글의 '계약서 판매점 이름 확인' 한 줄·이동개통 신고는 링크 처리, 철회 기한은 수원 철회 글 링크, 개통 시간·준비물은 수원 기존 글 링크. validate.py 통과(최고 문단 유사도 0.256, 수원 개통 철회 글).",
+  "unverified": "사전승낙제 세부 요건(대리점 선임 승낙·KAIT 대행)이 전기통신사업법 어느 조문으로 옮겨졌는지는 원문 미확인이라 조문 번호를 쓰지 않음. 소비자가 쓸 수 있는 공식 사전승낙 조회 사이트는 확인하지 못해 언급하지 않음. 수원시 소비자보호 창구의 휴대폰 계약 처리 여부는 페이지에 없어 전화 문의로 안내."
+ },
+ {
+  "date": "2026-11-26",
+  "weekday": "목",
+  "track": "reserve",
+  "topic_id": "SW04",
+  "title": "수원 도서관 앱 모바일회원증, 새 폰에서 책나루까지 다시 켜기",
+  "primary_keyword": "수원 도서관 앱",
+  "secondary_keyword": "수원 도서관 앱 모바일회원증",
+  "url": "https://suwon-seongji.github.io/guide/suwon-library-mobile-card/",
+  "reason": "목요일 keyword 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(최근 보도는 수능 이벤트 11-19, 폴드8·아이폰18 지원금 9월, 최적요금제 고지 10월 시행으로 모두 기존 글 또는 본 블로그 유지기간·재약정 글에서 다룸). 남은 keyword 후보 SW44·46·47·49~54는 본 블로그 같은 주제 글과 수원 기존 글에 겹치고, SW55는 진행 중 사전예약 없음, SW09는 자료 부족. 대체 seongji 후보 SW31·SW34·SW35·SW01은 11-18·11-25 기록대로 겹치거나 자료 부족, SW21~SW30은 local-facts 자료 없음. reserve SW04는 수원시도서관 공식 안내(앱·모바일 회원증·책나루 5개 역 규칙)로 수원 전용 실무가 충분해 선택. 두 저장소에 도서관 앱·책나루를 다룬 글 없음.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 26,
+   "suwon-seongji/suwon-seongji.github.io": 20
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "3e7db7da779a95326d2d7b59faed59ff98d971cd",
+   "suwon-seongji/suwon-seongji.github.io": "ad9170c4a3dedbc894d3534b1a58de09b2e96ca4"
+  },
+  "evidence": [
+   "수원시 도서관사업소 '찾아가는 도서관'(책나루·모바일 앱 안내, 2026-11-26 확인)",
+   "수원시도서관 모바일(모바일 회원증·정회원·대출비밀번호·개인정보 재동의, 2026-11-26 확인)",
+   "수원특례시 공유 서비스 도서 대여(2026-11-26 확인)"
+  ],
+  "duplicate_review": "본 블로그 26개·수원 20개 글과 제목·주제·키워드·소제목·문단 직접 비교: 도서관 앱·모바일회원증·책나루를 다룬 글 없음(수원 공공와이파이 글은 설치 장소로 도서관을 한 줄 언급). 일반 데이터 이전은 본 블로그 링크, 수원페이·버스 앱은 수원 교체 앱 글 링크, 주말 개통은 수원 주말 글 링크. validate.py 통과(최고 문단 유사도 0.291, 수원 교체 앱 글의 성지·공동구매 링크 문장).",
+  "unverified": "앱 스토어 페이지(개발자·버전)는 열지 못해 앱 이름 대신 공식 안내의 검색어 '수원 도서관'만 씀. 책나루 기기에서 모바일 회원증 인정 여부, 무인기 이용 시간, 정회원 가입 서류·본인인증, 휴대폰 번호 변경 절차, 상호대차·전자도서관 세부는 도서관별 안내 페이지를 열지 못해 쓰지 않거나 문의로 안내."
+ },
+ {
+  "date": "2026-11-27",
+  "weekday": "금",
+  "track": "reserve",
+  "topic_id": "SW16",
+  "title": "수원 관광 앱 터치수원, 화성 가기 전 폰부터 점검",
+  "primary_keyword": "수원 관광 앱",
+  "secondary_keyword": "수원 관광 앱 터치수원",
+  "url": "https://suwon-seongji.github.io/guide/suwon-touch-suwon-app/",
+  "reason": "금요일 keyword 트랙. 당일 웹 검색에서 국내 신제품 출시·사전예약·요금제·지원금의 새 변화 보도를 찾지 못함(최근 보도는 폴드8 지원금 인상 10월, 2만원대 통합요금제 6~7월로 본 블로그 통신비·알뜰폰 글에서 다룸). 남은 keyword 후보 SW44·46·47·49~54는 11-22~11-26 기록대로 본 블로그 같은 주제 글과 수원 기존 글에 겹치고, SW55는 진행 중 사전예약 없음, SW09는 수원 현재 스마트폰 교육 모집 자료를 찾지 못함(수원시 접수 목록은 마감된 AI 티처 양성 과정뿐). 대체 seongji 후보 SW31·SW34·SW35·SW01은 기존 기록대로 겹치거나 자료 부족, SW21~SW30은 local-facts 자료 없음. reserve SW16은 수원시 공식 터치수원 안내·앱스토어 정보·한국관광공사 스마트관광도시·화성어차 공식 안내로 수원 전용 실무가 충분해 선택. 두 저장소에 관광 앱·수원화성을 다룬 글 없음.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 27,
+   "suwon-seongji/suwon-seongji.github.io": 21
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "12f2a973779a91b0741ee0ef82a468830d9057a6",
+   "suwon-seongji/suwon-seongji.github.io": "5b724d7be9f0094ace596e5b09e880a81d4d77f4"
+  },
+  "evidence": [
+   "수원특례시 '터치수원 앱 수원시 스마트 관광 앱'(수정일 2026-05-12, 2026-11-27 확인)",
+   "Apple App Store 터치수원(iOS 16.0 이상, 221.6MB, 버전 1.6.2, 2026-11-27 확인)",
+   "한국관광공사 스마트관광도시 수원(2026-11-27 확인)",
+   "수원특례시 화성어차 코스 안내(수정일 2026-05-12, 2026-11-27 확인)"
+  ],
+  "duplicate_review": "본 블로그 27개·수원 21개 글과 제목·주제·키워드·소제목·문단 직접 비교: 관광 앱·터치수원·수원화성·화성어차를 다룬 글 없음. 효도폰 초기 설정은 본 블로그 링크, 배터리는 수원 배터리 글 링크, 구매 비교는 수원 성지·공동구매 글 링크. validate.py 통과(최고 문단 유사도 0.357, 수원 도서관 앱 글의 두 경로 안내 문단).",
+  "unverified": "구글플레이 페이지(안드로이드 최소 버전·용량)와 수원시 관광 리플릿 PDF·일부 관광 페이지는 열지 못해 쓰지 않음. 회원가입·로그인 필요 여부, 화성어차 앱 예약 세부 절차·쿠폰 금액, 스탬프 기념품 내용, 사물함 위치는 확인하지 못해 쓰지 않거나 확인하도록 안내."
+ },
+ {
+  "date": "2026-11-28",
+  "weekday": "토",
+  "track": "seongji",
+  "topic_id": "SW63",
+  "title": "수원 휴대폰 성지 결제 방법, 이체 전에 물을 것",
+  "primary_keyword": "수원 휴대폰 성지 결제",
+  "secondary_keyword": "수원 휴대폰 성지 결제 방법",
+  "url": "https://suwon-seongji.github.io/guide/suwon-seongji-payment/",
+  "reason": "토요일 성지 트랙. 당일 웹 검색에서 새 출시·지원금 변화 보도는 찾지 못했고, 결제 관련으로 2026-10 여신전문금융업법 개정안 발의(현금 등 수수료 낮은 결제수단 할인 허용) 보도를 확인. 남은 seongji 후보 SW31(시세표 조건)·SW34(계약서)·SW35(번호이동 상담)는 기존 기록대로 본 블로그 시세표·피해 유형·번호이동 글과 수원 준비물·철회·사전승낙서 글에 겹치고, SW01은 매장 위치 자료 없이 일반 동선뿐이며, SW21~SW30은 local-facts 자료 없음. 두 저장소 어디에도 결제 수단(카드·이체·수원페이) 자체를 다룬 글이 없어(준비물 글 한 줄, 성지 뜻 글은 할부수수료만) 새 성지 후보 SW63 추가. 수원페이 가맹점 기준이 수원 전용 실무.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 28,
+   "suwon-seongji/suwon-seongji.github.io": 22
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "63a8f969e939c1b8a2b73a1bb9f979935fb7f421",
+   "suwon-seongji/suwon-seongji.github.io": "06d5b72b1189fe0693411ad63f1e4452579012ca"
+  },
+  "evidence": [
+   "신한카드 고객센터 '불법가맹점 제보'(여전법 제19조, 거래거절·수수료 전가 신고 대상, 게시일 미표시, 2026-11-28 확인)",
+   "머니투데이 '현금·페이머니 쓰면 10% 할인?'(2026-10-20, 개정안 발의 단계)",
+   "수원특례시 '수원페이 카드'(수정일 2026-07-30, 2026-11-28 확인)",
+   "수원특례시 '수원페이 가맹점 안내'(수정일 2026-02-27, 2026-11-28 확인)",
+   "아주경제 단통법 폐지 계약서 명시(2025-07-17)"
+  ],
+  "duplicate_review": "본 블로그 28개·수원 22개 글과 제목·주제·키워드·소제목·문단 직접 비교: 결제 수단(카드 결제·계좌이체 예금주·수원페이 가맹점)을 다룬 글 없음. 할부수수료는 본 블로그 성지 뜻 글, 제휴카드는 피해 유형 글, 예금주 대조는 수원 사전승낙서 글, 수원페이 앱 이전은 수원 교체 앱 글, 철회는 수원 철회 글로 링크. validate.py 통과(최고 문단 유사도 0.221, 수원 사전승낙서 글의 두 경로 안내 문단; 처음 0.527이던 두 경로·마무리 문단을 다시 써서 낮춤).",
+  "unverified": "국세청 현금영수증 의무발행업종 페이지와 법제처 법령 원문(여전법)은 열지 못해 의무발행 여부·조문 원문은 쓰지 않고 카드사 안내와 보도로 대체. 수원시 두 페이지는 본문 일부가 요약으로만 읽혀 인센티브 비율·충전 한도·소득공제율 수치는 쓰지 않고 앱 확인으로 안내. 휴대폰 판매점의 수원페이 가맹 여부는 매장별로 미확인."
+ },
+ {
+  "date": "2026-11-29",
+  "weekday": "일",
+  "track": "keyword",
+  "topic_id": "SW64",
+  "title": "수원 휴대폰 교통카드 이전, 잔액·경기패스부터 챙기기",
+  "primary_keyword": "수원 휴대폰 교통카드",
+  "secondary_keyword": "수원 휴대폰 교통카드 이전",
+  "url": "https://suwon-seongji.github.io/guide/suwon-phone-transit-card/",
+  "reason": "일요일 키워드 트랙. 당일 웹 검색에서 진행 중인 신제품 사전예약·요금제 개편은 찾지 못했고(갤럭시 S27은 2027년 1~2월 공개 예상 유출 보도, 메모리 원가발 가격 인상 우려 보도, 갤럭시 S26 지원금 확대 보도는 기존 S26·시세 변동 글과 겹침), 연말 교체 수요가 이어지는 시점이라 폰 교체 실무 주제로 판단. 남은 keyword 후보 SW44(자급제)·SW53(eSIM)은 수원 알뜰폰 글과 본 블로그 eSIM 글, SW46·SW47·SW49·SW54는 본 블로그 효도폰·키즈폰·중고폰·보험 글, SW50은 수원 결제 글과 겹치고, SW09는 수원 스마트폰 교육 현행 모집 자료를 찾지 못했으며, SW51·SW52는 지역명만 바꾼 글이 될 위험이 커 보류. 두 저장소에 휴대폰 교통카드 이전과 경기패스·경기도 청소년 교통비 카드 재등록을 다룬 글이 없어(본 블로그 중고폰 글 한 줄, 수원 교체 앱 글은 수원페이·새빛톡톡·버스 앱) 새 후보 SW64 추가. 경기도민 대상 The 경기패스와 수원시 안내 청소년 교통비 포털 카드 등록이 수원 실무.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 29,
+   "suwon-seongji/suwon-seongji.github.io": 23
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "86a92064e528ca789e3aef441f4e6a79d1a3906a",
+   "suwon-seongji/suwon-seongji.github.io": "8e199fcf7910c980ca6571e796b0461599e3cf62"
+  },
+  "evidence": [
+   "삼성전자서비스 '삼성월렛 교통카드 사용 방법'(2026-10-05, 기기변경 신청·3일 제한·삭제 전 환불)",
+   "이즐 공식 블로그 모바일이즐 FAQ ⑤(2026-09-30 수정, 잔액 보관·이전 받기)",
+   "SBS Biz 2025-04-29 유심 교체 시 티머니 잔액 0원·환불 순서",
+   "뉴스1 2025-04-30·스마트투데이 2025-04-29 K-패스 카드번호 재등록",
+   "Apple KR Apple Pay 교통카드(카드 간 잔액 이전 불가)",
+   "수원특례시 대중교통과 '경기도 청소년 교통비 지원'(수정 2025-08-07, 카드 2장 등록)",
+   "경인방송 2026-04-15·정책브리핑 2026-01-19·서울신문 2026-06-12 경기패스·모두의 카드"
+  ],
+  "duplicate_review": "본 블로그 29개·수원 23개 글과 제목·주제·키워드·소제목·문단 직접 비교: 휴대폰 교통카드 잔액 이전과 K-패스·청소년 교통비 카드 재등록을 다룬 글 없음. 일반 데이터 이전·초기화는 본 블로그 글 링크, 수원페이 앱 이전은 수원 교체 앱 글 링크로 처리하고 반복하지 않음. validate.py 통과(최고 문단 유사도 0.296, 수원 교체 앱 글).",
+  "unverified": "모바일티머니 공식 FAQ와 K-패스 누리집 재등록 화면, 경기도 경기패스 공식 페이지(gg.go.kr 서버 오류)는 열지 못해 보도와 운영사 블로그로 대체. 아이폰 기기 교체 시 티머니 이전 단계는 Apple 페이지에 없어 대조 방법만 안내. 재등록 전 이용분의 환급 반영 여부는 공식 문구 미확인으로 보수적 가정임을 본문에 명시. 서울신문의 시차 출퇴근 한시 상향(9월까지)은 현행 여부 미확인으로 제외. 수원시 청소년 교통비 페이지 뒷부분은 요약으로만 읽음."
+ },
+ {
+  "date": "2026-11-30",
+  "weekday": "월",
+  "track": "keyword",
+  "topic_id": "SW46",
+  "title": "수원 효도폰 개통, 바꾼 뒤 배울 곳까지 한 번에",
+  "primary_keyword": "수원 효도폰",
+  "secondary_keyword": "수원 효도폰 개통",
+  "url": "https://suwon-seongji.github.io/guide/suwon-senior-phone/",
+  "reason": "월요일 키워드 트랙. 당일 웹 검색에서 진행 중인 신제품 사전예약은 찾지 못했고, 최근 이슈(11-20 가입제한서비스 기본 적용, 12월 5G SA 상용화, 10월 최적요금 고지, 수험생 이벤트)는 본 블로그 뉴스 글과 수원 수험생 글이 이미 다뤄 새 후보를 추가하지 않음. SW46은 이전 실행에서 본 블로그 효도폰 글과 겹쳐 보류했으나, 이번에 수원시 누리집 노인복지관 연락처·기초연금 창구, 인계동·영화동 주민자치회 2026년 스마트폰 교육 보도, 경기도 AI디지털배움터 자료를 확인해 '개통 날 동선과 개통 뒤 수원에서 배울 곳'으로 본 블로그(기종 선택·초기 설정·감면 금액)와 다른 질문을 세움.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 30,
+   "suwon-seongji/suwon-seongji.github.io": 24
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "9a7dde8843665a32d41ae39ec5763dab27a2fc0c",
+   "suwon-seongji/suwon-seongji.github.io": "cf779151b560be5d4838fc9dedb7b4053696b55d"
+  },
+  "evidence": [
+   "SBS Biz 2026-07-05 개통 본인확인 강화·기기변경 제외",
+   "SBS Biz 2026-06-30 고령자 대체 인증",
+   "파이낸셜뉴스 2026-11-22 가입제한서비스 기본 적용",
+   "SK텔레콤 뉴스룸 2026-08-20 3G 신규가입 중단·65세 뉴실버요금제",
+   "SBS Biz 2026-11-02 KT 3G 신규가입·번호이동·기기변경 중단",
+   "뉴시스 2026-05-06 LGU+ 65세 음성·문자 자동",
+   "디지털데일리 2026-06-05 KT 65+덤 자동",
+   "수원시 기초연금지원제도(수정 2026-02-25)",
+   "수원시 노인복지관 운영(수정 2024-02-26)",
+   "경기탑뉴스 2026-10-12 인계동 경로당 교육",
+   "웹이코노미 2026-09-09 영화동 디지털 생활문해교육",
+   "경기신문 2026-05-27 경기도 AI디지털배움터"
+  ],
+  "duplicate_review": "본 블로그 30개·수원 24개 글과 제목·주제·키워드·소제목·문단 직접 비교: 본 블로그 효도폰 글(기종 비교·초기 설정·65세 혜택 표·감면 금액·체크리스트)과 겹치는 내용은 2~3문장 요약과 링크로 처리, 3G·가입제한은 본 블로그 뉴스 글 링크, 초본 발급처는 수원 방문 준비물 글 링크. 수원 노인복지관·동 주민자치회·AI디지털배움터 연결과 자녀 방문 횟수 공식은 두 저장소에 없음. validate.py 통과(최고 문단 유사도 0.194, 터치수원 글; 처음 0.39였던 구매 경로 문단은 고쳐 씀).",
+  "unverified": "부모님 명의 대리 개통 서류는 T world FAQ가 열리지 않아 통신사 공식 안내 미확인으로 본문에 '매장·고객센터에 확인'으로 처리. SK텔레콤 65세 이상 일반 요금제 음성·문자 혜택은 확인 자료 없음. 노인복지관 페이지는 2024-02 수정본이고 스마트폰 수업 운영 여부가 없어 전화 확인을 안내. AI디지털배움터 누리집 주소와 현재 모집은 미확인(gg.go.kr 서버 오류). LGU+ 데이터 안심옵션 적용 범위는 보도마다 달라 본문에서 제외."
+ },
+ {
+  "date": "2026-12-01",
+  "weekday": "화",
+  "track": "keyword",
+  "topic_id": "SW47",
+  "title": "수원 키즈폰 개통, 스쿨존 앱부터 확인",
+  "primary_keyword": "수원 키즈폰",
+  "secondary_keyword": "수원 키즈폰 개통",
+  "url": "https://suwon-seongji.github.io/guide/suwon-kids-phone/",
+  "reason": "화요일 키워드 트랙. 당일 웹 검색에서 진행 중인 신제품 사전예약이나 새 지원금 변화는 찾지 못했고, 12월 1일 5G SA 상용화는 본 블로그 11-28 글이 다뤄 새 후보를 추가하지 않음. SW44(자급제)·SW53(eSIM)은 수원 알뜰폰·샤오미 글과 본 블로그 eSIM 글과 겹쳐 제외. SW47은 11월 25일 수원특례시의회 행정사무감사에서 지적된 수원시 스쿨존 보행 중 스마트폰 제한 장치(12개 초등학교, 앱 설치 학생에게만 작동)라는 수원 고유 근거가 있어 본 블로그 키즈폰 글(기종·통신사·보호 설정)과 다른 질문으로 세움.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 30,
+   "suwon-seongji/suwon-seongji.github.io": 25
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "0eba64bf5dbf108c0b5ea9c373cf8e1c1934a6b0",
+   "suwon-seongji/suwon-seongji.github.io": "89971d97b1df02193f401cef931a50d07582e65a"
+  },
+  "evidence": [
+   "서울신문 2023-11-20 수원 앱 사용 제한 스쿨존 9개교",
+   "서울신문 2025-11-26 11개교",
+   "머니투데이 2026-08-28 작동 방식·사용 시도율·2,200명",
+   "웹이코노미 2026-11-26 행정사무감사 12개교·5억3천만 원",
+   "경기중앙신문 2026-11-26",
+   "한국교육신문 2026-09-11 학칙 정비 83.2%·소지형 57.6%·분리보관형 42.0%",
+   "정책브리핑 2025-09-15 수업 중 사용 제한·예외",
+   "수원시 청소년동반자 프로그램(수정 2024-02-23) 212-1318",
+   "수원시 청소년 상담 페이지",
+   "비전21뉴스 2026-08-13 보호자 교육(종료)"
+  ],
+  "duplicate_review": "본 블로그 30개·수원 25개 글과 제목·주제·키워드·소제목·문단 직접 비교: 본 블로그 아이 첫 키즈폰 글(키즈폰 vs 일반폰, 통신 3사, 학교 제한 법, 서류, 패밀리 링크)은 첫 문단 링크와 1~2문장 요약으로 처리, 학교 수거 비율은 다른 출처(한국교육신문 6개월 점검)로 짧게, 서류는 수원 수험생 글·준비물 글 링크. 스쿨존 보행안전 앱과 의회 지적, 앱 설치 가능 여부 확인, 첫 폰 월 부담 공식, 청소년상담복지센터는 두 저장소에 없음. validate.py 통과(최고 문단 유사도 0.171, 수원 수험생 글).",
+  "unverified": "스쿨존 보행안전 앱의 현재 12개교 명단·앱 이름·설치 절차·지원 기종은 공개 자료에서 확인하지 못해 학교 확인으로 안내(개발사 알티앤씨 사이트는 접근 불가). 수원시 청소년상담복지센터 운영시간·주소는 수원시 페이지 일부만 확인돼 본문에서 제외. 경기 스마트쉼센터 자료는 확인 실패로 제외."
+ },
+ {
+  "date": "2026-12-02",
+  "weekday": "수",
+  "track": "seongji",
+  "topic_id": "SW34",
+  "title": "수원 휴대폰 성지 계약서 확인, 집에 와서 앱과 맞추기",
+  "primary_keyword": "수원 휴대폰 성지 계약서",
+  "secondary_keyword": "수원 휴대폰 성지 계약서 확인",
+  "url": "https://suwon-seongji.github.io/guide/suwon-seongji-contract-review/",
+  "reason": "수요일 성지 트랙. 남은 성지 후보 중 SW35(번호이동 상담)는 수원 알뜰폰 글의 번호이동 마감 시간표·정리할 돈과 주말 개통 글, 본 블로그 번호이동·기기변경 글과 겹치고, SW31(시세표 상담 전 조건)은 본 블로그 시세표 읽는 법과 수원 공동구매 비교 글의 '카페에 물을 네 가지'와 겹치며, SW01(동선)은 매장 위치 자료 없이 쓰면 얇아 제외. SW34는 현행 시행령 제37조의15(계약서 명시 6개 항목)·제37조의3(사본 1개월 송부)과 11-20 신규 가입자 가입제한 기본 제공이라는 확인 가능한 공식 근거가 있고, 서명 '뒤' 개통 다음 날 3곳 대조라는 질문은 두 저장소에 없음. needs_data 후보(SW21~SW30)는 local-facts.json이 비어 있어 제외.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 32,
+   "suwon-seongji/suwon-seongji.github.io": 26
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "b588ada35a42d6a381df94e50f2ff723a78c9b08",
+   "suwon-seongji/suwon-seongji.github.io": "6feb83ac4abc83987ccd361e860ce7bf08022d14"
+  },
+  "evidence": [
+   "LawPlayer(국가법령정보센터 원문) 전기통신사업법 시행령 제37조의15·제37조의13·제37조의3, 공포 2026-11-17",
+   "디지털데일리 2026-05-15 시행령 4월 말 시행",
+   "뉴시스 2025-07-19 단통법 폐지 A to Z",
+   "T world FAQ 할부 수수료·나의 가입 정보",
+   "마이케이티·U+one App Store 설명",
+   "MTN 2026-09-22 마이케이티 개편",
+   "뉴시스 2023-10-25 PASS 가입사실현황조회",
+   "디지털투데이 2026-11-16 가입제한 기본 제공 고시"
+  ],
+  "duplicate_review": "본 블로그 32개·수원 26개 글과 제목·주제·키워드·소제목·문단 직접 비교: 본 블로그 성지 피해 유형 글(서명 전 계약서 체크)·통신분쟁 조정 글·가입제한 해제 글은 링크로 처리, 수원 결제 글의 할부원금 공식·사전승낙서 글의 수원 창구·개통 철회 글의 14일은 링크로만 연결. 시행령 제37조의15 6개 항목, 제37조의3 사본 송부, 통신사 앱·명의 조회 3곳 대조 표, '앱 숫자 − 계약서 숫자' 공식은 두 저장소에 없음. validate.py 통과(최고 문단 유사도 0.308, 수원 사전승낙서 글 — 통일 올댓폰 소개 문단).",
+  "unverified": "엠세이퍼 공지 원문(msafer.or.kr)과 T 통화매니저 페이지는 이번 실행에서 열지 못해 디지털투데이 보도로 대체하고 11-20 시행은 보도 표현대로 적음. 통신 3사 앱의 정확한 현재 메뉴 경로는 SKT FAQ 외에는 앱 설명 수준까지만 확인. 계약서 사본을 매장·고객센터에서 즉시 받는 절차는 공식 자료를 찾지 못해 '요청·문의'로만 안내."
+ },
+ {
+  "date": "2026-12-03",
+  "weekday": "목",
+  "track": "keyword",
+  "topic_id": "SW65",
+  "title": "수원 외국인 휴대폰 개통, 등록증 받고 한 회선부터",
+  "primary_keyword": "수원 외국인 휴대폰",
+  "secondary_keyword": "수원 외국인 휴대폰 개통",
+  "url": "https://suwon-seongji.github.io/guide/suwon-foreigner-phone/",
+  "reason": "목요일 키워드 트랙. 당일 웹 검색으로 확인한 이슈 중 12-01 보도된 전기통신사업법 시행령 개정(12-03 시행)과 외국인등록증 진위확인(12월)·외국인 1인 1회선(8월)이 시의성이 커 새 후보 SW65로 추가. 최적요금제 고지(12월)는 본 블로그 요금제 유지기간 글, 5G SA는 본 블로그 뉴스 글과 겹쳐 제외. 기존 keyword 후보 SW44·46·47·49~54는 이전 기록대로 본 블로그·수원 기존 글과 겹치고, SW55는 진행 중 사전예약 없음, SW09는 수원 효도폰 글의 배울 곳 섹션과 겹침. 외국인 개통은 두 저장소 어디에도 없는 질문이고 수원시 이주민 누리집·편의지도·생활안내서의 통번역 기관이라는 수원 자료가 있음. needs_data 후보는 local-facts.json이 비어 제외.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 34,
+   "suwon-seongji/suwon-seongji.github.io": 27
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "afe5273867a1922b4146c02254ddaf0238527c63",
+   "suwon-seongji/suwon-seongji.github.io": "b879d687e5d263ae13226cf8ea02d1072e57d7b5"
+  },
+  "evidence": [
+   "지디넷코리아 2026-12-01 시행령 개정·외국인 1인 1회선·외국인등록증 진위확인",
+   "아이티데일리 2026-07-06 안면인증 의무화",
+   "정책브리핑 2025-12-24 과기정통부 안면인증 브리핑",
+   "SKT T world 구비서류 FAQ",
+   "KT Global Shop What You'll Need",
+   "경기다문화뉴스 2022-10-13 SKT 외국인 할부 제한",
+   "수원시 이주민 누리집·편의지도(2026-09-10)",
+   "수원시 2026 외국인주민 생활안내서"
+  ],
+  "duplicate_review": "본 블로그 34개·수원 27개 글과 제목·주제·키워드·소제목·문단 직접 비교: 외국인 개통을 다룬 글은 두 저장소에 없음. 수원 알뜰폰 글의 '외국인 셀프개통 제외' 한 문장, 재난문자 글의 영문 앱 언급, 본 블로그 가입제한 기본 제공 뉴스와는 질문이 다름. 계약서 대조·준비물·공동구매 비교는 링크로만 연결. validate.py 통과(최고 문단 유사도 0.234, 수원 갤럭시 A18 글).",
+  "unverified": "외국인 고객에게 안면인증이 실제 적용되는지, 외국인등록증 진위확인의 정확한 시작일은 통신사 공식 안내로 확인하지 못해 '확인하지 못함'으로 적음. KT 글로벌샵 안내는 게시일 미표시(저작권 2020), SKT 할부 표는 2022년 자료라 참고용으로만 표기. 수원출입국·외국인청 페이지(moj.go.kr)는 열지 못해 주소·관할·발급 기간은 쓰지 않음. 생활안내서 PDF 후반부(보이스피싱 항목)는 요약으로 확인. itdaily 대체인증 후속 기사는 열지 못함."
+ },
+ {
+  "date": "2026-12-04",
+  "weekday": "금",
+  "track": "keyword",
+  "topic_id": "SW66",
+  "title": "수원 모바일 고지서 자동차세, 폰 명의부터 확인",
+  "primary_keyword": "수원 모바일 고지서",
+  "secondary_keyword": "수원 모바일 고지서 자동차세",
+  "url": "https://suwon-seongji.github.io/guide/suwon-mobile-tax-notice/",
+  "reason": "금요일 키워드 트랙. 당일 웹 검색에서 진행 중인 신제품 사전예약은 찾지 못했고, 12-01 보도된 시행령 개정(최적요금제 고지·원스트라이크아웃·복합인증)은 본 블로그 12-03 최적요금제 글과 수원 12-03 외국인 개통 글이 다뤄 제외. 기존 keyword 후보 SW44·49~54는 이전 기록대로 본 블로그·수원 기존 글과 겹치고 SW55는 진행 중 사전예약 없음, SW09는 수원 효도폰 글과 겹침. 12월 16~31일 자동차세 2기분 납기를 앞두고, 수원시가 2024-11 도입한 모바일 전자고지가 신청 없이 '본인 명의 스마트폰'으로 발송되며 12월 자동차세 징수율 상승 폭이 가장 컸다는 수원 고유 자료가 있어, 폰 명의·폰 교체·번호이동과 고지 수신이라는 휴대폰 질문으로 새 후보 SW66 추가. 두 저장소에 전자고지·자동차세를 다룬 글 없음. needs_data 후보는 local-facts.json이 비어 제외.",
+  "existing_posts": {
+   "htglove/htglove.github.io": 35,
+   "suwon-seongji/suwon-seongji.github.io": 28
+  },
+  "heads_read": {
+   "htglove/htglove.github.io": "5ec9d3a083aefa7c131494e044c345d39e055d90",
+   "suwon-seongji/suwon-seongji.github.io": "711b612798170fc86e22dd7b0730932827cd568c"
+  },
+  "evidence": [
+   "서울신문 2026-01-08 수원시 모바일 전자고지 징수율·발송 방식",
+   "KPI뉴스 2025-01-22 수원시 전자고지 확대",
+   "헤럴드경제 2025-08-03 수원시 군소음보상금 모바일 통지(행정 마크 번호·등기 재발송)",
+   "바이라인네트워크 2026-03-26 KISA·수원시 음성 전자고지",
+   "수원시 이달의 지방세(2026-02-09 수정) 자동차세 2기분 납기·세정과",
+   "정책브리핑 정책기자단 2026-02-02 위택스·연납 5%",
+   "정책브리핑 정책기자단 2025-01-22 전자송달·자동납부 공제",
+   "LG유플러스 2022-01-11 통신3사 공인알림문자"
+  ],
+  "duplicate_review": "본 블로그 35개·수원 28개 글과 제목·주제·키워드·소제목·문단 직접 비교: 전자고지·자동차세·위택스를 다룬 글은 두 저장소에 없음. 폰 교체 앱 일반은 수원 11-22 교체 앱 글, 계약서 대조는 12-02 글로 링크만 연결. validate.py 통과(최고 문단 유사도 0.47, 수원 외국인 개통 글의 통일 소개 문장·두 경로 구성).",
+  "unverified": "수원시 세무 페이지(tax05_08)와 2026-07 PDF는 열지 못함. 모바일 미열람 시 자동차세 종이 고지 발송 시점, 수원시 전자송달·자동납부 공제 금액, 2027년 연납 공제율, 알뜰폰 회선의 공인알림문자 수신 여부, 가족 명의 폰일 때 실제 발송 경로는 확인하지 못해 미확인으로 표기. 연납 5%와 위택스 기능은 정책기자단 기고 기준."
+ }
 ]

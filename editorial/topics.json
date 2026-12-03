@@ -612,5 +612,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-foreigner-phone/",
     "published_date": "2026-12-03"
+  },
+  {
+    "id": "SW66",
+    "track": "keyword",
+    "title": "수원 모바일 고지서 자동차세, 폰 명의부터 확인",
+    "slug": "suwon-mobile-tax-notice",
+    "requirement": "수원시 모바일 전자고지(2024-11 도입, 카카오·KT 등 공인전자문서중계자, 신청 무관 본인 명의 스마트폰 발송) 통로 표, 가족 명의 폰·법인폰일 때 미수신 위험과 위택스 직접 조회, 2기분 자동차세(12-01 기준·12-16~31 납기, 세정과), 연납 공식(2026 공제율 5%, 2027 미확인), 폰 교체·번호이동 때 고지 문서 순서, 공인알림문자·수원시 행정 마크 번호로 스미싱 구분, KISA 음성 전자고지, 상황별 정리, 수원 두 경로. 전자송달 공제 금액·미열람 종이 발송 시점은 미확인으로 표기",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-mobile-tax-notice/",
+    "published_date": "2026-12-04"
   }
 ]
