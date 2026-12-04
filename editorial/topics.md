@@ -15,8 +15,8 @@
   - 신분증·기존 폰 백업·결제수단·가족 명의 등 방문 개통 준비물. 통신사 공식 안내로 확인
 - [x] SW34 수원 휴대폰 성지 계약서 확인, 집에 와서 앱과 맞추기 (suwon-seongji-contract-review) — 2026-12-02 발행: https://suwon-seongji.github.io/guide/suwon-seongji-contract-review/
   - 개통 다음 날 계약서·통신사 앱·PASS/엠세이퍼 3곳 대조 표, 시행령 제37조의15 명시 6개 항목·제37조의3 사본 1개월 송부, 통신 3사 앱 확인 위치, 신규 가입자 가입제한 기본 제공, 차이 공식과 문의 순서, 상황별 정리, 수원 두 경로
-- [ ] SW35 수원 휴대폰 성지 번호이동 상담 받을 때 (suwon-seongji-porting-visit) — 공식 자료 조사 필요
-  - 번호이동 방문 상담 시 확인할 절차·시간대·해지 위약금 확인 경로. 공식 자료 기준
+- [x] SW35 수원 휴대폰 성지 번호이동 후, 이전 통신사 정리 (suwon-seongji-porting-after) — 2026-12-05 발행: https://suwon-seongji.github.io/guide/suwon-seongji-porting-after/
+  - 번호이동 개통 뒤 이전 통신사의 남은 할부금·위약금·결합 할인반환금·미환급금·멤버십 확인. 상담 전 준비물·개통 시간·유형 비교는 기존 글 링크로 처리
 - [x] SW36 수원 휴대폰 성지 주말 방문 전 확인 (suwon-seongji-weekend-visit) — 2026-11-07 발행: https://suwon-seongji.github.io/guide/suwon-seongji-weekend-visit/
   - 주말·공휴일 개통 가능 여부, 전산 시간 등 공식 안내 확인. 매장별 영업시간은 자료 없으면 단정 금지
 - [x] SW60 수원 휴대폰 성지 개통 철회, 14일 안에 할 일 (suwon-seongji-activation-cancel) — 2026-11-21 발행: https://suwon-seongji.github.io/guide/suwon-seongji-activation-cancel/

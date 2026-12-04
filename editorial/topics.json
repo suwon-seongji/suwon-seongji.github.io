@@ -52,12 +52,12 @@
   {
     "id": "SW35",
     "track": "seongji",
-    "title": "수원 휴대폰 성지 번호이동 상담 받을 때",
-    "slug": "suwon-seongji-porting-visit",
-    "requirement": "번호이동 방문 상담 시 확인할 절차·시간대·해지 위약금 확인 경로. 공식 자료 기준",
-    "status": "research",
-    "published_url": null,
-    "published_date": null
+    "title": "수원 휴대폰 성지 번호이동 후, 이전 통신사 정리",
+    "slug": "suwon-seongji-porting-after",
+    "requirement": "번호이동 개통 뒤 이전 통신사의 남은 할부금·위약금·결합 할인반환금·미환급금·멤버십 확인. 상담 전 준비물·개통 시간·번호이동/기기변경 비교는 기존 글 링크로 처리. 공식 자료 기준",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-porting-after/",
+    "published_date": "2026-12-05"
   },
   {
     "id": "SW36",
