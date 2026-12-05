@@ -387,7 +387,7 @@
     "id": "SW07",
     "title": "수원 공영주차장 모바일 이용 안내",
     "slug": "suwon-public-parking-mobile",
-    "requirement": "수원도시공사 공식 모바일 정산 지원 장소·방법 확인",
+    "requirement": "수원도시공사 공식 모바일 정산 지원 장소·방법 확인. SW67(주정차 단속 알림 앱)에서 공영주차장 검색·새빛주차패스를 일부 다뤘으므로 쓸 때 모바일 정산 절차 중심으로",
     "status": "research",
     "published_url": null,
     "published_date": null,
@@ -622,5 +622,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-mobile-tax-notice/",
     "published_date": "2026-12-04"
+  },
+  {
+    "id": "SW67",
+    "track": "keyword",
+    "title": "수원 주정차 단속 알림 앱, 폰 바꾸면 휘슬부터",
+    "slug": "suwon-parking-alert",
+    "requirement": "수원시 CCTV 단속 사전알리미 휘슬 전환(기존 서비스 2025-12-31 종료, 2026-01-01부터 휘슬만), 가입 세 경로(앱·pw.010car.kr 지역코드 1037·1599-6270)와 단속알림 별도 신청, 알림 오는 단속/안 오는 단속 표, 폰 교체·번호 변경 때 로그인·알림 권한·지역·수신 번호 4가지, 소유자·이용자 인증, 위반 조회 위택스 이전(2024-02-13)·납부 3경로, 공영주차장 검색·새빛주차패스·고정형 CCTV 공공데이터, 미룬 대가 공식, 상황별 정리, 수원 두 경로. 번호 변경 메뉴·폰 교체 후 소유주 재인증 여부는 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-parking-alert/",
+    "published_date": "2026-12-06"
   }
 ]
