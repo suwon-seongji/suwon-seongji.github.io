@@ -465,12 +465,12 @@
   },
   {
     "id": "SW18",
-    "title": "수원 공공체육시설 휴대폰 예약 준비",
-    "slug": "suwon-sports-mobile-booking",
-    "requirement": "수원도시공사 등 실제 공식 예약 서비스·모바일 화면 확인",
-    "status": "research",
-    "published_url": null,
-    "published_date": null,
+    "title": "수원 체육시설 예약, 폰에서 창구 세 곳부터 구분",
+    "slug": "suwon-sports-booking",
+    "requirement": "수원시 통합예약·경기공유서비스(테니스장 3곳)·네이버 예약(서수원체육공원 유소년 축구장) 세 창구 구분 표, 통합회원 휴대폰·아이핀 인증과 가입 후 간편인증 12종·SNS 최초 인증·90일 전 재동의, 14세 미만 법정대리인 동의, 축구장 매월 1일 10시·짝수 2시간·월 2회 규칙, 테니스장 2시간 요금표·현장 감면, 선착순 강좌 대기 연락 번호, 1인 부담 공식, 상황별 정리, 수원 두 경로. 경기공유서비스 접수 시각·취소 규정과 14세 미만 인증 명의는 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-sports-booking/",
+    "published_date": "2026-12-07",
     "track": "reserve"
   },
   {
