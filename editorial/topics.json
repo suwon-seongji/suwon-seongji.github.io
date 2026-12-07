@@ -632,5 +632,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-parking-alert/",
     "published_date": "2026-12-06"
+  },
+  {
+    "id": "SW68",
+    "track": "keyword",
+    "title": "수원 군입대 휴대폰 정지, 군인 할인과 먼저 비교",
+    "slug": "suwon-enlistment-phone",
+    "requirement": "군입대 전 휴대폰 선택지 3가지 표(군 장기 일시정지·군인 할인 유지·해지), SKT 군입대 장기정지 인정 서류·매장 방문 신청·정지 요금 면제·약정 기간 제외·만료 7일 전 확인과 직권해지, SKT 군인 할인 20%·일과 외 5GB·입대 30일 전~전역월, 0플랜 슈퍼히어로 2026-07-02 신규 중단, 병사 사용 시간·투폰 제재, 수원 경인지방병무청 병역진로설계지원센터, 입영 전 5단계, 통신비 공식, 상황별 정리, 수원 두 경로. 정지 중 단말 할부금 처리와 KT·LG유플러스 현행 군인 혜택은 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-enlistment-phone/",
+    "published_date": "2026-12-08"
   }
 ]
