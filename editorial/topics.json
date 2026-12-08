@@ -415,12 +415,12 @@
   },
   {
     "id": "SW13",
-    "title": "수원 휴대폰 요금 감면 신청 대상과 방법",
-    "slug": "suwon-digital-access-support",
-    "requirement": "통신요금 감면 제도의 대상·신청 창구를 공식 자료로 확인. 휴대폰 요금·개통과 직접 관련된 지원만 다룬다",
-    "status": "research",
-    "published_url": null,
-    "published_date": null,
+    "title": "수원 휴대폰 요금 감면 신청, 폰 바꾸는 날 다시 확인",
+    "slug": "suwon-phone-fee-reduction",
+    "requirement": "폰 교체·번호이동 때 통신요금 감면을 지키는 질문으로 한정: 다섯 가지 확인 표(신청 여부·통신사 이동·적용 시점·회선 수·요금제 조건), 수원시 복지정책과 신청처(동 행정복지센터·대리점)와 부가세 표기 차이, SKT·KT 복지할인 조회·적용 시점(월말 유형·일할·수급자 날짜 기준), 1인 1회선(타사 포함)·가구 4회선, 감면 상한과 요금제 조건 공식(가정 예시), 알뜰폰 감면(복지로 2018·연수구 안내), 상황별 정리, 수원 두 경로. 대상별 감면액 전체 표·일반 신청 경로는 본 블로그 통신비 글 링크. 번호이동 시 감면 자동 이전 여부는 공식 자료 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-fee-reduction/",
+    "published_date": "2026-12-09",
     "track": "keyword"
   },
   {
