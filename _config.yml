@@ -42,9 +42,3 @@
   ],
   "google_verification": "zxjV2j4am7ksb_1cdVEF1qruBoWxy3BSXMIG19w2RcI"
 }
-
-exclude:
-  - editorial
-  - scripts
-  - README.md
-  - Gemfile
