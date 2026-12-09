@@ -266,12 +266,12 @@
   {
     "id": "SW52",
     "track": "keyword",
-    "title": "수원 직장인 휴대폰 요금제 고르기",
+    "title": "수원 직장인 휴대폰 요금제, 출퇴근 데이터부터 재기",
     "slug": "suwon-commuter-plan",
-    "requirement": "수원 통근 패턴(수인분당선·1호선·신분당선) 기준 데이터 사용량과 요금제",
-    "status": "research",
-    "published_url": null,
-    "published_date": null
+    "requirement": "왕복 통근 시간×넷플릭스 공식 화질별 시간당 사용량 월 데이터 표(22일 가정, 수도권 평균 82분 통계청 2024), 수원 통근 변화(M5165 2026-08 개통·M5443 강남 최대 1시간 40분·신분당선 호매실 연장 2029 목표), 월 데이터 공식, SK텔레콤 최적요금제 안내 가입 월별 첫 발송 시기 표·대상 제외·거부 방법, KT 냅냅 무약정 5G 무제한 월 5만 5천원·사용량별 포인트, 폰 바꾸는 날 요금제 유지 조건 확인, 상황별 정리, 수원 두 경로. KT·LG유플러스 가입 월별 안내 일정과 냅냅 선택약정 병행 여부는 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-commuter-plan/",
+    "published_date": "2026-12-10"
   },
   {
     "id": "SW53",
