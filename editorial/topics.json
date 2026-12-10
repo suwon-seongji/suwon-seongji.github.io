@@ -256,12 +256,12 @@
   {
     "id": "SW51",
     "track": "keyword",
-    "title": "수원 대학생 휴대폰 요금제 고르기",
+    "title": "수원 대학생 휴대폰 요금제, 청년 혜택 나이부터 확인",
     "slug": "suwon-student-plan",
-    "requirement": "수원 소재 대학 재학생 대상 청년 요금제 공식 정보",
-    "status": "research",
-    "published_url": null,
-    "published_date": null
+    "requirement": "통합요금제 개편 뒤 통신 3사 청년 혜택 비교표(KT 기본 데이터 2배·만 35세 생일 익월 1일 종료, LG유플러스 유쓰 추가 데이터, SK텔레콤 만 34세 이하 할인), 0 청년 2026-07-02 가입 중단·만 36세 자동 변경, 나이×약정 개월 공식, 아주대·성균관대 캠퍼스 와이파이·eduroam 계정 형식, 필요 데이터 공식, 부모 명의 회선 확인, 수원 두 경로, 상황별 정리. LG 유쓰 나이 기준·명의자 판정 기준은 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-student-plan/",
+    "published_date": "2026-12-11"
   },
   {
     "id": "SW52",
