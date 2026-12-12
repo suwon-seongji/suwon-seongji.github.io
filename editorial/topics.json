@@ -642,5 +642,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-enlistment-phone/",
     "published_date": "2026-12-08"
+  },
+  {
+    "id": "SW69",
+    "track": "keyword",
+    "title": "수원 휴대폰 액정 수리비, 보험 청구 전 자기부담금부터",
+    "slug": "suwon-screen-repair",
+    "requirement": "보험별 파손 자기부담률 표(삼성케어플러스 플랜별 비율·월 이용금액 2026-10-02 표, SKT T올케어플러스 25%·최대 5회 2025 발표), 갤럭시 수원 센터 견적·디스플레이 단품 수리(평균 26% 절감), 아이폰 광교 공인 서비스·애플 수리 약관 견적 승인·90일 보증, 실부담 공식(견적×자기부담률, 최소 3만 원), After 60 면책 7일, 상황별 정리, 수원 두 경로. KT·LG유플러스 현행 자기부담률과 기종별 액정 수리 공식 가격은 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-screen-repair/",
+    "published_date": "2026-12-13"
   }
 ]
