@@ -652,5 +652,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-screen-repair/",
     "published_date": "2026-12-13"
+  },
+  {
+    "id": "SW70",
+    "track": "keyword",
+    "title": "수원 휴대폰 명의변경 서류, 성지 가기 석 달 전에",
+    "slug": "suwon-phone-ownership-transfer",
+    "requirement": "명의변경 후 3개월 번호이동 제한을 넣은 성지 방문 날짜 계산, 방문자별 서류(SKT 계약 변경 안내), 수원 무인민원발급기 가족관계증명서, 가입제한서비스 본인 해제, 미성년자 법정대리인 동의, 미납 시 거부 가능. 본 블로그 번호이동·기기변경, 가입제한서비스 글과 중복 금지(요약+링크). KT·LG유플러스 휴대폰 명의변경 서류와 할부금·약정 승계 기준은 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-ownership-transfer/",
+    "published_date": "2026-12-14"
   }
 ]
