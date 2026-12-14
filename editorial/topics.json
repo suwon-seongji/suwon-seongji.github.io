@@ -662,5 +662,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-ownership-transfer/",
     "published_date": "2026-12-14"
+  },
+  {
+    "id": "SW71",
+    "track": "keyword",
+    "title": "수원 휴대폰 침수 수리, 말리기 전에 전원부터 끄기",
+    "slug": "suwon-phone-water-damage",
+    "requirement": "삼성전자서비스 침수 응급조치·삼성 방수 등급 안내·애플 액체 손상 보증 제외와 충전 단자 액체 감지 경고(발행일 확인). 액체·기종별 첫 조치 표, 열 건조·쌀 금지, 바닷물·음료 당일 점검, 침수 무상수리 불가, 교체 비용 공식. 수원 수리 센터 위치·시간은 수리 센터 글 링크(SW48), 보험 자기부담금은 액정 수리 글 링크(SW69)로 처리. AppleCare+ 침수 보장 금액과 수원 센터 당일 운영 시간은 이번에 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-water-damage/",
+    "published_date": "2026-12-15"
   }
 ]
