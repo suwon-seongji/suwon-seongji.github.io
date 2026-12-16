@@ -236,12 +236,12 @@
   {
     "id": "SW49",
     "track": "keyword",
-    "title": "수원 중고폰 팔기 전 할 일",
+    "title": "수원 중고폰 판매, 파출소 앞 직거래와 ATM 비교",
     "slug": "suwon-sell-used-phone",
-    "requirement": "중고폰 매입 방식별 비교, 동네 직거래 안전 수칙(경찰·공식 권고), 본 블로그 체크리스트 글과 중복 금지",
-    "status": "research",
-    "published_url": null,
-    "published_date": null
+    "requirement": "직거래·ATM·택배 매입 비교표, 팔달서 개서(2025-08-05) 뒤 구별 지구대·파출소 수와 개명 두 곳(지만·매교), 파출소 앞 거래의 한계, 거래사실 확인서, 세티즌·봉이 시세표, 직거래 손익 공식, 민팃 ATM 준비물, 갤럭시 추가보상(2026-12-20 마감), 상황별 정리, 수원 두 경로. 초기화 절차는 본 블로그 링크로 처리. 수원 ATM 지점 목록·수원 안심거래존 유무는 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-sell-used-phone/",
+    "published_date": "2026-12-17"
   },
   {
     "id": "SW50",
