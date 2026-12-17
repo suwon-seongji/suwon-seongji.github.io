@@ -51,8 +51,8 @@
   - 발행 당일 최신 갤럭시 플래그십 출고가·지원금 확인. 수원 구매 경로
 - [x] SW43 수원 폴더블폰 바꾸기 전 확인 (suwon-foldable-buy) — 2026-11-06 발행: https://suwon-seongji.github.io/guide/suwon-foldable-buy/
   - 최신 폴더블 모델 공식 사양·가격 확인, 수원에서 실물 확인 경로(제조사 공식 체험 매장 위치는 공식 자료로)
-- [ ] SW44 수원 자급제폰 개통하는 법 (suwon-unlocked-phone) — 공식 자료 조사 필요
-  - 자급제 구매 후 유심/eSIM 개통 절차, 수원에서 유심 구하는 경로
+- [x] SW44 수원 자급제폰 개통, 유심이냐 eSIM이냐로 요일 정하기 (suwon-unlocked-phone) — 2026-12-18 발행: https://suwon-seongji.github.io/guide/suwon-unlocked-phone/
+  - 유심 이동·유심→eSIM·eSIM→eSIM·새 회선 네 상황 표, SKT 개통 시간과 재다운로드 2,750원, KT eSIM 이동 매장 예약, 유심보호서비스·다른 SIM 사용 제한 해제, 수원 통신사 매장 4곳 영업시간(일요일 영업 1곳), 성탄절·새해 금요일 연휴 구매일 잡기, 하이마트 12월 행사에서 자급제·요금제 조건 구분, 자급제와 성지 손익 공식, 상황별 정리, 수원 두 경로. 유심기변 일반론·선택약정 조건은 본 블로그 링크, 편의점 유심 가격은 SW45 링크. LG유플러스 eSIM 기기변경 절차·수원 하이마트 재고는 미확인
 - [x] SW45 수원 알뜰폰 개통 바로 하기 (suwon-mvno-activate) — 2026-11-10 발행: https://suwon-seongji.github.io/guide/suwon-mvno-activate/
   - 알뜰폰 셀프개통·eSIM 절차 공식 안내, 수원 오프라인 접수 가능 경로 확인. 본 블로그 알뜰폰 장단점 글과 중복 금지
 - [x] SW46 수원 효도폰 개통, 바꾼 뒤 배울 곳까지 한 번에 (suwon-senior-phone) — 2026-11-30 발행: https://suwon-seongji.github.io/guide/suwon-senior-phone/
