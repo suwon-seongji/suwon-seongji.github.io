@@ -682,5 +682,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-review-check/",
     "published_date": "2026-12-16"
+  },
+  {
+    "id": "SW73",
+    "track": "seongji",
+    "title": "수원 휴대폰 성지 비용 계산, 첫날·매달·끝날로 나누기",
+    "slug": "suwon-seongji-total-cost",
+    "requirement": "운영자 시트 12/16 지시: primary '수원 휴대폰 성지 비용', 소제목 '수원 휴대폰 성지 비용 계산하는 법'. 다섯 시점 표(개통 날·첫 청구서·매달·유지 기간 끝·중간 해지), 총비용 한 줄 공식, 할부 이자 연 5.9%(T world), 지원금·25% 요금할인 칸 구분(정책브리핑), 첫 달 일할 기본료·유심 일회성 비용, 중도 해지 위약금·할인반환금, 수원에서 줄일 칸(요금제·중고폰·감면·방문 비용), 상황별 정리, 수원 두 경로. 금액 예시는 공식 자료 숫자만",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-total-cost/",
+    "published_date": "2026-12-19"
   }
 ]
