@@ -702,5 +702,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-penalty-support/",
     "published_date": "2026-12-20"
+  },
+  {
+    "id": "SW75",
+    "track": "keyword",
+    "title": "수원 세컨폰 개통, 가상번호·듀얼심·두 번째 폰 중 고르기",
+    "slug": "suwon-second-phone",
+    "requirement": "2026-12-21 당일 조사로 추가. 두 번째 번호가 필요할 때 세 가지 방법(가상번호 부가서비스·eSIM 듀얼심 두 번째 회선·두 번째 폰) 비교 표, 통신 3사 상품 조건(넘버플러스II 3,850원·마이투넘버 8,800원, LG 듀얼넘버 플러스·KT 듀얼번호는 2022 출시 조건), 세컨폰 한 달 비용 공식, 신규 회선 본인확인·가입제한서비스 기본 적용(2026-11-20), 상황별 정리, 수원 두 경로. 두 저장소에 세컨폰·듀얼심 두 번째 회선을 다룬 글 없음",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-second-phone/",
+    "published_date": "2026-12-21"
   }
 ]
