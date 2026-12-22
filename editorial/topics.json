@@ -722,5 +722,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-gift/",
     "published_date": "2026-12-22"
+  },
+  {
+    "id": "SW77",
+    "track": "seongji",
+    "title": "수원 휴대폰 성지 근처 매장, 왕복 횟수까지 넣어 고르기",
+    "slug": "suwon-seongji-nearby",
+    "requirement": "운영자 시트 12/16 지시: primary '수원 휴대폰 성지 근처', 소제목 '수원 휴대폰 성지 근처 고르는 법'(정의 한 문장→①~④→주의할 점), 12/17 지시 FAQ 첫 질문 '수원에서 휴대폰 싸게 사는 곳은 어디인가요?'(기준: 왕복 이동까지 넣어도 이득인 곳). 가까운·먼 매장·택배 비교 표, 수원역·영통·광교 노선 생활권(수원시 철도네트워크), 개통 뒤 재방문(소비자분쟁해결기준 10일·1개월), 멀리 가도 이득인지 공식, 상황별 정리, 수원 두 경로. 매장 위치·수는 자료 없어 쓰지 않음. SW32 이동 시간 비교·SW01 동선과 구별",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-nearby/",
+    "published_date": "2026-12-23"
   }
 ]
