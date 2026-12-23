@@ -732,5 +732,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-nearby/",
     "published_date": "2026-12-23"
+  },
+  {
+    "id": "SW78",
+    "track": "keyword",
+    "title": "수원 키즈폰 추천 3사 비교, 부모 통신사부터 맞추기",
+    "slug": "suwon-kids-phone-compare",
+    "requirement": "발행 당일 시의성 조사로 추가(LG유플러스 무너폰3 12/23 출시, SKT ZEM폰 포켓몬 파이리 에디션 12/15, KT 산리오캐릭터즈 키즈폰 11/27). 3사 출고가·바탕 기종·관리 앱 무료 조건·가족 할인 표, 같은 바탕 일반폰과 출고가 차이, 부모 통신사별 선택, 수원 스쿨존 앱과 관리 앱 예외 설정, 2년 부담 공식, 상황별 정리, 수원 두 경로. SW47(학교 규정·스쿨존 앱·서류)·htglove 11/18(키즈폰 vs 일반폰 기준)과 구별",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-kids-phone-compare/",
+    "published_date": "2026-12-24"
   }
 ]
