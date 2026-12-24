@@ -742,5 +742,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-kids-phone-compare/",
     "published_date": "2026-12-24"
+  },
+  {
+    "id": "SW79",
+    "track": "keyword",
+    "title": "수원 휴대폰 데이터 옮기기 장소, 매장과 집 중 고르기",
+    "slug": "suwon-phone-data-transfer",
+    "requirement": "2026-12-25 당일 조사로 추가(시의성 큰 신제품·사전예약 없음, 연말 기기 교체 시기). 상황별 전송 장소 표(방문·반납·택배·운영체제 변경·고장), 서비스센터 데이터 이동 미지원(삼성전자서비스), 전송 조건(전원·손대지 않기·케이블)과 매장 체류 시간 공식, 옛 폰 반납 조건 순서, 아이폰 초기 설정 제한(애플 118670), 옮겨지지 않는 항목, 상황별 정리, 수원 두 경로. 전송 방법 자체는 htglove 11/13 링크로 처리, SW48 수리 전 백업·SW49 판매와 구별",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-data-transfer/",
+    "published_date": "2026-12-25"
   }
 ]
