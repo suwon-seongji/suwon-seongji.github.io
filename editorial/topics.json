@@ -752,5 +752,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-data-transfer/",
     "published_date": "2026-12-25"
+  },
+  {
+    "id": "SW80",
+    "track": "seongji",
+    "title": "수원 휴대폰 성지 중고폰 반납 조건, 견적에서 빼고 비교하기",
+    "slug": "suwon-seongji-trade-in",
+    "requirement": "2026-12-26 토요일 성지 트랙 새 후보. primary '수원 휴대폰 성지 중고폰 반납', secondary '수원 휴대폰 성지 반납 조건'. 반납 포함 견적·반납 없는 견적+직접 판매·공식 보상 비교 표, 반납 확인 네 단계(반납 몫·감액 기준·넘기는 날짜·철회 때 처리), 등급별 보상 차이(비즈한국 갤럭시 간편보상 사례), KT 다이렉트샵 중고폰 보상(개통 후 30일 신청·14일 반납·계정 해제·판매 불가 폰), 반납 몫 한 줄 공식, 반납 뒤 철회 확인, 상황별 정리, 수원 두 경로. 판매 방법 자체는 SW49, 데이터 옮기기는 SW79 링크. 매장 반납 금액·감액 관행은 자료 없어 쓰지 않음",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-trade-in/",
+    "published_date": "2026-12-26"
   }
 ]
