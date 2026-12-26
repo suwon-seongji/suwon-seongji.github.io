@@ -762,5 +762,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-trade-in/",
     "published_date": "2026-12-26"
+  },
+  {
+    "id": "SW81",
+    "track": "keyword",
+    "title": "수원 휴대폰 해지 서류, 신규 개통 뒤 옛 회선 정리하기",
+    "slug": "suwon-phone-cancel",
+    "requirement": "2026-12-27 일요일 키워드 트랙 새 후보. primary '수원 휴대폰 해지', secondary '수원 휴대폰 해지 서류'. 성지 견적의 신규가입 선택 시 옛 회선이 자동 해지되지 않는 점을 주질문으로, 개통 방식별 비교 표, 해지 순서, 대리인·미성년자·사망 가족 서류(SKT 공식 FAQ), 할인반환금·할부금·해지 후 청구(LG U+ 해지신청서, 생활법령), 해지 당일 취소, 해지 뒤 확인, 신규 견적 공식. 일시정지·미환급 상세는 본 블로그 링크, 번호이동 뒤 정리는 SW35 링크. KT 해지 서류·일할 계산·번호 재사용 기간은 공식 자료 미확인이라 쓰지 않음",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-cancel/",
+    "published_date": "2026-12-27"
   }
 ]
