@@ -772,5 +772,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-cancel/",
     "published_date": "2026-12-27"
+  },
+  {
+    "id": "SW82",
+    "track": "keyword",
+    "title": "수원 유심 교체 비용, 새 폰 사기 전 무료 대상부터 확인",
+    "slug": "suwon-usim-change",
+    "requirement": "2026-12-28 월요일 키워드 트랙 새 후보. primary '수원 유심 교체', secondary '수원 유심 교체 비용'. LG유플러스 전 고객 유심 업데이트·무료 교체(4/13 시작, 10/22 자동 업데이트, 공식 종료일 미표기)를 시의성 근거로, 상황별(무료 대상·새 폰으로 옮기기·고장/PUK·분실·자급제 KT 바로유심·eSIM) 비교 표, SKT 일반 5,500원·금융 7,700원, KT 편의점 8,800원·온라인 7,700원, SKT 유심보호서비스 가입 시 유심 기기변경 불가, 삼성 '다른 SIM 사용 제한' 해제, 분실신고 먼저·PUK 10회 폐기, 교통카드 잔액, 대리 방문 준비물, 따로 가는 부담 공식, 하루에 끝내는 5단계, 상황별 정리, 수원 두 경로. 유심기변·eSIM 상세는 본 블로그 링크. LG유플러스 유료 유심 값·무료 교체 공식 종료일은 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-usim-change/",
+    "published_date": "2026-12-28"
   }
 ]
