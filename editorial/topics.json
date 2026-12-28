@@ -782,5 +782,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-usim-change/",
     "published_date": "2026-12-28"
+  },
+  {
+    "id": "SW83",
+    "track": "keyword",
+    "title": "수원 휴대폰 미납 번호이동, 성지 가기 전 완납부터",
+    "slug": "suwon-phone-unpaid-bill",
+    "requirement": "2026-12-29 화요일 키워드 트랙 새 후보. primary '수원 휴대폰 미납', secondary '수원 휴대폰 미납 번호이동'. SK텔레콤 약관 주요내용 설명서('21.10)와 알뜰폰(U+유모바일·아이즈모바일) 설명서 기준: 납기 경과 미납 시 번호이동 제한, 계약변경(기기·명의) 거부 가능, 보조금 지급일 미납 시 제외·완납 시 지급, 이용정지(2회/고액 1회)·직권해지 순서. T world 납부 네 가지(앱 즉시납부·ARS 1554·입금 전용계좌·자동납부), 할부금 일시·부분 납부는 매장·114. 개통 유형별 표, 미룬 대가 공식, 5단계 순서, 상황별 정리, 수원 두 경로. 다른 통신사 미납의 신규가입 영향·KAIT 공유·정지 해제 시점·KT·LGU+ 납부 메뉴는 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-unpaid-bill/",
+    "published_date": "2026-12-29"
   }
 ]
