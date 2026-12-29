@@ -792,5 +792,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-unpaid-bill/",
     "published_date": "2026-12-29"
+  },
+  {
+    "id": "SW84",
+    "track": "seongji",
+    "title": "수원 휴대폰 성지 영수증 보증기간, 서류 세 장으로 지키기",
+    "slug": "suwon-seongji-receipt-warranty",
+    "requirement": "2026-12-30 수요일 성지 트랙 새 후보. primary '수원 휴대폰 성지 영수증', secondary '수원 휴대폰 성지 영수증 보증기간'. 계약서·결제 증빙·박스 라벨 사진 세 장 표, 개통 당일 영수증 받는 네 단계, 삼성전자서비스 보증 2년·배터리 1년·구입일 산정(보증서·구입 영수증, 없으면 생산년월+3개월), 손해 기간 공식, 아이폰 보증 확인 위치(Apple 지원), 소비자분쟁해결기준 10일·1개월과 환급 금액 기준(생활법령), 불량확인증 절차·할부 청약철회 7일, 상황별 정리, 수원 두 경로. 계약서 항목은 SW34, 결제 방법은 SW63, 철회는 SW60 링크. Apple 보증 시작일 산정 방식·현금영수증 발급 의무는 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-receipt-warranty/",
+    "published_date": "2026-12-30"
   }
 ]
