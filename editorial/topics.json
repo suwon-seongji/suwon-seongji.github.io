@@ -802,5 +802,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-receipt-warranty/",
     "published_date": "2026-12-30"
+  },
+  {
+    "id": "SW85",
+    "track": "keyword",
+    "title": "수원 휴대폰 부가서비스 해지, 유지 기간 끝난 날 앱에서 끊기",
+    "slug": "suwon-phone-addon-cancel",
+    "requirement": "2026-12-31 목요일 키워드 트랙 새 후보(당일 웹 검색에서 진행 중인 사전예약·지원금 변화 없음). primary '수원 휴대폰 부가서비스 해지', secondary '수원 휴대폰 부가서비스'. 개통→해지 네 단계 표, 계약서 의무 이용기간을 날짜로 바꾸기(방미통위 시책 보도 계약서 기재 점검, 요금제 유지기간 알림은 부가서비스 포함 미확인), T world 해지 메뉴 경로, SKT·KT 약관 전화 신청, 일할 계산(SKT 제26조·KT 제20조)과 늦게 끊은 손해 공식, 미납 중 해지 가능(KT 제14조④·SKT 설명서)·만 19세 미만 제한, 계약서에 없는 가입 대응 4단계, 상황별 정리, 수원 두 경로. 계약서 대조는 SW34, 미납은 SW83, 피해·유지기간은 본 블로그 링크. 마이케이티 메뉴명·LG유플러스 해지 절차 페이지는 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-addon-cancel/",
+    "published_date": "2026-12-31"
   }
 ]
