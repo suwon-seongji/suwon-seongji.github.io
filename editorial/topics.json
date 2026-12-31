@@ -812,5 +812,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-addon-cancel/",
     "published_date": "2026-12-31"
+  },
+  {
+    "id": "SW86",
+    "track": "keyword",
+    "title": "수원 휴대폰 번호 변경, 성지 개통 유형부터 고르기",
+    "slug": "suwon-phone-number-change",
+    "requirement": "2027-01-01 금요일 키워드 트랙 새 후보(당일 웹 검색에서 진행 중인 사전예약·지원금 변화 없음, 갤럭시 S27은 2월 언팩 유력 보도뿐). primary '수원 휴대폰 번호 변경', secondary '수원 휴대폰 번호'. 신규가입·번호이동·기기변경+번호변경·공동구매+번호변경 네 경로 표, SKT 번호 변경 방문신청·신분증(C00015), 010 부여·선호번호 공개추첨(C00018), 번호변경안내(LGU+ 무료 상품)·SKT 해지번호 안내 월 3,300원·90일 내 신청과 비용 공식, 알뜰폰 약관 3개월 2회 제한, 번호 바꾼 날 점검 표, 상황별 정리, 수원 두 경로. 해지는 SW81, 번호이동 후 정리는 SW35, 가입 유형별 지원금은 본 블로그 링크. KT 번호변경 경로·통신 3사 재변경 횟수·LGU+ 무료 기간은 미확인",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-number-change/",
+    "published_date": "2027-01-01"
   }
 ]
