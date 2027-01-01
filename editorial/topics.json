@@ -822,5 +822,15 @@
     "status": "published",
     "published_url": "https://suwon-seongji.github.io/guide/suwon-phone-number-change/",
     "published_date": "2027-01-01"
+  },
+  {
+    "id": "SW87",
+    "track": "seongji",
+    "title": "수원 휴대폰 성지 기기변경 조건, 지금 폰 약정부터 확인",
+    "slug": "suwon-seongji-device-change",
+    "requirement": "2027-01-02 토요일 성지 트랙 새 후보. primary '수원 휴대폰 성지 기기변경', secondary '수원 휴대폰 성지 기기변경 조건'. 개통 시점·할부 잔액·약정 종류·요금제 네 칸 표, SKT 기기변경 제한(다음 달 말일·일 2회·월 10회·확정 기기변경·5G↔2G/3G·키즈폰, FAQ 0000000097), 할부 유지와 겹치는 기간 월 부담 공식(FAQ 1000054169 연 5.9%), 선택약정 중 기변 할인반환금(LGU+ B400000003·KT 일할 계산·산식·129,375원 예시), SKT 중고·자급제 기변 시 T 지원금 할인반환금 미청구, 상담 다섯 단계, 상황별 정리, 수원 두 경로. 시세표 SW31, 위약금 대납 SW74, 유심 SW82, 데이터 SW79 링크. 번호이동 비교·재약정은 본 블로그 링크. KT·LGU+ 기변 기간·횟수 제한, 새 폰 지원금 기변 시 기존 지원금 약정 처리는 미확인. SW26(수원 확인 기변 조건, needs_data)은 그대로 둠",
+    "status": "published",
+    "published_url": "https://suwon-seongji.github.io/guide/suwon-seongji-device-change/",
+    "published_date": "2027-01-02"
   }
 ]
